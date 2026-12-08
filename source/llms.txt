@@ -1,0 +1,78 @@
+# Martin Leaning Masts and Rigging
+
+> Martin Leaning Masts and Rigging is a UK yacht mast and rigging specialist based at Port Solent, Portsmouth. The website provides yacht rigging services, standing and running rigging products, furling systems, deck hardware, technical guidance and a database covering more than 400 production yachts.
+
+Martin Leaning Masts and Rigging supplies and services yacht masts, standing rigging, running rigging, furling systems and deck hardware.
+
+The yacht rigging database provides indicative model-level specifications, replacement guidance and costs. Yacht specifications and rigging dimensions should always be checked against the equipment actually fitted to an individual vessel before manufacture or installation.
+
+This file is provided as a navigation and context resource for automated assistants. It does not replace robots.txt, the website terms and conditions, or individual product and technical documentation.
+
+## Main Website
+
+- [Martin Leaning Masts and Rigging](https://martinleaning.co.uk/): Main website and online shop.
+- [Rigging Services](https://martinleaning.co.uk/content/6-rigging-services): Yacht standing rigging, running rigging, mast, boom, furling and rigging services.
+- [Rig Inspections](https://martinleaning.co.uk/content/7-rig-inspections): Professional yacht rig inspections in Portsmouth and across the Solent.
+- [Contact and Rigging Estimate](https://martinleaning.co.uk/content/14-contact-us): Contact details and rigging estimate request form.
+
+## Yacht Rigging Database
+
+- [Yacht Rigging Cost Guide](https://martinleaning.co.uk/content/434-rigging-cost-guide): Search the yacht database for indicative standing rigging, running rigging and equipment information.
+- [Rigging Knowledge Centre](https://martinleaning.co.uk/content/category/2-rigging-knowledge-centre): Technical guidance covering standing rigging, running rigging, deck hardware and furling systems.
+
+The yacht database contains model-level reference information. Dimensions, wire sizes, rope lengths, furling systems and other specifications may vary between individual yachts, build years, rig options and previous modifications.
+
+## Technical Topics
+
+- Standing rigging replacement and specification
+- Running rigging, halyards and sheets
+- Yacht mast and boom maintenance
+- Rig inspections and rig tuning
+- Seldén Furlex furling systems
+- Harken furlers, winches and deck hardware
+- Rigging screws, terminals and fittings
+- Yacht-specific rigging costs and planning information
+
+## Selected Technical Guides and Running Rigging Packages
+
+- [Standing rigging replacement costs](https://martinleaning.co.uk/content/27-how-much-does-it-cost-to-replace-standing-rigging)
+- [Running rigging replacement costs](https://martinleaning.co.uk/content/541-yacht-running-rigging-replacement-costs)
+- [What happens during a rig inspection](https://martinleaning.co.uk/content/536-what-happens-during-a-yacht-rig-inspection)
+- [Common rig inspection problems](https://martinleaning.co.uk/content/548-common-yacht-rig-inspection-problems)
+- [Yacht rig inspection checklist](https://martinleaning.co.uk/content/555-yacht-rig-inspection-checklist)
+- [How we produce yacht rigging guides](https://martinleaning.co.uk/content/566-how-we-produce-yacht-rigging-guides)
+- [How to measure halyards and sheets](https://martinleaning.co.uk/content/528-how-to-measure-new-halyards-and-sheets)
+- [Furlex servicing and maintenance](https://martinleaning.co.uk/content/527-furlex-servicing-and-maintenance)
+- [Bavaria 30 Cruiser rigging guide](https://martinleaning.co.uk/content/79-bavaria-30-cruiser)
+- [Example yacht-specific running rigging package](https://martinleaning.co.uk/running-rigging-packs/bavaria-30-cruiser): Configurable halyards and sheets; confirm lengths, diameters and fittings before ordering.
+
+## Yacht Mast and Boom Replacement
+
+- [How Much Does a Replacement Yacht Mast Cost?](https://martinleaning.co.uk/content/567-replacement-yacht-mast-costs)
+- [How Much Does a Replacement Yacht Boom Cost?](https://martinleaning.co.uk/content/568-replacement-yacht-boom-costs)
+- [What to Do After a Yacht Dismasting](https://martinleaning.co.uk/content/569-what-to-do-after-yacht-dismasting)
+- [Yacht Mast and Boom Insurance Repairs | Evidence and Estimates](https://martinleaning.co.uk/content/570-yacht-mast-boom-insurance-repairs)
+- [Obsolete Yacht Masts and Boom Sections | Replacement Options](https://martinleaning.co.uk/content/571-obsolete-yacht-mast-boom-sections)
+- [Complete Yacht Mast and Boom Replacement | Project Guide](https://martinleaning.co.uk/content/572-complete-yacht-mast-boom-replacement-project)
+- [Mast and Boom Inspection Findings | Four Real Examples](https://martinleaning.co.uk/content/573-mast-boom-inspection-findings-examples)
+
+## Real Replacement Mast Projects
+
+- [Real Yacht Mast Replacement Costs – UK Project Examples](https://martinleaning.co.uk/content/574-real-yacht-mast-replacement-costs)
+- [From Rig Inspection to Mast Replacement – S&S 34](https://martinleaning.co.uk/content/575-ss34-mast-corrosion-replacement-case-study)
+- [Contessa 32 Mast Replacement – Retaining Existing Equipment](https://martinleaning.co.uk/content/576-contessa-32-mast-replacement-case-study)
+- [Complete Rig Replacement – Westerly Corsair Mk II](https://martinleaning.co.uk/content/577-westerly-corsair-complete-rig-replacement)
+- [Replacing an In-Mast Furling Mast – Maxi 34](https://martinleaning.co.uk/content/578-maxi-34-in-mast-furling-replacement)
+
+## Furling System Inspection and Replacement
+
+- [Yacht Furler Servicing, Repair or Replacement | How to Decide](https://martinleaning.co.uk/content/579-yacht-furler-service-repair-or-replace)
+- [Can You Replace the Forestay Inside an Existing Furler?](https://martinleaning.co.uk/content/580-replace-forestay-inside-existing-furler)
+- [How Much Does a Replacement Yacht Furler Cost?](https://martinleaning.co.uk/content/581-replacement-yacht-furling-system-costs)
+- [In-Mast Furling Problems | Drive Wear, Slipping Lines and Servicing](https://martinleaning.co.uk/content/582-in-mast-furling-problems-maintenance)
+
+## Crawling and Site Structure
+
+- [XML Sitemap](https://martinleaning.co.uk/1_index_sitemap.xml): Current XML sitemap index.
+- [Conventional Sitemap URL](https://martinleaning.co.uk/sitemap.xml): Redirects to the XML sitemap index.
+- [robots.txt](https://martinleaning.co.uk/robots.txt): Crawler access instructions.

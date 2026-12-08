@@ -1,0 +1,316 @@
+/* =========================================================
+   MLMR COMPREHENSIVE SITE SEARCH V1
+   ========================================================= */
+
+
+/* Existing BON popup */
+#search_popup {
+    max-height: 72vh;
+    overflow-y: auto;
+
+    padding: 0 !important;
+
+    border: 1px solid #e0e5e8;
+
+    background: #fff;
+}
+
+
+/* Groups */
+#search_popup
+.mlmr-search-group {
+    margin: 0;
+    padding: 0;
+}
+
+#search_popup
+.mlmr-search-group__title {
+    padding: 9px 13px;
+
+    border-top: 1px solid #e1e6e9;
+    border-bottom: 1px solid #e1e6e9;
+
+    background: #eef2f4;
+
+    color: #173947;
+
+    font-size: 10px;
+    line-height: 1.2;
+    font-weight: 700;
+
+    letter-spacing: .06em;
+    text-transform: uppercase;
+}
+
+#search_popup
+.mlmr-search-group:first-child
+.mlmr-search-group__title {
+    border-top: 0;
+}
+
+
+/* Individual result */
+#search_popup
+.mlmr-search-item {
+    position: relative;
+
+    display: block;
+
+    padding: 10px 35px 10px 13px;
+
+    border-bottom: 1px solid #eef1f2;
+
+    color: #333 !important;
+
+    text-decoration: none !important;
+}
+
+#search_popup
+.mlmr-search-item:hover {
+    background: #f8fbfc;
+}
+
+#search_popup
+.mlmr-search-item__type,
+#search_popup
+.mlmr-search-item__title,
+#search_popup
+.mlmr-search-item__snippet {
+    display: block;
+}
+
+#search_popup
+.mlmr-search-item__type {
+    margin-bottom: 2px;
+
+    color: #3bb9e5;
+
+    font-size: 9px;
+    line-height: 1.25;
+    font-weight: 700;
+
+    text-transform: uppercase;
+}
+
+#search_popup
+.mlmr-search-item__title {
+    margin-bottom: 2px;
+
+    color: #173947;
+
+    font-size: 13px;
+    line-height: 1.3;
+    font-weight: 600;
+}
+
+#search_popup
+.mlmr-search-item__snippet {
+    color: #777;
+
+    font-size: 10px;
+    line-height: 1.35;
+}
+
+#search_popup
+.mlmr-search-item__arrow {
+    position: absolute;
+
+    top: 50%;
+    right: 13px;
+
+    transform: translateY(-50%);
+
+    color: #3bb9e5;
+
+    font-size: 16px;
+}
+
+#search_popup
+.mlmr-search-empty {
+    padding: 15px;
+
+    color: #777;
+
+    font-size: 12px;
+}
+
+
+/* =========================================================
+   FULL SEARCH RESULTS PAGE
+   ========================================================= */
+
+.mlmr-search-page {
+    max-width: 1120px;
+
+    margin: 0 auto;
+    padding-bottom: 50px;
+}
+
+.mlmr-search-page__heading {
+    margin-bottom: 30px;
+
+    padding: 29px 32px;
+
+    background: #173947;
+    color: #fff;
+}
+
+.mlmr-search-page__eyebrow {
+    margin-bottom: 7px;
+
+    color: #45bfe8;
+
+    font-size: 11px;
+    font-weight: 700;
+
+    letter-spacing: .06em;
+    text-transform: uppercase;
+}
+
+.mlmr-search-page__heading h1 {
+    margin: 0 0 8px;
+
+    color: #fff;
+
+    font-size: 30px;
+    font-weight: 400;
+}
+
+.mlmr-search-page__heading p {
+    margin: 0;
+
+    color: #fff;
+
+    font-size: 13px;
+}
+
+
+/* Full-page groups */
+.mlmr-search-results--page
+.mlmr-search-group {
+    margin-bottom: 30px;
+}
+
+.mlmr-search-results--page
+.mlmr-search-group__title {
+    margin-bottom: 8px;
+
+    padding-bottom: 8px;
+
+    border-bottom: 2px solid #173947;
+
+    color: #173947;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    text-transform: uppercase;
+}
+
+.mlmr-search-results--page
+.mlmr-search-item {
+    position: relative;
+
+    display: block;
+
+    margin-bottom: 7px;
+    padding: 14px 45px 14px 16px;
+
+    border: 1px solid #dfe5e8;
+
+    background: #fff;
+
+    color: #333 !important;
+
+    text-decoration: none !important;
+}
+
+.mlmr-search-results--page
+.mlmr-search-item:hover {
+    border-color: #45bfe8;
+
+    background: #f8fbfc;
+}
+
+.mlmr-search-results--page
+.mlmr-search-item__type,
+.mlmr-search-results--page
+.mlmr-search-item__title,
+.mlmr-search-results--page
+.mlmr-search-item__snippet {
+    display: block;
+}
+
+.mlmr-search-results--page
+.mlmr-search-item__type {
+    margin-bottom: 3px;
+
+    color: #3bb9e5;
+
+    font-size: 10px;
+    font-weight: 700;
+
+    text-transform: uppercase;
+}
+
+.mlmr-search-results--page
+.mlmr-search-item__title {
+    margin-bottom: 3px;
+
+    color: #173947;
+
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.mlmr-search-results--page
+.mlmr-search-item__snippet {
+    color: #6e7477;
+
+    font-size: 12px;
+    line-height: 1.45;
+}
+
+.mlmr-search-results--page
+.mlmr-search-item__arrow {
+    position: absolute;
+
+    top: 50%;
+    right: 17px;
+
+    transform: translateY(-50%);
+
+    color: #45bfe8;
+
+    font-size: 19px;
+}
+
+.mlmr-search-results--page
+.mlmr-search-empty {
+    padding: 22px;
+
+    border: 1px solid #dfe5e8;
+
+    background: #f5f7f8;
+
+    color: #555;
+}
+
+
+/* Mobile */
+@media (max-width: 767px) {
+
+    #search_popup {
+        max-height: 65vh;
+    }
+
+    .mlmr-search-page__heading {
+        padding: 24px 22px;
+    }
+
+    .mlmr-search-page__heading h1 {
+        font-size: 25px;
+    }
+}
+
+/* END MLMR COMPREHENSIVE SITE SEARCH V1 */

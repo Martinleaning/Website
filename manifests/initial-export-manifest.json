@@ -1,0 +1,830 @@
+[
+  {
+    "path": ".well-known/mcp/server-card.json",
+    "bytes": 4067,
+    "sha256": "8c00bb4a8f81a5fa856ee246aead8de30efe3a3a07a48240ee069b9f13d5661f",
+    "baseline": "new_or_outside_old_scope"
+  },
+  {
+    "path": "llms.txt",
+    "bytes": 6446,
+    "sha256": "6d4c472d9010e672ba67fa9ce1e52ccd1cb7d235ea846ad437ec1ed85ec10100",
+    "baseline": "match"
+  },
+  {
+    "path": "mlmr-mcp.php",
+    "bytes": 204,
+    "sha256": "90d92296140eb8265ba28b6adb60dfef009616a2404b5758dfb6b776f8986d55",
+    "baseline": "new_or_outside_old_scope"
+  },
+  {
+    "path": "modules/mlmraiaccessibility/index.php",
+    "bytes": 37,
+    "sha256": "9493adc782acf8afcaba72838a5fcd63f9991eee4655fcc4161256d21107c18d",
+    "baseline": "match"
+  },
+  {
+    "path": "modules/mlmraiaccessibility/mcp-server.php",
+    "bytes": 15230,
+    "sha256": "ab020139c36c994e1c651342080062f386027ef127b0cb5c1673c2ea1aeb05a8",
+    "baseline": "match"
+  },
+  {
+    "path": "modules/mlmraiaccessibility/mlmraiaccessibility.php",
+    "bytes": 22166,
+    "sha256": "12a9284895b5bfc1f960234fbf3608645e7ddea1feee0bbfb3953ba292ac699a",
+    "baseline": "match"
+  },
+  {
+    "path": "modules/mlmrcarrierpolicy/config.xml",
+    "bytes": 488,
+    "sha256": "3eb762aa4502c24b03e23f60ea4d3086df7a39659975cedd997182ad35d682c7",
+    "baseline": "match"
+  },
+  {
+    "path": "modules/mlmrcarrierpolicy/mlmrcarrierpolicy.php",
+    "bytes": 7111,
+    "sha256": "da44931c944db70a669f282fe9b86e60180ce96a18d4c0e2174da76bdabebb73",
+    "baseline": "match"
+  },
+  {
+    "path": "modules/mlmrcarrierpolicy/translations/en.php",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "baseline": "new_or_outside_old_scope"
+  },
+  {
+    "path": "modules/mlmrinsuredshipping/config.xml",
+    "bytes": 542,
+    "sha256": "4467b7812b4b794eb8103f07cd82029cb28fbd94b38217ceca9c5e9be630616e",
+    "baseline": "match"
+  },
+  {
+    "path": "modules/mlmrinsuredshipping/index.php",
+    "bytes": 37,
+    "sha256": "72a521ff8c53be26a11d1edfbf82dfc5bdea741009b47d792de969b0065fa9cf",
+    "baseline": "match"
+  },
+  {
+    "path": "modules/mlmrinsuredshipping/mlmrinsuredshipping.php",
+    "bytes": 56996,
+    "sha256": "c241b596c89341ce0c7ccacad4823f07da3c5048a0443af4efb9887524d4c732",
+    "baseline": "match"
+  },
+  {
+    "path": "modules/mlmrinsuredshipping/translations/en.php",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "baseline": "new_or_outside_old_scope"
+  },
+  {
+    "path": "modules/mlmrproductvariants/config.xml",
+    "bytes": 489,
+    "sha256": "72acbc1d2535cc4735dae70c5cadd2d37aff663d0ed0b0abe78330d52f59b835",
+    "baseline": "match"
+  },
+  {
+    "path": "modules/mlmrproductvariants/mlmrproductvariants.php",
+    "bytes": 15326,
+    "sha256": "8e0973fa06b0797e654e47746b10b51cec93e77e7c9054c09fefe7f0a17af9ea",
+    "baseline": "match"
+  },
+  {
+    "path": "modules/mlmrproductvariants/translations/en.php",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "baseline": "new_or_outside_old_scope"
+  },
+  {
+    "path": "modules/mlmrriggingpackage/classes/MlmrRiggingPageCopy.php",
+    "bytes": 19981,
+    "sha256": "597a7e1aa085a8f3a919c02bef975f5e4a62f3f1af435fdd9962e306a3495638",
+    "baseline": "match"
+  },
+  {
+    "path": "modules/mlmrriggingpackage/config.xml",
+    "bytes": 477,
+    "sha256": "7383739f51f68a0f1c346960d96b8fadba646baff2163dc27a4f60e1654ff207",
+    "baseline": "match"
+  },
+  {
+    "path": "modules/mlmrriggingpackage/controllers/front/add.php",
+    "bytes": 16955,
+    "sha256": "6af0c013eeeeab708c9416ba4c8b2d63b819054702308ad35e35a9e04b6045b9",
+    "baseline": "match"
+  },
+  {
+    "path": "modules/mlmrriggingpackage/controllers/front/packageindex.php",
+    "bytes": 2778,
+    "sha256": "a31258b2e49160c076ed62c5afcd686cf73686c0b6a774916e4012c575cad0c8",
+    "baseline": "match"
+  },
+  {
+    "path": "modules/mlmrriggingpackage/controllers/front/yachtpackage.php",
+    "bytes": 11664,
+    "sha256": "733508611c50b64ae3b5117c7bdd641657fb12116671740a6533ce486c877a4c",
+    "baseline": "match"
+  },
+  {
+    "path": "modules/mlmrriggingpackage/mlmrriggingpackage.php",
+    "bytes": 142134,
+    "sha256": "430e92d836be60bad1b46957196d42fa0286d404eb63444b4e6145a68d3076d8",
+    "baseline": "match"
+  },
+  {
+    "path": "modules/mlmrriggingpackage/translations/en.php",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "baseline": "new_or_outside_old_scope"
+  },
+  {
+    "path": "modules/mlmrriggingpackage/views/templates/front/package-index.tpl",
+    "bytes": 8311,
+    "sha256": "3bf3da38cc9223e18a5e19ed1aac69b637061d735a0b3ae9c88acae3754032c8",
+    "baseline": "match"
+  },
+  {
+    "path": "modules/mlmrriggingpackage/views/templates/front/yacht-package.tpl",
+    "bytes": 2993,
+    "sha256": "21e0e0704f90286e601e906e0d2a03f919a0a459a9fe568707e0d6bf101e2d9a",
+    "baseline": "match"
+  },
+  {
+    "path": "modules/mlmrriggingpackage/views/templates/hook/admin-order-packages.tpl",
+    "bytes": 3264,
+    "sha256": "4811ee3a4ac12877d1b4cc73bce2d1d8b0d30e84328c703918d430e821fd28cc",
+    "baseline": "match"
+  },
+  {
+    "path": "modules/mlmrriggingpackage/views/templates/hook/package-yacht.tpl",
+    "bytes": 63250,
+    "sha256": "20eda84d2a8773f4b473c83559b601f971b46d87e16c221908186f714a98ee0d",
+    "baseline": "match"
+  },
+  {
+    "path": "modules/mlmrriggingpackage/views/templates/hook/package.tpl",
+    "bytes": 25446,
+    "sha256": "94183372f41b9a0131831b42c95f93fa625f2fd31522ca45216e51b92f6062c6",
+    "baseline": "match"
+  },
+  {
+    "path": "modules/mlmrsearch/config.xml",
+    "bytes": 526,
+    "sha256": "b81c9dde664a52206531e0e2ca24fa4999622b0facc8af577b162441457e865e",
+    "baseline": "match"
+  },
+  {
+    "path": "modules/mlmrsearch/controllers/front/ajax.php",
+    "bytes": 878,
+    "sha256": "a3e0bf717865e9a4daaebf063511c5dbcece2dea703a0984380e7af5cc39b2b4",
+    "baseline": "match"
+  },
+  {
+    "path": "modules/mlmrsearch/controllers/front/results.php",
+    "bytes": 3410,
+    "sha256": "cbe6086e66ee23a19070335b457c8dab158341440c0ec60a4168ca5d3e058798",
+    "baseline": "match"
+  },
+  {
+    "path": "modules/mlmrsearch/mlmrsearch.php",
+    "bytes": 47348,
+    "sha256": "6599931c698b2d4b09b6d22d47f3d4286c86f8f4fe282268e154f50f70f86712",
+    "baseline": "match"
+  },
+  {
+    "path": "modules/mlmrsearch/views/css/mlmrsearch.css",
+    "bytes": 4747,
+    "sha256": "38af2860babbe1f2dda809a758c91ae556803714f82d11e1e3c25f07559df72d",
+    "baseline": "match"
+  },
+  {
+    "path": "modules/mlmrsearch/views/js/mlmrsearch.js",
+    "bytes": 10449,
+    "sha256": "7a3a222526b015a9739a294ea9ef6852d3719063960c4e22e197bdc8b0317f95",
+    "baseline": "match"
+  },
+  {
+    "path": "modules/mlmrsearch/views/templates/front/results.tpl",
+    "bytes": 1029,
+    "sha256": "c9eecf4cffe0532323a90350dfdc5ff5274def05c889894cbc50ed16488580f9",
+    "baseline": "match"
+  },
+  {
+    "path": "modules/mlmrtracking/config.xml",
+    "bytes": 482,
+    "sha256": "b79862b9db761cd99a9c1ecfa6afa2231e1b2a5b148abf812a2d37a0a1b99592",
+    "baseline": "match"
+  },
+  {
+    "path": "modules/mlmrtracking/mlmrtracking.php",
+    "bytes": 47346,
+    "sha256": "a9714e765cca7c4ff3a1184a951de06c97363c63d8cf4d88a0e8e371e7afd760",
+    "baseline": "match"
+  },
+  {
+    "path": "modules/riggingselector/config.xml",
+    "bytes": 484,
+    "sha256": "9b1210297ce093693512a0bff1467e4dead3d7bc97e8eef967b662fad434dbd0",
+    "baseline": "match"
+  },
+  {
+    "path": "modules/riggingselector/controllers/front/homefinder.php",
+    "bytes": 1003,
+    "sha256": "a71bca53bf9961faaf72d2d73ceb348f138b4ef6847f26a59fef889e2fe4ac01",
+    "baseline": "match"
+  },
+  {
+    "path": "modules/riggingselector/controllers/front/index.php",
+    "bytes": 6,
+    "sha256": "00aba3928cd622ad67c0f81ecd5aa8699e07f8f4908c045fe34f6a2dc0067b37",
+    "baseline": "match"
+  },
+  {
+    "path": "modules/riggingselector/controllers/front/selector.php",
+    "bytes": 1267,
+    "sha256": "f0c05e5eb9dcc5462b389a2df77822960175281eaa05c23d205571de6600774f",
+    "baseline": "match"
+  },
+  {
+    "path": "modules/riggingselector/controllers/index.php",
+    "bytes": 28,
+    "sha256": "bd48c24ce4500e60d2524571756787283f0d3fbfa50b116331309c09773f0cd1",
+    "baseline": "match"
+  },
+  {
+    "path": "modules/riggingselector/index.php",
+    "bytes": 28,
+    "sha256": "bd48c24ce4500e60d2524571756787283f0d3fbfa50b116331309c09773f0cd1",
+    "baseline": "match"
+  },
+  {
+    "path": "modules/riggingselector/riggingselector.php",
+    "bytes": 118558,
+    "sha256": "22d06924b59088f216661f0a5cc8291228d9c3a9d04812ee2e30b87fc875049f",
+    "baseline": "match"
+  },
+  {
+    "path": "modules/riggingselector/translations/en.php",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "baseline": "new_or_outside_old_scope"
+  },
+  {
+    "path": "modules/riggingselector/upgrade/index.php",
+    "bytes": 12,
+    "sha256": "d736386b66a43fa3ab63897429e32b5f4e26a67edf08cfcfaa77c8178dc55aaf",
+    "baseline": "match"
+  },
+  {
+    "path": "modules/riggingselector/upgrade/upgrade-1.6.10.php",
+    "bytes": 238,
+    "sha256": "2cf4d77ab68a066ca73417e346ddb2e77a04afebe8bc23331b230b6185165b3f",
+    "baseline": "match"
+  },
+  {
+    "path": "modules/riggingselector/upgrade/upgrade-1.6.11.php",
+    "bytes": 107,
+    "sha256": "e2552bae66a5b3e7cd1b4e838bbef81929905601e8e00d3b9101d4c5a3129401",
+    "baseline": "match"
+  },
+  {
+    "path": "modules/riggingselector/upgrade/upgrade-1.6.12.php",
+    "bytes": 108,
+    "sha256": "080b773c0d6454681509011722c7e5f8e16e644c854ffda88a013063135138da",
+    "baseline": "match"
+  },
+  {
+    "path": "modules/riggingselector/upgrade/upgrade-1.6.4.php",
+    "bytes": 214,
+    "sha256": "1a2524d0a2275532eae7c0d75df08d8d89ab6a803ce384a75e7b7524af80efe7",
+    "baseline": "match"
+  },
+  {
+    "path": "modules/riggingselector/upgrade/upgrade-1.6.5.php",
+    "bytes": 253,
+    "sha256": "2d25d2adffe5c0a2c3086046cea87fdf169d5d2a0829558ece9aa106dfb59444",
+    "baseline": "match"
+  },
+  {
+    "path": "modules/riggingselector/upgrade/upgrade-1.6.6.php",
+    "bytes": 782,
+    "sha256": "3880ed60d7a641365a238f332f822aebccf6b9ea4b854c7211ef572aef5edb6a",
+    "baseline": "match"
+  },
+  {
+    "path": "modules/riggingselector/upgrade/upgrade-1.6.7.php",
+    "bytes": 532,
+    "sha256": "0a77cd689fe6ab4a7905b987d0994ae9eec517edf936911563a686937eec808b",
+    "baseline": "match"
+  },
+  {
+    "path": "modules/riggingselector/upgrade/upgrade-1.6.8.php",
+    "bytes": 258,
+    "sha256": "91430f3ebb1fbcc4eea9f4cd712190ed1fc3f0e2196a44451de91c3d50e41a47",
+    "baseline": "match"
+  },
+  {
+    "path": "modules/riggingselector/upgrade/upgrade-1.6.9.php",
+    "bytes": 423,
+    "sha256": "561d8bdbfb5a643db2ba8c60b5ce440d0ba2361884d8c572621430b7bf297713",
+    "baseline": "match"
+  },
+  {
+    "path": "modules/riggingselector/views/css/index.php",
+    "bytes": 6,
+    "sha256": "00aba3928cd622ad67c0f81ecd5aa8699e07f8f4908c045fe34f6a2dc0067b37",
+    "baseline": "match"
+  },
+  {
+    "path": "modules/riggingselector/views/css/riggingselector.css",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "baseline": "match"
+  },
+  {
+    "path": "modules/riggingselector/views/data/boats.json",
+    "bytes": 3264260,
+    "sha256": "6e699c009495f74b204eab537915dba8a3d7b049e54f6c555b41764e52b3c46c",
+    "baseline": "match"
+  },
+  {
+    "path": "modules/riggingselector/views/data/index.php",
+    "bytes": 6,
+    "sha256": "00aba3928cd622ad67c0f81ecd5aa8699e07f8f4908c045fe34f6a2dc0067b37",
+    "baseline": "match"
+  },
+  {
+    "path": "modules/riggingselector/views/data/mlmr-home-guide-choices-v1.json",
+    "bytes": 44440,
+    "sha256": "d4811e04ba9b1a49197187b47da11217ab68f0b72a3be27c5d1554ff29c8569d",
+    "baseline": "match"
+  },
+  {
+    "path": "modules/riggingselector/views/data/mlmr-home-guide-manufacturers-v1.json",
+    "bytes": 407,
+    "sha256": "d085f2c19f71ed0f93d2d72e37b00357ed763556afbf636c8ba6ff138fa12cd3",
+    "baseline": "match"
+  },
+  {
+    "path": "modules/riggingselector/views/data/mlmr-home-package-choices-v1.json",
+    "bytes": 48885,
+    "sha256": "17fa135fcf2fae39f46d42bb23333fdb65d4c7891a6d5463d3bb2304d79805ed",
+    "baseline": "match"
+  },
+  {
+    "path": "modules/riggingselector/views/data/mlmr-home-package-manufacturers-v1.json",
+    "bytes": 407,
+    "sha256": "d085f2c19f71ed0f93d2d72e37b00357ed763556afbf636c8ba6ff138fa12cd3",
+    "baseline": "match"
+  },
+  {
+    "path": "modules/riggingselector/views/data/rigging-benchmarks.json",
+    "bytes": 4023,
+    "sha256": "bf88e5f176e801dd2a5bbc4ffab5cbe89afa70c1bdd423c3dee17b89a695b30d",
+    "baseline": "match"
+  },
+  {
+    "path": "modules/riggingselector/views/index.php",
+    "bytes": 28,
+    "sha256": "bd48c24ce4500e60d2524571756787283f0d3fbfa50b116331309c09773f0cd1",
+    "baseline": "match"
+  },
+  {
+    "path": "modules/riggingselector/views/js/home-yacht-finders-fetch-v1.js",
+    "bytes": 10468,
+    "sha256": "8fcc48712816789d77dc577143f86d7c02b0a79a401a5a12a88b7122c4f5cb0c",
+    "baseline": "match"
+  },
+  {
+    "path": "modules/riggingselector/views/js/home-yacht-finders-lazy-v2.js",
+    "bytes": 8472,
+    "sha256": "bda6bb61dd3612bf92e7b358f17ad14d85f40a66c340b07a4a229cad0b94910f",
+    "baseline": "match"
+  },
+  {
+    "path": "modules/riggingselector/views/js/home-yacht-finders-static-v1.js",
+    "bytes": 11719,
+    "sha256": "b2e775414b0e815b0b1dfb761fea377e671bbceb4d59a39deaef8d0cd347f93f",
+    "baseline": "match"
+  },
+  {
+    "path": "modules/riggingselector/views/js/home-yacht-finders.js",
+    "bytes": 7262,
+    "sha256": "0d336748b2df887a38939773c65b8505af34bc4ccf7bd657f9186d8dc1411797",
+    "baseline": "match"
+  },
+  {
+    "path": "modules/riggingselector/views/js/index.php",
+    "bytes": 6,
+    "sha256": "00aba3928cd622ad67c0f81ecd5aa8699e07f8f4908c045fe34f6a2dc0067b37",
+    "baseline": "match"
+  },
+  {
+    "path": "modules/riggingselector/views/js/pricing.json",
+    "bytes": 2937,
+    "sha256": "99cc6f2b4320b15d9b571c225538b0b8462adcece642b953634675ec705b029c",
+    "baseline": "match"
+  },
+  {
+    "path": "modules/riggingselector/views/js/riggingselector.boot.js",
+    "bytes": 1857,
+    "sha256": "4110859a9a2222759c8feddac68dd45dc5cfe0bd2d4256a4b69e69125737eed4",
+    "baseline": "match"
+  },
+  {
+    "path": "modules/riggingselector/views/js/riggingselector.full.MLMR_DESIGN_RATIONALISATION_V1_20261029-191220.js",
+    "bytes": 126013,
+    "sha256": "7a46730cd706dc6ec9475f7cfeeef4a8e99a51490ec4858ff2008f555145f3bd",
+    "baseline": "match"
+  },
+  {
+    "path": "modules/riggingselector/views/js/riggingselector.full.info-box-v2.js",
+    "bytes": 125953,
+    "sha256": "a30fbf990fa7c6e5f48f822d25c684cf6617e273577e2e554facdf7fb5d06971",
+    "baseline": "match"
+  },
+  {
+    "path": "modules/riggingselector/views/js/riggingselector.full.info-box-v3.js",
+    "bytes": 138670,
+    "sha256": "b90ac1c34dc4a40876ac6df9d8d5de676734941c0060b05ba751a66235d080ca",
+    "baseline": "match"
+  },
+  {
+    "path": "modules/riggingselector/views/js/riggingselector.full.js",
+    "bytes": 126013,
+    "sha256": "7a46730cd706dc6ec9475f7cfeeef4a8e99a51490ec4858ff2008f555145f3bd",
+    "baseline": "match"
+  },
+  {
+    "path": "modules/riggingselector/views/js/rs-text.json",
+    "bytes": 949,
+    "sha256": "14d875ffd8a2fb0d8b2b5c29b8856764da7ca3d05bc433721c9fbe3faf39ba1c",
+    "baseline": "match"
+  },
+  {
+    "path": "modules/riggingselector/views/templates/front/index.php",
+    "bytes": 6,
+    "sha256": "00aba3928cd622ad67c0f81ecd5aa8699e07f8f4908c045fe34f6a2dc0067b37",
+    "baseline": "match"
+  },
+  {
+    "path": "modules/riggingselector/views/templates/front/selector.tpl",
+    "bytes": 336,
+    "sha256": "d682ca3631ce220a0dd94308ef45de33c846cb9a76c9bd7e9bf629f4757c26a0",
+    "baseline": "match"
+  },
+  {
+    "path": "modules/riggingselector/views/templates/front/selector16.tpl",
+    "bytes": 3517,
+    "sha256": "cfc234aea7e79bd33ce5d05983beb7a6c48ea2a633740a3c8888c037e384c05a",
+    "baseline": "match"
+  },
+  {
+    "path": "modules/riggingselector/views/templates/front/selector_inner.tpl",
+    "bytes": 6780,
+    "sha256": "fc088c48a32854a5585f2bf6efbe7e8c7139c98bd81fd745dd8aea3144be75bc",
+    "baseline": "match"
+  },
+  {
+    "path": "modules/riggingselector/views/templates/front/selector_simple.tpl",
+    "bytes": 409,
+    "sha256": "d43ec0c8924b980dd9942a8ab23f16413c31048ea1de320226bf0940d96eae8a",
+    "baseline": "match"
+  },
+  {
+    "path": "modules/riggingselector/views/templates/front/selector_theme.tpl",
+    "bytes": 550,
+    "sha256": "eae8553b8e24c8552b35894f8731237f4aeb344f446a98399a7a84e7740fb77e",
+    "baseline": "match"
+  },
+  {
+    "path": "modules/riggingselector/views/templates/front/seo_boat_summary.tpl",
+    "bytes": 7562,
+    "sha256": "22433bef131954b1ebd999c5328d1df1cfadcd2d38706d83507c8d00f3831931",
+    "baseline": "match"
+  },
+  {
+    "path": "modules/riggingselector/views/templates/hook/home-yacht-finders.tpl",
+    "bytes": 7200,
+    "sha256": "058634af87413f119b7acc7909ee3e49eac6cd3b18db73406bb92ea4e6bd1a1d",
+    "baseline": "match"
+  },
+  {
+    "path": "modules/riggingselector/views/templates/index.php",
+    "bytes": 28,
+    "sha256": "bd48c24ce4500e60d2524571756787283f0d3fbfa50b116331309c09773f0cd1",
+    "baseline": "match"
+  },
+  {
+    "path": "override/classes/Carrier.php",
+    "bytes": 2369,
+    "sha256": "10b3c159b6c7b5a1f0fb55ff2a2c93af06bdd6c28cd45bc8ad0456c3dd6f5b16",
+    "baseline": "match"
+  },
+  {
+    "path": "override/classes/Cart.php",
+    "bytes": 1708,
+    "sha256": "4d388031d100906330994c2e50ec08e8a962fa85cf912ec772c748f7b152c2c7",
+    "baseline": "match"
+  },
+  {
+    "path": "override/classes/Hook.php",
+    "bytes": 3330,
+    "sha256": "34d9ab6bf14c8cf57b60185e6b3dd0906cd4f7829bb91830cebd1fd171157323",
+    "baseline": "match"
+  },
+  {
+    "path": "override/classes/Media.php",
+    "bytes": 1514,
+    "sha256": "c8aa4508b76d9eab94f6a17e293f45fe700a81e38661ad3ddfa800691de8c7ff",
+    "baseline": "match"
+  },
+  {
+    "path": "override/classes/Product.php",
+    "bytes": 1765,
+    "sha256": "51352436da135c1683ca1d19a6a36148704ac11f6cee7f85b8025e4e4a478341",
+    "baseline": "match"
+  },
+  {
+    "path": "override/classes/index.php",
+    "bytes": 1369,
+    "sha256": "47a20a732cc9087e6a9a1a15f67c9b5fb03db7e3ce2a840c612538476f477bf9",
+    "baseline": "match"
+  },
+  {
+    "path": "override/index.php",
+    "bytes": 1369,
+    "sha256": "47a20a732cc9087e6a9a1a15f67c9b5fb03db7e3ce2a840c612538476f477bf9",
+    "baseline": "match"
+  },
+  {
+    "path": "robots.txt",
+    "bytes": 2930,
+    "sha256": "8484ccd3c4d03a6c63ee19f85f1263f543ac6c4cd6835527fed4be7363b86fdb",
+    "baseline": "match"
+  },
+  {
+    "path": "themes/child_SmartStore/assets/css/custom.css",
+    "bytes": 772117,
+    "sha256": "38414f39a010ab7f71dc73db6ea3f674f2e55ff9c1aacf61bac93844b33fc1fb",
+    "baseline": "match"
+  },
+  {
+    "path": "themes/child_SmartStore/assets/css/index.php",
+    "bytes": 1369,
+    "sha256": "47a20a732cc9087e6a9a1a15f67c9b5fb03db7e3ce2a840c612538476f477bf9",
+    "baseline": "match"
+  },
+  {
+    "path": "themes/child_SmartStore/assets/css/mlmr-mooring-v10-header-versioned.css",
+    "bytes": 3710,
+    "sha256": "71dd28a6b70868273e74c7f48db4784106b47fee46077f56bad10e7e9e4df923",
+    "baseline": "match"
+  },
+  {
+    "path": "themes/child_SmartStore/assets/css/mlmr_h1_v6_verified_ssh.py",
+    "bytes": 5518,
+    "sha256": "511e46355272da42c4b466c188b9382575e558098684ae1f5ed2b4a85ed65086",
+    "baseline": "new_or_outside_old_scope"
+  },
+  {
+    "path": "themes/child_SmartStore/assets/index.php",
+    "bytes": 1369,
+    "sha256": "47a20a732cc9087e6a9a1a15f67c9b5fb03db7e3ce2a840c612538476f477bf9",
+    "baseline": "match"
+  },
+  {
+    "path": "themes/child_SmartStore/assets/js/mlmr-design-rationalisation-v1.js",
+    "bytes": 140066,
+    "sha256": "e12649da189756ec157c5026de7a7af89059bd1ea450f762f18c9f4c8fe781c8",
+    "baseline": "match"
+  },
+  {
+    "path": "themes/child_SmartStore/assets/js/mlmr-dynamicproduct.js",
+    "bytes": 104058,
+    "sha256": "279ade6cdcf227934cc4b0c66ccd1f0469cb9dd92125b60eba855c9dcc9dc019",
+    "baseline": "match"
+  },
+  {
+    "path": "themes/child_SmartStore/assets/js/mlmr-rigging-cost-disclaimer-v7.js",
+    "bytes": 2767,
+    "sha256": "0b219c49906cb7f87dc912a0caf67d5314f4d496fee6bdd5c02c677157f8b7cf",
+    "baseline": "match"
+  },
+  {
+    "path": "themes/child_SmartStore/assets/js/mlmr-rigging-cost-hero-v3.js",
+    "bytes": 3478,
+    "sha256": "072c50d08c5c2b5602674fbdca73977e854dcb46da7929af3cdcb6a8432b26de",
+    "baseline": "match"
+  },
+  {
+    "path": "themes/child_SmartStore/assets/js/mlmr-rigging-cost-results-v1.js",
+    "bytes": 2975,
+    "sha256": "80e367adafe609b42bacf2610c738578398b35bc503e051572f2d74d59515e1e",
+    "baseline": "match"
+  },
+  {
+    "path": "themes/child_SmartStore/assets/js/mlmr-rigging-product-intro-r51.js",
+    "bytes": 12807,
+    "sha256": "28c0ed0d101b6b93a5a6a429bdc07c44750a591630a0a752b2835850efd60b01",
+    "baseline": "match"
+  },
+  {
+    "path": "themes/child_SmartStore/assets/js/mlmr-yacht-estimate-v10.js",
+    "bytes": 3844,
+    "sha256": "6a672c5434e15234bc8e0e83a096d56cff72beb907a79274eeb9b30cb60da70d",
+    "baseline": "match"
+  },
+  {
+    "path": "themes/child_SmartStore/config/index.php",
+    "bytes": 1369,
+    "sha256": "47a20a732cc9087e6a9a1a15f67c9b5fb03db7e3ce2a840c612538476f477bf9",
+    "baseline": "match"
+  },
+  {
+    "path": "themes/child_SmartStore/config/theme.yml",
+    "bytes": 139,
+    "sha256": "5e779e6c166543e271024c5fb60b7f0d23e1a6739c6ce17e1a4d0ea2bbc42358",
+    "baseline": "match"
+  },
+  {
+    "path": "themes/child_SmartStore/index.php",
+    "bytes": 1369,
+    "sha256": "47a20a732cc9087e6a9a1a15f67c9b5fb03db7e3ce2a840c612538476f477bf9",
+    "baseline": "match"
+  },
+  {
+    "path": "themes/child_SmartStore/modules/boncategory/views/templates/hook/boncategory.tpl",
+    "bytes": 4927,
+    "sha256": "9652e7d94388e95280d31a8af8bd53ca46f2bfaa53a3983e07be87b5e8fb648b",
+    "baseline": "match"
+  },
+  {
+    "path": "themes/child_SmartStore/modules/bonslick/views/templates/hook/bonslick-front.tpl",
+    "bytes": 9551,
+    "sha256": "c68874f82b96ee5ff12a20b11c05d99ce88faeb429d7221ad3a76333332eae50",
+    "baseline": "match"
+  },
+  {
+    "path": "themes/child_SmartStore/modules/homecategory/views/templates/hook/homecategory-home.tpl",
+    "bytes": 13216,
+    "sha256": "6e26084b937cd522aaad8b5dd0ad26be8d69995dec7ca973c9ed75396ab88773",
+    "baseline": "match"
+  },
+  {
+    "path": "themes/child_SmartStore/modules/ps_shoppingcart/modal.tpl",
+    "bytes": 5114,
+    "sha256": "469918aa7c90b0f5d5ba58ad668eb63832de1c536bb42ed1bfdede9290cc3398",
+    "baseline": "match"
+  },
+  {
+    "path": "themes/child_SmartStore/templates/_partials/footer.tpl",
+    "bytes": 6096,
+    "sha256": "23be7fe5a3711d2df759efb1a89fe50296e44015fab0b2a67bf4e101686116ec",
+    "baseline": "match"
+  },
+  {
+    "path": "themes/child_SmartStore/templates/_partials/head.tpl",
+    "bytes": 4357,
+    "sha256": "353092c062063bcb9f1d599f3e548f166cd1301f604432fbd59cc042a4680d9d",
+    "baseline": "match"
+  },
+  {
+    "path": "themes/child_SmartStore/templates/_partials/header.tpl",
+    "bytes": 4183,
+    "sha256": "0267b407b1569b03c96692f50eb4298da6b21b5d70c6d4f4cfdf4d25d39486f5",
+    "baseline": "match"
+  },
+  {
+    "path": "themes/child_SmartStore/templates/_partials/microdata/head-jsonld.tpl",
+    "bytes": 16093,
+    "sha256": "352c39d1dd6e9d836fef849f679a991fb8cc5e3805f6545dae07acfcb90dcc57",
+    "baseline": "match"
+  },
+  {
+    "path": "themes/child_SmartStore/templates/_partials/microdata/product-jsonld.tpl",
+    "bytes": 5766,
+    "sha256": "75f2151b21eb7e21b2aa050f2874f22ba2ab7f40b1cf940766f9299a1a9ea1da",
+    "baseline": "match"
+  },
+  {
+    "path": "themes/child_SmartStore/templates/_partials/mlmr-preferred-image.tpl",
+    "bytes": 24370,
+    "sha256": "2a4f230b7b4cb9bc5e8d027a6e80b3de9745d93cef70661b8e2d08ed60d11d12",
+    "baseline": "match"
+  },
+  {
+    "path": "themes/child_SmartStore/templates/_partials/stylesheets.tpl",
+    "bytes": 15839,
+    "sha256": "26ed7c3bc7354ae5ed8ac0161675c8c7dc93e0d771e47c70194d92a6b9dad9a9",
+    "baseline": "match"
+  },
+  {
+    "path": "themes/child_SmartStore/templates/catalog/_partials/category-header.MLMR_DESIGN_RATIONALISATION_V1_20261029-191220.tpl",
+    "bytes": 9952,
+    "sha256": "ff52f6376aa597fc7c6a1f5d9a14cdb775e0430f1c96433de05b834d126c1cd2",
+    "baseline": "match"
+  },
+  {
+    "path": "themes/child_SmartStore/templates/catalog/_partials/category-header.tpl",
+    "bytes": 63362,
+    "sha256": "85e5abadb6dac7bc2aead7fa7b36fd3f10821731f4809a905d290cecb908234c",
+    "baseline": "match"
+  },
+  {
+    "path": "themes/child_SmartStore/templates/catalog/_partials/miniatures/product.tpl",
+    "bytes": 99,
+    "sha256": "e2b8a1510db1814c55ad83114170540ba942ddc5047e2178e92c6039d2ecb60a",
+    "baseline": "match"
+  },
+  {
+    "path": "themes/child_SmartStore/templates/catalog/_partials/products.tpl",
+    "bytes": 5013,
+    "sha256": "86f0976e110c386ce0f3729fafe3b0edd528f2a928c3f95651e8035670211e2f",
+    "baseline": "match"
+  },
+  {
+    "path": "themes/child_SmartStore/templates/catalog/_partials/subcategories.tpl",
+    "bytes": 5038,
+    "sha256": "d8301ae1c47a2144eaaac33663fa6d07176f8eecda56547466235cc6d97faf4b",
+    "baseline": "match"
+  },
+  {
+    "path": "themes/child_SmartStore/templates/checkout/_partials/cart-detailed-product-line.tpl",
+    "bytes": 10098,
+    "sha256": "05ca607b64a1b5b29d758eff6bf1b53b286ebc0988fa7e8f685b2d6702da6cc7",
+    "baseline": "match"
+  },
+  {
+    "path": "themes/child_SmartStore/templates/checkout/_partials/cart-detailed-totals.tpl",
+    "bytes": 3638,
+    "sha256": "9ba8ffa890a2e56110b745110067130e3cd4fa09f603febee1ddcd4db1d1553d",
+    "baseline": "match"
+  },
+  {
+    "path": "themes/child_SmartStore/templates/checkout/_partials/cart-summary-product-line.tpl",
+    "bytes": 10922,
+    "sha256": "11d1f47052264e22f86c4628d9de2a6a668799b44e0fbd25e50123281b5c13ca",
+    "baseline": "match"
+  },
+  {
+    "path": "themes/child_SmartStore/templates/checkout/_partials/cart-summary.tpl",
+    "bytes": 2954,
+    "sha256": "560b063d70dc6e5ddc5fd6087fc1228df5d29f9e93d978e6b4cde01966536209",
+    "baseline": "match"
+  },
+  {
+    "path": "themes/child_SmartStore/templates/checkout/_partials/order-confirmation-table.tpl",
+    "bytes": 11823,
+    "sha256": "04b15c664c64aee848409177efb0ca40838fae7f7052205284deceff79544097",
+    "baseline": "match"
+  },
+  {
+    "path": "themes/child_SmartStore/templates/checkout/_partials/order-final-summary.tpl",
+    "bytes": 4758,
+    "sha256": "e7315958b9aea95e44c530881e010e105bc9ebd13579cef9bd878a6d4451376d",
+    "baseline": "match"
+  },
+  {
+    "path": "themes/child_SmartStore/templates/checkout/_partials/steps/payment.tpl",
+    "bytes": 13262,
+    "sha256": "16d5a0cf771f0ad293b5bf220f36cf55090e1d18440ef5d276b31a5c5adf102f",
+    "baseline": "match"
+  },
+  {
+    "path": "themes/child_SmartStore/templates/checkout/_partials/steps/shipping.tpl",
+    "bytes": 6797,
+    "sha256": "e229cd8ac12e4d6165d39177691c1ded638e89a8c18d9becd7b2cd12e96bd46f",
+    "baseline": "match"
+  },
+  {
+    "path": "themes/child_SmartStore/templates/checkout/cart.tpl",
+    "bytes": 3362,
+    "sha256": "8a13e579daa5702412fa09101edf58265db56013df86ffbc364ceb779bb9aff7",
+    "baseline": "match"
+  },
+  {
+    "path": "themes/child_SmartStore/templates/checkout/checkout.tpl",
+    "bytes": 3350,
+    "sha256": "796eeae2cfd001dff696dcc00cc74a7a4aca7314ad11be6a7965d6199f3b62b9",
+    "baseline": "match"
+  },
+  {
+    "path": "themes/child_SmartStore/templates/cms/category.tpl",
+    "bytes": 14658,
+    "sha256": "02254705b3fc6a1f268b6e9551252f4ec42305a1b6f0ab5b514f9449148e404d",
+    "baseline": "match"
+  },
+  {
+    "path": "themes/child_SmartStore/templates/cms/page.tpl",
+    "bytes": 2891,
+    "sha256": "e387c8d11c7a88fe8d4d4707dec8da154a174917c9639a5f8785cfbafdcafcd0",
+    "baseline": "match"
+  },
+  {
+    "path": "themes/child_SmartStore/templates/index.tpl",
+    "bytes": 3494,
+    "sha256": "eed8a291729dea5ccd43adf4a66e21eaf53b6db004422fb2b94130a26ac136fe",
+    "baseline": "match"
+  }
+]

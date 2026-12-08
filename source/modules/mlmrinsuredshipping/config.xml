@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<module>
+    <name>mlmrinsuredshipping</name>
+    <displayName><![CDATA[MLMR Insured Long/Large &amp; Heavy Shipping]]></displayName>
+    <version><![CDATA[1.1.0]]></version>
+    <description><![CDATA[Calculates insured worldwide delivery for furlers, winches and other specialist items.]]></description>
+    <author><![CDATA[Martin Leaning Masts & Rigging]]></author>
+    <tab><![CDATA[shipping_logistics]]></tab>
+    <is_configurable>1</is_configurable>
+    <need_instance>1</need_instance>
+</module>

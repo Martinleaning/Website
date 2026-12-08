@@ -1,0 +1,163 @@
+[
+  {
+    "manufacturer": "Hunter",
+    "model": "Delta 25",
+    "standing_rigging_cost_ex_vat": 776.81,
+    "wire_type": "1x19",
+    "date_estimate_produced": "2026-01-20"
+  },
+  {
+    "manufacturer": "Moody",
+    "model": "34",
+    "standing_rigging_cost_ex_vat": 1754.48,
+    "wire_type": "1x19",
+    "date_estimate_produced": "2026-01-20"
+  },
+  {
+    "manufacturer": "Westerly",
+    "model": "Corsair",
+    "standing_rigging_cost_ex_vat": 2557.16,
+    "wire_type": "1x19",
+    "date_estimate_produced": "2026-01-19"
+  },
+  {
+    "manufacturer": "Bavaria",
+    "model": "Cruiser 32",
+    "standing_rigging_cost_ex_vat": 1748.6,
+    "wire_type": "1x19",
+    "date_estimate_produced": "2026-01-19"
+  },
+  {
+    "manufacturer": "Bavaria",
+    "model": "36",
+    "standing_rigging_cost_ex_vat": 2489.4,
+    "wire_type": "1x19",
+    "date_estimate_produced": "2026-01-15"
+  },
+  {
+    "manufacturer": "Westerly",
+    "model": "Ocean 49",
+    "standing_rigging_cost_ex_vat": 5008.18,
+    "wire_type": "1x19",
+    "date_estimate_produced": "2026-01-14"
+  },
+  {
+    "manufacturer": "Dehler",
+    "model": "34",
+    "standing_rigging_cost_ex_vat": 1733.73,
+    "wire_type": "1x19",
+    "date_estimate_produced": "2026-01-13"
+  },
+  {
+    "manufacturer": "Swan",
+    "model": "46 MkII",
+    "standing_rigging_cost_ex_vat": 22195.08,
+    "wire_type": "Rod & 1x19",
+    "date_estimate_produced": "2026-01-13"
+  },
+  {
+    "manufacturer": "J/Boats",
+    "model": "J/109",
+    "standing_rigging_cost_ex_vat": 7801.88,
+    "wire_type": "Rod",
+    "date_estimate_produced": "2026-01-13"
+  },
+  {
+    "manufacturer": "Bavaria",
+    "model": "39C",
+    "standing_rigging_cost_ex_vat": 2966,
+    "wire_type": "1x19",
+    "date_estimate_produced": "2026-01-05"
+  },
+  {
+    "manufacturer": "Hallberg-Rassy",
+    "model": "312",
+    "standing_rigging_cost_ex_vat": 1934.46,
+    "wire_type": "1x19",
+    "date_estimate_produced": "2026-01-04"
+  },
+  {
+    "manufacturer": "Moody",
+    "model": "S38",
+    "standing_rigging_cost_ex_vat": 4985.72,
+    "wire_type": "1x19",
+    "date_estimate_produced": "2025-12-16"
+  },
+  {
+    "manufacturer": "Frers & Cibils",
+    "model": "44 Ketch",
+    "standing_rigging_cost_ex_vat": 4821.21,
+    "wire_type": "1x19",
+    "date_estimate_produced": "2025-12-16"
+  },
+  {
+    "manufacturer": "Catalina",
+    "model": "320",
+    "standing_rigging_cost_ex_vat": 3221.77,
+    "wire_type": "1x19",
+    "date_estimate_produced": "2025-12-16"
+  },
+  {
+    "manufacturer": "Moody",
+    "model": "336",
+    "standing_rigging_cost_ex_vat": 2791.62,
+    "wire_type": "1x19",
+    "date_estimate_produced": "2025-12-16"
+  },
+  {
+    "manufacturer": "Hanse",
+    "model": "370",
+    "standing_rigging_cost_ex_vat": 3468.81,
+    "wire_type": "1x19",
+    "date_estimate_produced": "2025-12-04"
+  },
+  {
+    "manufacturer": "Westerly",
+    "model": "Overlord 41",
+    "standing_rigging_cost_ex_vat": 5069.55,
+    "wire_type": "1x19",
+    "date_estimate_produced": "2025-12-04"
+  },
+  {
+    "manufacturer": "Bavaria",
+    "model": "32",
+    "standing_rigging_cost_ex_vat": 1774.47,
+    "wire_type": "1x19",
+    "date_estimate_produced": "2025-12-04"
+  },
+  {
+    "manufacturer": "Elan",
+    "model": "410",
+    "standing_rigging_cost_ex_vat": 3931.2,
+    "wire_type": "1x19",
+    "date_estimate_produced": "2025-12-04"
+  },
+  {
+    "manufacturer": "Hunter",
+    "model": "Legend 33",
+    "standing_rigging_cost_ex_vat": 1874.6,
+    "wire_type": "1x19",
+    "date_estimate_produced": "2025-11-28"
+  },
+  {
+    "manufacturer": "Westerly",
+    "model": "Griffon ",
+    "standing_rigging_cost_ex_vat": 1117.41,
+    "wire_type": "1x19",
+    "date_estimate_produced": "2025-11-28"
+  },
+  {
+    "manufacturer": "Sigma",
+    "model": "38",
+    "standing_rigging_cost_ex_vat": 1599.87,
+    "wire_type": "1x19",
+    "date_estimate_produced": "2025-11-26"
+  },
+  {
+    "manufacturer": "Hunter",
+    "model": "36",
+    "standing_rigging_cost_ex_vat": 2074.03,
+    "wire_type": "1x19",
+    "date_estimate_produced": "2025-11-26"
+  }
+]

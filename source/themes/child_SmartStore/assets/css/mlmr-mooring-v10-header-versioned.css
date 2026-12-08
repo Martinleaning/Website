@@ -1,0 +1,110 @@
+/* MLMR_MOORING_V10_HEADER_ONLY - only Mooring Warp #2022 */
+.mlmr-mooring-v9-intro {
+  border: 1px solid #dce5eb;
+  margin: 16px 0 24px;
+  font-size: 13px;
+  line-height: 1.65;
+  color: #6d7885;
+  background: #fff;
+}
+.mlmr-mooring-v9-intro * { box-sizing: border-box; }
+.mlmr-mooring-v9-intro p { margin: 0 0 12px; }
+.mlmr-mooring-v9-intro .mlmr-mooring-v9-hero {
+  background: #f2f5f7;
+  padding: 15px 20px 13px;
+  border-left: 4px solid #0e91c8;
+}
+.mlmr-mooring-v9-intro .mlmr-mooring-v9-eyebrow {
+  color: #0870a8;
+  font-weight: 700;
+  letter-spacing: .7px;
+  text-transform: uppercase;
+  font-size: 10px;
+  margin-bottom: 4px;
+}
+.mlmr-mooring-v9-intro .mlmr-mooring-v9-hero h2 {
+  font-size: 22px;
+  font-weight: 650;
+  line-height: 1.22;
+  color: #243b50;
+  margin: 0 0 4px;
+}
+.mlmr-mooring-v9-intro .mlmr-mooring-v9-hero p { margin: 0; }
+.mlmr-mooring-v9-intro .mlmr-mooring-v9-steps {
+  display: grid;
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  border-bottom: 1px solid #dce5eb;
+}
+.mlmr-mooring-v9-intro .mlmr-mooring-v9-step {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  padding: 14px 17px;
+  min-width: 0;
+}
+.mlmr-mooring-v9-intro .mlmr-mooring-v9-step + .mlmr-mooring-v9-step { border-left: 1px solid #dce5eb; }
+.mlmr-mooring-v9-intro .mlmr-mooring-v9-number {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  flex: 0 0 27px;
+  height:27px;
+  border:1px solid #b5dbea;
+  border-radius:50%;
+  background:#eef8fc;
+  color:#0079af;
+  font-size:10px;
+  font-weight:700;
+}
+.mlmr-mooring-v9-intro .mlmr-mooring-v9-step strong,
+.mlmr-mooring-v9-intro .mlmr-mooring-v9-guide strong { color:#2c465a; }
+.mlmr-mooring-v9-intro .mlmr-mooring-v9-step strong { display:block; font-size:11px; line-height:1.4; }
+.mlmr-mooring-v9-intro .mlmr-mooring-v9-step span:last-child { font-size:12px; }
+.mlmr-mooring-v9-intro .mlmr-mooring-v9-main {
+  display:grid;
+  grid-template-columns:minmax(0,1.2fr) minmax(300px,1fr);
+  gap:24px;
+  padding:18px 19px 20px;
+}
+.mlmr-mooring-v9-intro .mlmr-mooring-v9-guide h3,
+.mlmr-mooring-v9-intro .mlmr-mooring-v9-measure h3 {
+  font-size:12px;
+  font-weight:700;
+  line-height:1.5;
+  margin:0 0 12px;
+  color:#153e59;
+}
+.mlmr-mooring-v9-intro .mlmr-mooring-v9-measure {
+  border:1px solid #dce5eb;
+  padding:13px;
+  align-self:start;
+  background:#fafcfd;
+}
+.mlmr-mooring-v9-intro .mlmr-mooring-v9-measure h3 {
+  background:#eef2f4;
+  border-left:3px solid #0b88be;
+  padding:8px 10px;
+  margin:0 0 12px;
+}
+.mlmr-mooring-v9-intro .mlmr-mooring-v9-measure img { width:100%; height:auto; max-width:100%; display:block; background:#fff; }
+.mlmr-mooring-v9-intro .mlmr-mooring-v9-measure p { font-size:11px; margin:8px 0 0; }
+
+/* Product #2022: align header metadata with the other custom rigging pages.
+   Scope relies on the unique V9 introduction, not a generic product selector. */
+body#product:has(.mlmr-mooring-v9-intro) .product-reference,
+body#product:has(.mlmr-mooring-v9-intro) .product-reference-top,
+body#product:has(.mlmr-mooring-v9-intro) .product-reference-label { display:none!important; }
+body#product:has(.mlmr-mooring-v9-intro) .product-manufacturer,
+body#product:has(.mlmr-mooring-v9-intro) .product-brand,
+body#product:has(.mlmr-mooring-v9-intro) .product-comments-additional-info {
+  width:max-content;
+  max-width:100%;
+  margin-left:auto;
+  text-align:right;
+}
+@media (max-width:760px) {
+ .mlmr-mooring-v9-intro .mlmr-mooring-v9-steps { grid-template-columns:1fr; }
+ .mlmr-mooring-v9-intro .mlmr-mooring-v9-step + .mlmr-mooring-v9-step { border-left:0; border-top:1px solid #dce5eb; }
+ .mlmr-mooring-v9-intro .mlmr-mooring-v9-main { grid-template-columns:1fr; gap:15px; }
+}
+/* END MLMR_MOORING_V10_HEADER_ONLY */

@@ -1,0 +1,6 @@
+parent: SmartStore
+name: child_SmartStore
+display_name: Child theme of SmartStore's theme
+version: 1.0.0
+assets:
+  use_parent_assets: false

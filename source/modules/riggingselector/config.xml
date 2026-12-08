@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<module>
+    <name>riggingselector</name>
+    <displayName><![CDATA[Rigging Selector]]></displayName>
+    <version><![CDATA[1.6.15]]></version>
+    <description><![CDATA[CMS-embed capable selector with estimates and deck hardware recommendations.]]></description>
+    <author><![CDATA[ML Rigging]]></author>
+    <tab><![CDATA[front_office_features]]></tab>
+    <is_configurable>1</is_configurable>
+    <need_instance>0</need_instance>
+</module>

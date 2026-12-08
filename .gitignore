@@ -1,0 +1,17 @@
+.env
+.env.*
+*.pem
+*.key
+*.sql
+*.sqlite
+*.sqlite3
+*.zip
+*.tar.gz
+*.log
+auth.json
+parameters.php
+settings.inc.php
+__pycache__/
+cache/
+var/cache/
+var/logs/

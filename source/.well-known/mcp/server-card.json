@@ -1,0 +1,123 @@
+{
+    "version": "1.0",
+    "protocolVersion": "2025-11-25",
+    "serverInfo": {
+        "name": "martinleaning-rigging",
+        "title": "Martin Leaning Masts and Rigging",
+        "version": "1.0.0"
+    },
+    "name": "martinleaning-rigging",
+    "description": "Public read-only yacht rigging guidance and indicative pricing.",
+    "endpoint": "https://martinleaning.co.uk/mlmr-mcp.php",
+    "transport": {
+        "type": "streamable-http",
+        "endpoint": "https://martinleaning.co.uk/mlmr-mcp.php"
+    },
+    "capabilities": {
+        "tools": {
+            "listChanged": false
+        }
+    },
+    "authentication": {
+        "required": false,
+        "schemes": []
+    },
+    "tools": [
+        {
+            "name": "find_yacht",
+            "description": "Find public yacht rigging guides by manufacturer and model. Returns verified model names and source URLs.",
+            "inputSchema": {
+                "type": "object",
+                "properties": {
+                    "query": {
+                        "type": "string",
+                        "minLength": 2,
+                        "maxLength": 100
+                    }
+                },
+                "required": [
+                    "query"
+                ],
+                "additionalProperties": false
+            },
+            "annotations": {
+                "readOnlyHint": true,
+                "destructiveHint": false,
+                "idempotentHint": true,
+                "openWorldHint": false
+            }
+        },
+        {
+            "name": "estimate_rigging_costs",
+            "description": "Retrieve the published indicative rigging cost guide for an exact yacht model. Not a quote or live calculator; preserve scope and VAT wording.",
+            "inputSchema": {
+                "type": "object",
+                "properties": {
+                    "query": {
+                        "type": "string",
+                        "minLength": 2,
+                        "maxLength": 100
+                    }
+                },
+                "required": [
+                    "query"
+                ],
+                "additionalProperties": false
+            },
+            "annotations": {
+                "readOnlyHint": true,
+                "destructiveHint": false,
+                "idempotentHint": true,
+                "openWorldHint": false
+            }
+        },
+        {
+            "name": "find_running_rigging_package",
+            "description": "Find matching public running rigging package links by manufacturer and model. Confirm configuration on the product page.",
+            "inputSchema": {
+                "type": "object",
+                "properties": {
+                    "query": {
+                        "type": "string",
+                        "minLength": 2,
+                        "maxLength": 100
+                    }
+                },
+                "required": [
+                    "query"
+                ],
+                "additionalProperties": false
+            },
+            "annotations": {
+                "readOnlyHint": true,
+                "destructiveHint": false,
+                "idempotentHint": true,
+                "openWorldHint": false
+            }
+        },
+        {
+            "name": "search_knowledge_centre",
+            "description": "Find public technical Knowledge Centre articles by topic keywords, with source URLs.",
+            "inputSchema": {
+                "type": "object",
+                "properties": {
+                    "query": {
+                        "type": "string",
+                        "minLength": 2,
+                        "maxLength": 100
+                    }
+                },
+                "required": [
+                    "query"
+                ],
+                "additionalProperties": false
+            },
+            "annotations": {
+                "readOnlyHint": true,
+                "destructiveHint": false,
+                "idempotentHint": true,
+                "openWorldHint": false
+            }
+        }
+    ]
+}
