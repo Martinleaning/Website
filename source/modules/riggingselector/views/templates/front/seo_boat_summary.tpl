@@ -23,6 +23,23 @@
   </table>
 
   <h2>{$rs_seo.title|escape:'htmlall':'UTF-8'} standing rigging</h2>
+  {if !empty($rs_seo.rig_variants)}
+    {if $rs_seo.standing_cost}<p>{$rs_seo.standing_cost|escape:'htmlall':'UTF-8'}</p>{/if}
+    {foreach from=$rs_seo.rig_variants item=variant}
+      <h3>{$variant.label|escape:'htmlall':'UTF-8'} – {$variant.spreader_sets|escape:'htmlall':'UTF-8'} spreader sets – {$variant.material|escape:'htmlall':'UTF-8'}</h3>
+      {if !empty($variant.standing_rigging)}
+      <table class="rs-seo-table">
+        <thead><tr><th>Stay</th><th>Qty</th><th>{if !empty($variant.show_size_labels)}Size{else}Diameter{/if}</th></tr></thead>
+        <tbody>
+          {foreach from=$variant.standing_rigging item=stay}
+            <tr><td>{$stay.stay|escape:'htmlall':'UTF-8'}</td><td>{$stay.qty|escape:'htmlall':'UTF-8'}</td><td>{if !empty($stay.size_label)}{$stay.size_label|escape:'htmlall':'UTF-8'}{elseif isset($stay.diameter_mm)}{$stay.diameter_mm|escape:'htmlall':'UTF-8'} mm{else}Confirm on yacht{/if}</td></tr>
+          {/foreach}
+        </tbody>
+      </table>
+      {else}<p>Individual stay diameters and finished lengths require measurement.</p>{/if}
+    {/foreach}
+    {if $rs_seo.rig_variant_confirmation}<p>{$rs_seo.rig_variant_confirmation|escape:'htmlall':'UTF-8'}</p>{/if}
+  {else}
   <table class="rs-seo-table">
     <tbody>
       {if $rs_seo.wire_diameter}<tr><th scope="row">Indicative forestay/backstay/shroud diameter</th><td>{$rs_seo.wire_diameter|escape:'htmlall':'UTF-8'}</td></tr>{/if}
@@ -30,6 +47,7 @@
       {if $rs_seo.standing_cost}<tr><th scope="row">Indicative standing rigging cost</th><td>{$rs_seo.standing_cost|escape:'htmlall':'UTF-8'}</td></tr>{/if}
     </tbody>
   </table>
+  {/if}
 
     <p class="rs-seo-standing-links">
       Need replacement standing rigging for your <strong>{$rs_seo.title|escape:'htmlall':'UTF-8'}</strong>? Choose the rigging options you want included, then use the <strong>Request Estimate</strong> button to send us your yacht details and selected items. You can also explore our <a href="/113-standing-rigging">yacht standing rigging replacement options</a>, or see our <a href="/content/27-how-much-does-it-cost-to-replace-standing-rigging">standing rigging replacement cost guide</a>.

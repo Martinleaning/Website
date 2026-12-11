@@ -330,7 +330,7 @@
                   <div class="rigging-guide-cta mlmr-running-package-cta">
                     <a
                       class="btnx"
-                      href="{$cms_page.link|regex_replace:'~^https?://[^/]+/content/[0-9]+-~':'/running-rigging-packages/'}"
+                      href="{$cms_page.link|regex_replace:'~^https?://[^/]+/content/[0-9]+-~':'/running-rigging-packages/'|regex_replace:'~-rig-variant-[a-z0-9-]+$~':''}"
                     >Running Rigging Package</a>
                   </div>
                 {else}

@@ -232,7 +232,7 @@ class Mlmraiaccessibility extends Module
   async function sitemap() {
     if (cached && Date.now()-cached.time<300000) return cached.urls;
     const r=await read(origin+'/1_en_0_sitemap.xml','application/xml,text/xml',2000000);
-    const urls=[...r.text.matchAll(/<loc>\s*([^<]+)\s*<\/loc>/g)].map(m=>m[1].trim().replace(/&amp;/g,'&'));
+    const urls=[...r.text.matchAll(/<loc>\s*(?:<!\[CDATA\[([^]*?)\]\]>|([^<]+))\s*<\/loc>/g)].map(m=>(m[1]||m[2]).trim().replace(/&amp;/g,'&'));
     const publicUrls=[...new Set(urls.map(u=>safeUrl(u,cms)||safeUrl(u,pack)).filter(Boolean))];
     if(!publicUrls.length) throw new Error('Public sitemap unavailable');
     cached={time:Date.now(),urls:publicUrls}; return publicUrls;
@@ -241,11 +241,13 @@ class Mlmraiaccessibility extends Module
     if(typeof value!=='string'||value.length>100||!normalize(value)) throw new Error('Enter a manufacturer/model or technical topic, up to 100 characters');
     const q=normalize(value); if(q.length<2||q.split(' ').length>12) throw new Error('Enter a more specific query'); return q;
   }
-  function rank(urls,q,pattern) {
+  function rank(urls,q,pattern,aliases=new Map()) {
     return urls.filter(u=>pattern.test(new URL(u).pathname)).map(url=>{
       const slug=normalize(decodeURIComponent(new URL(url).pathname.split('/').pop()).replace(/^\d+-/,''));
       const words=slug.split(' '), tokens=q.split(' ');
-      return {url,slug,score:tokens.every(t=>words.includes(t))?(slug===q?1000:100+tokens.length-words.length):0};
+      const alias=aliases.get(url)||'', aw=alias.split(' ');
+      const score=(name,parts)=>tokens.every(t=>parts.includes(t))?(name===q?1000:100+tokens.length-parts.length):0;
+      return {url,slug,score:Math.max(score(slug,words),score(alias,aw))};
     }).filter(x=>x.score>0).sort((a,b)=>b.score-a.score||a.url.localeCompare(b.url));
   }
   async function classify(url,kind) {
@@ -260,7 +262,12 @@ class Mlmraiaccessibility extends Module
     } return null;
   }
   async function search(q,kind) {
-    const ranked=rank(await sitemap(),q,kind==='package'?pack:cms).slice(0,5);
+    const aliases=new Map();
+    if(kind==='yacht') {try {
+      const r=await read(origin+'/modules/riggingselector/views/data/mlmr-home-guide-choices-v1.json?v=20261210-r16combined','application/json',1000000);
+      for(const row of JSON.parse(r.text)) {const url=safeUrl(row.url,cms); if(url&&typeof row.manufacturer==='string'&&typeof row.model==='string') aliases.set(url,normalize(row.manufacturer+' '+row.model));}
+    } catch(_) { /* sitemap slug lookup remains available */ }}
+    const ranked=rank(await sitemap(),q,kind==='package'?pack:cms,aliases).slice(0,5);
     if(kind==='package') return ranked.map(x=>({name:x.slug,url:x.url}));
     const out=[]; for(const x of ranked) {try {const item=await classify(x.url,kind); if(item) out.push(item);} catch(_) { /* skip unavailable public page */ }} return out;
   }
@@ -269,6 +276,8 @@ class Mlmraiaccessibility extends Module
     const exact=matches.filter(x=>normalize(x.name)===q);
     if(exact.length!==1) return {status:'select_model',matches,note:'Specify the exact model from these results; no price inferred.',calculator:origin+'/content/434-rigging-cost-guide'};
     const item=exact[0]; const r=await read(item.url,'text/markdown',1100000);
+    if(r.type==='text/markdown'&&r.text.includes(item.url)&&r.text.includes('Confirm fitted rig material before estimating')) return {status:'material_confirmation_pending',...item,note:'Confirm standing rigging material. No price inferred.'};
+    if(r.type==='text/markdown'&&r.text.includes(item.url)&&r.text.length<=60000&&/^(?:\| Indicative standing rigging cost \| )?Request Quote(?: \||$)/mi.test(r.text)) return {status:'quote_required',...item,note:'Rod standing rigging requires an individual quote. Do not infer a price.',publishedGuide:r.text};
     if(r.type!=='text/markdown'||!r.text.includes(item.url)||!/(£|GBP)/.test(r.text)) return {status:'price_not_available',...item,note:'No verified server-rendered GBP price was retrieved.',calculator:origin+'/content/434-rigging-cost-guide'};
     if(r.text.length>60000) return {status:'source_too_long',...item,note:'Read the source guide for current indicative pricing; no price inferred.'};
     return {status:'source_retrieved',...item,note:'Published guide, not a quotation. Preserve price labels, scope and VAT wording. Confirm actual rig specification before ordering.',publishedGuide:r.text};

@@ -9714,7 +9714,7 @@
   {
     "manufacturer": "Beneteau",
     "model": "Oceanis 411",
-    "short_description": "The Beneteau Oceanis 411 is a well-established cruising yacht from the late 1990s and early 2000s, with a substantial rig and a standing rigging replacement cost that reflects its 40-foot size. Our database provides indicative standing rigging, running rigging and equipment guidance as a starting point for planning a refit. Individual Oceanis 411s may differ in mast, furler, terminal and sail-handling equipment after years of owner upgrades, so the existing stays, rigging screws, mast fittings and forestay connection should be checked before a replacement set is manufactured.",
+    "short_description": "The Beneteau Oceanis 411 is a well-established cruising yacht from the late 1990s and early 2000s, with a substantial rig and a standing rigging replacement cost that reflects its 40-foot size. Our database provides indicative standing rigging, running rigging and equipment guidance as a starting point for planning a refit. Individual Oceanis 411s may differ in mast, furler, terminal and sail-handling equipment after years of owner upgrades, so the existing stays, rigging screws, mast fittings and forestay connection should be checked before a replacement set is manufactured. Confirm sail plan, mast height and edition before ordering; the existing figures are model-level estimates.",
     "country": "FR",
     "year_start": 1997,
     "year_end": 2004,
@@ -12019,7 +12019,7 @@
   {
     "manufacturer": "Beneteau",
     "model": "First 36.7",
-    "short_description": "The Beneteau First 36.7 guide helps owners decide what may need replacing, what can be priced indicatively and what still needs measuring. The kicker recommendation is presented as a separate equipment option, allowing it to be considered during the refit without treating it as part of the standing-rigging set. Two boats of the same model can nevertheless differ after years of owner upgrades, previous re-rigging or changes to the mast and headsail-furling system. Before manufacture, confirm every stay’s material and diameter, finished length, upper and lower terminal type, pin size, rigging-screw thread and the complete forestay or furler interface.",
+    "short_description": "Beneteau First 36.7 was available with different original rig configurations. Select the correct rig and confirm the fitted equipment before ordering. The Beneteau First 36.7 guide helps owners decide what may need replacing, what can be priced indicatively and what still needs measuring. The kicker recommendation is presented as a separate equipment option, allowing it to be considered during the refit without treating it as part of the standing-rigging set. Two boats of the same model can nevertheless differ after years of owner upgrades, previous re-rigging or changes to the mast and headsail-furling system. Before manufacture, confirm every stay’s material and diameter, finished length, upper and lower terminal type, pin size, rigging-screw thread and the complete forestay or furler interface.",
     "country": "FR",
     "year_start": 2001,
     "year_end": 2008,
@@ -12201,12 +12201,341 @@
       "source_note": null,
       "derived_data_status": "existing_estimates_not_independently_verified",
       "notes": null
-    }
+    },
+    "rig_variants": [
+      {
+        "id": "cable",
+        "label": "Cruising (Wire)",
+        "model_suffix": "Cruising (Wire)",
+        "guide_slug": "beneteau-first-367",
+        "spreader_sets": 2,
+        "material": "Stainless steel cable (confirm strand construction)",
+        "standing_rigging": [
+          {
+            "stay": "V1",
+            "qty": 2,
+            "diameter_mm": 10
+          },
+          {
+            "stay": "D1",
+            "qty": 2,
+            "diameter_mm": 8
+          },
+          {
+            "stay": "V2",
+            "qty": 2,
+            "diameter_mm": 8
+          },
+          {
+            "stay": "D2",
+            "qty": 2,
+            "diameter_mm": 6
+          },
+          {
+            "stay": "Forestay",
+            "qty": 1,
+            "diameter_mm": 8
+          },
+          {
+            "stay": "Backstay",
+            "qty": 1,
+            "diameter_mm": 7
+          }
+        ],
+        "source_url": "https://manualzilla.com/doc/7358274/beneteau-first-36.7-owner-s-manual",
+        "source_page": 9,
+        "measurement_status": "reference_only_not_measured",
+        "price_status": "indicative_range",
+        "cost_text": "£4,100 – £5,500 inc VAT",
+        "furler_guidance": "Furlex 204S — 7 mm / 10.07 m",
+        "description": "First 36.7 original cable rig: two spreader sets, keel-stepped fractional mast. Manufacturer manual lists V1 10 mm, D1/V2 8 mm, D2 6 mm, forestay 8 mm and backstay 7 mm. Cable construction requires confirmation.",
+        "confirmation": "Indicative supply-only budget, including workshop manufacture; excluding delivery, fitting, mast handling and furler replacement. Stay lengths, sizes and terminals must be checked before manufacture. Manufacturer sizes are reference specifications, not yacht measurements. Running rigging and equipment suggestions are inherited estimates; check the rig, deck layout, terminals and furler. Budget spans standard and compacted wire.",
+        "guide_overrides": {
+          "I_m": 14.15,
+          "J_m": 3.975,
+          "P_m": 13.85,
+          "E_m": 4.75,
+          "rig": "Fractional sloop",
+          "deck_or_keel_stepped": "Keel stepped",
+          "mast": {
+            "height": 14.42,
+            "deck_or_keel_stepped": "Keel stepped",
+            "no_of_spreaders": 2
+          },
+          "forestay_length_m": 14.7,
+          "forestay_diameter_mm": 8,
+          "furlers": {
+            "furler_label": "Furlex 204S family – confirm 8 mm forestay and measured length",
+            "furler_link": "https://martinleaning.co.uk/104s-204s-304s-404s-furlex/1145-1022-selden-furlex-204s.html",
+            "electric_furler_label": "Furlex 204E family – confirm specification",
+            "electric_furler_url": "https://martinleaning.co.uk/furlex-electric/1143-1550-selden-furlex-204E-electric-furler.html",
+            "manual_electric_upgrade_label": "Furlex 204S to 204E – confirm existing unit",
+            "manual_electric_upgrade_url": "https://martinleaning.co.uk/upgrade-furlers-to-electric-from-selden/1165-1130-upgrading-furlex-204s-to-204e.html"
+          },
+          "running_rigging_measurement_note": "Existing model-level running rigging estimates are a starting point only. Confirm all lengths and deck layout for this rig before ordering.",
+          "no_of_spreaders": 2
+        },
+        "indicative_cost_inc_vat_gbp": {
+          "name": "First 36.7 cable rig",
+          "min_inc_vat_gbp": 4100,
+          "max_inc_vat_gbp": 5500,
+          "cost_text": "£4,100 – £5,500 inc VAT",
+          "rows": [
+            {
+              "stay": "V1",
+              "qty": 2,
+              "diameter_mm": 10,
+              "estimated_length_m": 7.64,
+              "material": "WIRE"
+            },
+            {
+              "stay": "D1",
+              "qty": 2,
+              "diameter_mm": 8,
+              "estimated_length_m": 7.64,
+              "material": "WIRE"
+            },
+            {
+              "stay": "V2",
+              "qty": 2,
+              "diameter_mm": 8,
+              "estimated_length_m": 7.08,
+              "material": "WIRE"
+            },
+            {
+              "stay": "D2",
+              "qty": 2,
+              "diameter_mm": 6,
+              "estimated_length_m": 4.1,
+              "material": "WIRE"
+            },
+            {
+              "stay": "Forestay",
+              "qty": 1,
+              "diameter_mm": 8,
+              "estimated_length_m": 14.7,
+              "material": "WIRE"
+            },
+            {
+              "stay": "Backstay",
+              "qty": 1,
+              "diameter_mm": 7,
+              "estimated_length_m": 15.35,
+              "material": "WIRE"
+            }
+          ],
+          "labour_hours": [
+            4,
+            6
+          ],
+          "low_material_override": "WIRE",
+          "high_material_override": "DYFORM_WIRE",
+          "unrounded_totals": [
+            4172.06,
+            5489.57
+          ],
+          "line_totals_ex_vat": [
+            [
+              867.6,
+              614.21,
+              603.77,
+              353.88,
+              372.91,
+              304.34
+            ],
+            [
+              1099.09,
+              805.5,
+              784.43,
+              402.66,
+              535.55,
+              407.41
+            ]
+          ],
+          "pricing_sha256": "99cc6f2b4320b15d9b571c225538b0b8462adcece642b953634675ec705b029c",
+          "assumptions": "Manufacturer cable diameters; estimated lengths from sail plan; cable construction not explicit, bracket standard strand to compacted strand.",
+          "scope": "Indicative supply and workshop manufacture only; excludes fitting, delivery, mast handling and furler replacement. Estimated quantities and lengths, hardware allowances not fitting specifications."
+        }
+      },
+      {
+        "id": "rod-us",
+        "label": "Racing (2-spreader Rod)",
+        "model_suffix": "Racing (2-spreader Rod)",
+        "guide_slug": "beneteau-first-367-rig-variant-rod-us",
+        "spreader_sets": 2,
+        "material": "Stainless steel rod with wire backstay",
+        "standing_rigging": [
+          {
+            "stay": "V1",
+            "qty": 2,
+            "size_label": "Dash 17",
+            "material": "Stainless steel rod"
+          },
+          {
+            "stay": "D1",
+            "qty": 2,
+            "size_label": "Dash 10",
+            "material": "Stainless steel rod"
+          },
+          {
+            "stay": "V2D3",
+            "qty": 2,
+            "size_label": "Dash 10",
+            "material": "Stainless steel rod"
+          },
+          {
+            "stay": "D2",
+            "qty": 2,
+            "size_label": "Dash 6",
+            "material": "Stainless steel rod"
+          },
+          {
+            "stay": "Forestay",
+            "qty": 1,
+            "size_label": "Dash 12",
+            "material": "Stainless steel rod"
+          },
+          {
+            "stay": "Backstay",
+            "qty": 1,
+            "size_label": "9/32 in wire",
+            "material": "1×19 wire"
+          }
+        ],
+        "source_url": "https://manuals.plus/m/faff1de7cf44e86ea024afa68b1d6265bf5347b255b3245d85b074f310261f09",
+        "source_page": 28,
+        "measurement_status": "reference_only_not_measured",
+        "price_status": "quote_required",
+        "cost_text": "Request Quote",
+        "furler_guidance": "Furlex 204S — 7 mm / 10.07 m",
+        "description": "First 36.7 Racing (2-spreader Rod): original manufacturer manual documents this rod arrangement. Dash sizes are rod references, not millimetres.",
+        "confirmation": "Indicative supply-only budget, including workshop manufacture; excluding delivery, fitting, mast handling and furler replacement. Stay lengths, sizes and terminals must be checked before manufacture. Manufacturer sizes are reference specifications, not yacht measurements. Running rigging and equipment suggestions are inherited estimates; check the rig, deck layout, terminals and furler. Rod anywhere in the stay set requires a quotation.",
+        "guide_overrides": {
+          "I_m": 14.15,
+          "J_m": 3.975,
+          "P_m": 13.85,
+          "E_m": 4.75,
+          "rig": "Fractional sloop",
+          "deck_or_keel_stepped": "Keel stepped",
+          "mast": {
+            "height": 14.42,
+            "deck_or_keel_stepped": "Keel stepped",
+            "no_of_spreaders": 2
+          },
+          "forestay_length_m": 14.7,
+          "forestay_diameter_mm": null,
+          "furlers": {
+            "furler_label": "Furlex 204 family – specialist rod-compatible installation only",
+            "furler_link": "https://martinleaning.co.uk/104s-204s-304s-404s-furlex/1145-1022-selden-furlex-204s.html",
+            "electric_furler_label": "Furlex electric – confirm rod-compatible installation",
+            "electric_furler_url": "https://martinleaning.co.uk/furlex-electric/1143-1550-selden-furlex-204E-electric-furler.html",
+            "manual_electric_upgrade_label": "Electric upgrade – confirm existing rod-compatible unit",
+            "manual_electric_upgrade_url": "https://martinleaning.co.uk/upgrade-furlers-to-electric-from-selden/1165-1130-upgrading-furlex-204s-to-204e.html"
+          },
+          "running_rigging_measurement_note": "Existing model-level running rigging estimates are a starting point only. Confirm all lengths and deck layout for this rig before ordering.",
+          "no_of_spreaders": 2
+        },
+        "show_size_labels": true
+      },
+      {
+        "id": "rod-eu",
+        "label": "Racing (3-spreader Rod)",
+        "model_suffix": "Racing (3-spreader Rod)",
+        "guide_slug": "beneteau-first-367-rig-variant-rod-eu",
+        "spreader_sets": 3,
+        "material": "Stainless steel rod",
+        "standing_rigging": [
+          {
+            "stay": "V1",
+            "qty": 2,
+            "size_label": "Dash 17",
+            "material": "Stainless steel rod"
+          },
+          {
+            "stay": "D1",
+            "qty": 2,
+            "size_label": "Dash 10",
+            "material": "Stainless steel rod"
+          },
+          {
+            "stay": "V2",
+            "qty": 2,
+            "size_label": "Dash 12",
+            "material": "Stainless steel rod"
+          },
+          {
+            "stay": "D2",
+            "qty": 2,
+            "size_label": "Dash 6",
+            "material": "Stainless steel rod"
+          },
+          {
+            "stay": "D3",
+            "qty": 2,
+            "size_label": "Dash 4",
+            "material": "Stainless steel rod"
+          },
+          {
+            "stay": "V3D4",
+            "qty": 2,
+            "size_label": "Dash 10",
+            "material": "Stainless steel rod"
+          },
+          {
+            "stay": "Forestay",
+            "qty": 1,
+            "size_label": "Dash 12",
+            "material": "Stainless steel rod"
+          },
+          {
+            "stay": "Backstay",
+            "qty": 1,
+            "size_label": "Dash 10",
+            "material": "Stainless steel rod"
+          }
+        ],
+        "source_url": "https://manualzilla.com/doc/7358274/beneteau-first-36.7-owner-s-manual",
+        "source_page": 9,
+        "measurement_status": "reference_only_not_measured",
+        "price_status": "quote_required",
+        "cost_text": "Request Quote",
+        "furler_guidance": "Furlex 204S — 7 mm / 10.07 m",
+        "description": "First 36.7 Racing (3-spreader Rod): original manufacturer manual documents this rod arrangement. Dash sizes are rod references, not millimetres.",
+        "confirmation": "Indicative supply-only budget, including workshop manufacture; excluding delivery, fitting, mast handling and furler replacement. Stay lengths, sizes and terminals must be checked before manufacture. Manufacturer sizes are reference specifications, not yacht measurements. Running rigging and equipment suggestions are inherited estimates; check the rig, deck layout, terminals and furler. Rod anywhere in the stay set requires a quotation.",
+        "guide_overrides": {
+          "I_m": 14.15,
+          "J_m": 3.975,
+          "P_m": 13.85,
+          "E_m": 4.75,
+          "rig": "Fractional sloop",
+          "deck_or_keel_stepped": "Keel stepped",
+          "mast": {
+            "height": 14.42,
+            "deck_or_keel_stepped": "Keel stepped",
+            "no_of_spreaders": 3
+          },
+          "forestay_length_m": 14.7,
+          "forestay_diameter_mm": null,
+          "furlers": {
+            "furler_label": "Furlex 204 family – specialist rod-compatible installation only",
+            "furler_link": "https://martinleaning.co.uk/104s-204s-304s-404s-furlex/1145-1022-selden-furlex-204s.html",
+            "electric_furler_label": "Furlex electric – confirm rod-compatible installation",
+            "electric_furler_url": "https://martinleaning.co.uk/furlex-electric/1143-1550-selden-furlex-204E-electric-furler.html",
+            "manual_electric_upgrade_label": "Electric upgrade – confirm existing rod-compatible unit",
+            "manual_electric_upgrade_url": "https://martinleaning.co.uk/upgrade-furlers-to-electric-from-selden/1165-1130-upgrading-furlex-204s-to-204e.html"
+          },
+          "running_rigging_measurement_note": "Existing model-level running rigging estimates are a starting point only. Confirm all lengths and deck layout for this rig before ordering.",
+          "no_of_spreaders": 3
+        },
+        "show_size_labels": true
+      }
+    ],
+    "running_package_variant_warning": "Existing running rigging package lengths are a starting point only. Confirm all lengths, fittings and deck layout for your actual rig configuration before ordering."
   },
   {
     "manufacturer": "Beneteau",
     "model": "First 40.7",
-    "short_description": "Beneteau First 40.7 has a more performance-focused model identity, with our data recording a fractional sloop rig, 11.96 m LOA and introduced in 1997. That gives a useful basis for planning the scale and likely cost of a standing-rigging replacement, while the final specification still needs to be taken from the yacht. The existing rig should be inspected and measured before manufacture, including stay count, wire or rod type, diameters, finished lengths, mast terminal styles, chainplate pins and rigging-screw threads. The forestay should be specified together with the fitted furler rather than treated as an isolated component.",
+    "short_description": "The Beneteau First 40.7 was offered with a keel-stepped Sparcraft mast in two original configurations: a two-spreader cruising rig with Dyform wire and a three-spreader racing rig with stainless steel rod. Confirm the number of spreader sets and whether the existing rigging is rod or stranded wire. Original specifications may differ from the rig currently fitted; verify lengths, terminals and diameters before manufacture.",
     "country": "FR",
     "year_start": 1997,
     "year_end": null,
@@ -12214,14 +12543,14 @@
     "beam_m": 3.76,
     "displacement_kg": 6900,
     "rig": "Fractional sloop",
-    "furler": "Furlex/Other",
-    "terminal_mix": "Heavier set (more T-term and screws)",
-    "swage_ends": 6,
-    "eye_ends": 2,
-    "t_ends": 6,
-    "fork_ends": 4,
-    "stemball_ends": 0,
-    "rigging_screws": 8,
+    "furler": "Configuration dependent",
+    "terminal_mix": null,
+    "swage_ends": null,
+    "eye_ends": null,
+    "t_ends": null,
+    "fork_ends": null,
+    "stemball_ends": null,
+    "rigging_screws": null,
     "forestay_length_m": 16.34,
     "rod_kicker_model": "Seldén Rodkicker 20 (Normal Gas)",
     "rod_kicker_url": "https://martinleaning.co.uk/selden-kicker-systems/1113-604-selden-rodkicker-10-20-30.html#/73-rodkicker_type-length_1720mm_type_20/78-gas_type-normal_gas",
@@ -12285,57 +12614,38 @@
         "url": "https://martinleaning.co.uk/running-rigging/1876-marlow-ocean-double-braid-halyards.html"
       }
     },
-    "mast_section_suggested": {
-      "section": "C124",
-      "method": "verified_core_regenerated",
-      "confidence": "low",
-      "notes": "Regenerated selector heuristic from verified core specs; A_main=31.2 m², SA_per_tonne=4.52, RM_proxy=20.4."
-    },
+    "mast_section_suggested": null,
     "mast_url": "https://martinleaning.co.uk/3-selden-dinghy-yacht-masts-and-z-spars",
-    "boom_section_suggested": {
-      "section": "E219",
-      "method": "verified_core_regenerated",
-      "confidence": "low",
-      "notes": "Regenerated selector heuristic from verified core specs; A_main=31.2 m², SA_per_tonne=4.52, RM_proxy=20.4."
-    },
+    "boom_section_suggested": null,
     "boom_url": "https://martinleaning.co.uk/13-yacht-and-dinghy-booms",
     "displacement_t": 6.9,
-    "estimated_P_m": 13.75,
-    "estimated_E_m": 4.54,
-    "rm_proxy_kNm": 20.4,
+    "estimated_P_m": null,
+    "estimated_E_m": null,
+    "rm_proxy_kNm": null,
     "rig_estimation_method": {
-      "basis": "brand+LOA heuristic",
-      "rig_style_assumed": "fractional",
-      "beam_factor": 0.32,
-      "coeffs": {
-        "p_factor": 1.15,
-        "e_factor": 0.38
-      }
+      "basis": "Beneteau owner manual, pages 9–10; replacement spar selection pending engineering review"
     },
-    "forestay_diameter_mm": 8,
+    "forestay_diameter_mm": null,
     "standing_rigging": [],
-    "mast_height_m": 16.15,
+    "mast_height_m": null,
     "mast": {
-      "height": 16.15,
-      "deck_or_keel_stepped": "Deck stepped",
-      "no_of_spreaders": 2
+      "height": null,
+      "deck_or_keel_stepped": "Keel stepped",
+      "no_of_spreaders": null
     },
     "boom": {
       "reefing_type": "Slab reefing",
       "no_of_reef_lines": 2,
-      "Foot Length": 4.53
+      "Foot Length": null
     },
-    "no_of_spreaders": 2,
-    "deck_or_keel_stepped": "Deck stepped",
+    "no_of_spreaders": null,
+    "deck_or_keel_stepped": "Keel stepped",
     "reefing_type": "Slab reefing",
     "no_of_reef_lines": 2,
     "furlers": {
-      "furler_label": "Furlex 204S — 8 mm / 16.34 m",
-      "furler_link": "https://martinleaning.co.uk/104s-204s-304s-404s-furlex/1145-1022-selden-furlex-204s.html#/forestay_termination-standard_sta_lok_terminal/forestay_diameter-8_mm/max_forestay_length-17750_mm",
-      "electric_furler_label": "Furlex 204E — 8 mm / 16.34 m",
-      "electric_furler_url": "https://martinleaning.co.uk/furlex-electric/1143-1598-selden-furlex-204E-electric-furler.html#/forestay_termination-standard_sta_lok_terminal/forestay_diameter-8_mm/control_pack-control_pack_suitable_for_genoa_532_815_60/max_forestay_length-17800_mm",
-      "manual_electric_upgrade_label": "Upgrading Furlex 204S to 204E",
-      "manual_electric_upgrade_url": "https://martinleaning.co.uk/upgrade-furlers-to-electric-from-selden/1165-1134-upgrading-furlex-204s-to-204e.html#/forestay_diameter-8_mm/control_pack-control_pack_suitable_for_genoa_532_815_60"
+      "furler_label": "Confirm rig and forestay specification",
+      "electric_furler_label": "Confirm rig and forestay specification",
+      "manual_electric_upgrade_label": "Confirm existing furler model"
     },
     "estimation_notes": {
       "winch_sizing": "heuristic_by_loa_30ft_plus"
@@ -12346,9 +12656,18 @@
     "rod_kicker": null,
     "display_name": "Beneteau First 40.7",
     "source": null,
-    "P_m": null,
-    "E_m": null,
-    "spec_sources": null,
+    "P_m": 14.89,
+    "E_m": 5.4,
+    "spec_sources": {
+      "rig_variants": "https://segelreporter.com/wp-content/uploads/2014/07/F40.7-owner-manual.pdf",
+      "P_m": "https://segelreporter.com/wp-content/uploads/2014/07/F40.7-owner-manual.pdf",
+      "E_m": "https://segelreporter.com/wp-content/uploads/2014/07/F40.7-owner-manual.pdf",
+      "I_m": "https://segelreporter.com/wp-content/uploads/2014/07/F40.7-owner-manual.pdf",
+      "J_m": "https://segelreporter.com/wp-content/uploads/2014/07/F40.7-owner-manual.pdf",
+      "mainsail_area_m2": "https://segelreporter.com/wp-content/uploads/2014/07/F40.7-owner-manual.pdf",
+      "original_mast_manufacturer": "https://boatparts.app/service/boat-manuals/beneteau-first-40-7",
+      "deck_or_keel_stepped": "https://boatparts.app/service/boat-manuals/beneteau-first-40-7"
+    },
     "mainsail_area_est_m2": null,
     "sa_per_t_main": null,
     "pe_round3_delta_pct": null,
@@ -12358,44 +12677,180 @@
     "boom_section_adjust_reason": null,
     "pe_second_pass_delta_pct": null,
     "forestay_type": null,
-    "furler_compatibility": null,
+    "furler_compatibility": "Confirm forestay material, diameter, length, terminals and existing furler or foil before selecting replacement.",
     "loa_derived": null,
     "beam_derived": null,
     "derivation_note": null,
-    "standing_stay_counts": {
-      "forestay": 1,
-      "backstay": 1,
-      "upper": 4,
-      "lower": 4
-    },
-    "standing_stay_counts_note": "Heuristic defaults (forestay/backstay=1; upper=2*spreaders; lowers=2 or 4) — adjust per boat if known.",
+    "standing_stay_counts": null,
+    "standing_stay_counts_note": "See rig_variants; quantities reflect paired shrouds shown in the original drawings, not measured yacht inventory.",
     "data_quality": {
       "status": "verified_core",
       "verified_fields": [
         "beam_m",
-        "displacement_kg",
-        "forestay_length_m",
         "loa_m",
         "rig",
-        "year_start"
+        "year_start",
+        "P_m",
+        "E_m",
+        "I_m",
+        "J_m",
+        "mainsail_area_m2",
+        "rig_variants",
+        "deck_or_keel_stepped"
       ],
       "estimated_or_unverified_fields": [
-        "estimated_E_m",
-        "estimated_P_m",
-        "mast_height_m",
-        "rm_proxy_kNm",
-        "year_end"
+        "forestay_length_m",
+        "year_end",
+        "running_rigging",
+        "rod_kicker_model",
+        "winches",
+        "displacement_kg"
       ],
       "sources": [
-        "https://sailboatdata.com/"
+        "https://sailboatdata.com/",
+        "https://segelreporter.com/wp-content/uploads/2014/07/F40.7-owner-manual.pdf",
+        "https://boatparts.app/service/boat-manuals/beneteau-first-40-7"
       ],
-      "source_quality": "reference_database",
-      "source_note": "SailboatData FIRST 40.7 record",
-      "derived_data_status": "regenerated_heuristic_from_verified_core",
-      "notes": "Production end year not independently verified in this pass.",
+      "source_quality": "manufacturer_manual_and_reference_database",
+      "source_note": "Beneteau owner manual 10 September 2001 pp. 9–10 (diameters and sail plan); equipment summary (materials, spreader sets, mast). Existing hull dimensions retained.",
+      "derived_data_status": "variant_quote_required",
+      "notes": "Original rig variants documented; no yacht-specific measurements. Forestay length retained as unverified reference only. Spar sections withheld pending engineering review.",
       "derived_rules_version": "MLMR-selector-2026-09-04-v1",
-      "derived_rules_note": "Derived recommendations regenerated from verified core dimensions using MLMR selector heuristics. They are indicative, not builder-certified specifications; confirm against the individual yacht before supply."
-    }
+      "derived_rules_note": "Legacy single-rig cost, terminal counts and spar recommendations withdrawn for this record."
+    },
+    "rig_variants": [
+      {
+        "id": "cruising",
+        "label": "Cruising rig",
+        "spreader_sets": 2,
+        "material": "Dyform compacted wire",
+        "standing_rigging": [
+          {
+            "stay": "V1",
+            "diameter_mm": 12,
+            "qty": 2
+          },
+          {
+            "stay": "D1",
+            "diameter_mm": 10,
+            "qty": 2
+          },
+          {
+            "stay": "V2",
+            "diameter_mm": 10,
+            "qty": 2
+          },
+          {
+            "stay": "D2",
+            "diameter_mm": 7,
+            "qty": 2
+          },
+          {
+            "stay": "Forestay",
+            "diameter_mm": 10,
+            "qty": 1
+          },
+          {
+            "stay": "Backstay (preventer)",
+            "diameter_mm": 8,
+            "qty": 1
+          }
+        ],
+        "source_url": "https://segelreporter.com/wp-content/uploads/2014/07/F40.7-owner-manual.pdf",
+        "source_page": 9,
+        "measurement_status": "manufacturer_documented_not_measured",
+        "price_status": "indicative_range",
+        "model_suffix": "Cruising (Dyform Wire)",
+        "guide_slug": "beneteau-first-407",
+        "furler_guidance": "Original genoa furler; 10 mm Dyform forestay. Confirm fitted furler, terminals and measured length.",
+        "cost_text": "Indicative supply-only cost: £5,500 – £7,800 inc VAT (exc. delivery and fitting)",
+        "description": "Original cruising rig specification: keel-stepped Sparcraft mast, 2 sets of spreaders and Dyform compacted wire. Confirm whether the yacht still has this original configuration; verify stay lengths, diameters and terminals before manufacture.",
+        "confirmation": "Manufacturer-documented original specification, not measured on your yacht. Confirm the existing rig and any conversions before ordering. Shared running rigging recommendations are indicative; check the deck layout and individual line measurements. The indicative standing rigging price uses estimated stay lengths and terminal allowances; confirm lengths, fittings and furler requirements for a firm estimate. No furler replacement, delivery or installation is included.",
+        "indicative_cost_inc_vat_gbp": {
+          "min": 5500,
+          "max": 7800,
+          "scope": "Supply only, including workshop manufacture; excluding delivery, installation, mast handling, furler replacement and associated servicing",
+          "method": "R15.3 budget allowance, not a measured or historical quotation",
+          "pricing_sha256": "99cc6f2b4320b15d9b571c225538b0b8462adcece642b953634675ec705b029c",
+          "estimated_lengths_m": {
+            "V1": 6.8,
+            "D1": 7,
+            "V2": 10.5,
+            "D2": 5.5,
+            "Forestay": 16.34,
+            "Backstay (preventer)": 17.7
+          },
+          "assumptions": "Estimated from the manual rig drawing and legacy forestay length; lower scenario uses six deck/forestay/backstay adjusters, eye-equivalent fittings and 4 workshop hours; upper scenario allows adjusters at all ten assemblies, stemball/fork-equivalent hardware and 6 workshop hours. Both use existing pricing.json Dyform and hardware rates. Length sensitivity -5%/+10%. Hardware costs are allowances, not fitting specifications.",
+          "unrounded_min": 5499.82,
+          "unrounded_max": 7751.71,
+          "review_date": "2026-12-10"
+        }
+      },
+      {
+        "id": "racing",
+        "label": "Racing rig",
+        "spreader_sets": 3,
+        "material": "Stainless steel rod",
+        "standing_rigging": [
+          {
+            "stay": "V1",
+            "diameter_mm": 8.4,
+            "qty": 2
+          },
+          {
+            "stay": "D1",
+            "diameter_mm": 7.1,
+            "qty": 2
+          },
+          {
+            "stay": "V2",
+            "diameter_mm": 7.1,
+            "qty": 2
+          },
+          {
+            "stay": "D2",
+            "diameter_mm": 5.7,
+            "qty": 2
+          },
+          {
+            "stay": "D3",
+            "diameter_mm": 8.4,
+            "qty": 2
+          },
+          {
+            "stay": "D4/V3",
+            "diameter_mm": 6.4,
+            "qty": 2
+          },
+          {
+            "stay": "Forestay",
+            "diameter_mm": 8.4,
+            "qty": 1
+          },
+          {
+            "stay": "Backstay (preventer)",
+            "diameter_mm": 7.1,
+            "qty": 1
+          }
+        ],
+        "source_url": "https://segelreporter.com/wp-content/uploads/2014/07/F40.7-owner-manual.pdf",
+        "source_page": 10,
+        "measurement_status": "manufacturer_documented_not_measured",
+        "price_status": "quote_required",
+        "model_suffix": "Racing (Rod Rigging)",
+        "guide_slug": "beneteau-first-407-rig-variant-racing-rod-rigging",
+        "furler_guidance": "Original racing rig may have a Tuff Luff foil or furler; 8.4 mm rod forestay. Confirm fitted equipment and rod terminal compatibility.",
+        "cost_text": "Request Quote – Racing (Rod Rigging)",
+        "description": "Original racing rig specification: keel-stepped Sparcraft mast, 3 sets of spreaders and Stainless steel rod. Confirm whether the yacht still has this original configuration; verify stay lengths, diameters and terminals before manufacture.",
+        "confirmation": "Manufacturer-documented original specification, not measured on your yacht. Confirm the existing rig and any conversions before ordering. Shared running rigging recommendations are indicative; check the deck layout and individual line measurements."
+      }
+    ],
+    "rig_variant_confirmation": "Confirm the number of spreader sets and whether the existing rigging is rod or stranded wire. Original specifications may differ from the rig currently fitted; verify lengths, terminals and diameters before manufacture.",
+    "rig_variant_cost_text": "Quote required – confirm rig configuration",
+    "original_mast_manufacturer": "Sparcraft",
+    "I_m": 15.73,
+    "J_m": 4.41,
+    "mainsail_area_m2": 47
   },
   {
     "manufacturer": "Jeanneau",
@@ -28383,8 +28838,8 @@
     "model": "X-302",
     "short_description": "Owners considering a re-rig on a X-Yachts X-302 can use this page to establish the likely project scope before the existing stays are measured. The standing-rigging section can be used for initial budgeting, while the running-rigging and equipment tables help identify additional work that may sensibly be completed at the same time. Changes made during earlier refits are often found at the ends of the stays rather than in the wire itself, which is why terminal style, pin size and turnbuckle thread need checking. Where measurements are being supplied remotely, clear photographs of every upper and lower termination should accompany the finished lengths, wire sizes, pin diameters and rigging-screw details.",
     "country": "DK",
-    "year_start": 2000,
-    "year_end": 2010,
+    "year_start": 1994,
+    "year_end": 2004,
     "loa_m": 9.2,
     "beam_m": 3.04,
     "displacement_kg": 3597,
@@ -28547,7 +29002,9 @@
     "data_quality": {
       "status": "partially_verified",
       "verified_fields": [
-        "displacement_kg"
+        "displacement_kg",
+        "year_start",
+        "year_end"
       ],
       "estimated_or_unverified_fields": [
         "beam_m",
@@ -28559,12 +29016,23 @@
         "rm_proxy_kNm"
       ],
       "sources": [
-        "https://sailboatdata.com/sailboat/x-302/"
+        "https://sailboatdata.com/sailboat/x-302/",
+        "https://www.x-yachts.com/en/yachts/previous-models/"
       ],
       "source_quality": null,
       "source_note": null,
       "derived_data_status": "existing_estimates_not_independently_verified",
-      "notes": null
+      "notes": null,
+      "r16_research": [
+        {
+          "source": "https://www.x-yachts.com/en/yachts/previous-models/",
+          "note": "Builder archive: production years",
+          "verified_fields": [
+            "year_start",
+            "year_end"
+          ]
+        }
+      ]
     }
   },
   {
@@ -28572,8 +29040,8 @@
     "model": "X-332",
     "short_description": "The X-Yachts X-332 guide helps owners decide what may need replacing, what can be priced indicatively and what still needs measuring. Mast-and-boom guidance is shown as an additional reference only, keeping a possible spar replacement separate from the normal standing-rigging scope. Two boats of the same model can nevertheless differ after years of owner upgrades, previous re-rigging or changes to the mast and headsail-furling system. The lowest-risk approach is to verify the complete existing set: stay count, material, diameter, finished length, terminals, pins, rigging screws and all forestay/furling interfaces.",
     "country": "DK",
-    "year_start": 2003,
-    "year_end": 2013,
+    "year_start": 1994,
+    "year_end": 2005,
     "loa_m": 10.06,
     "beam_m": 3.3,
     "displacement_kg": 4350,
@@ -28736,7 +29204,11 @@
     "data_quality": {
       "status": "partially_verified",
       "verified_fields": [
-        "displacement_kg"
+        "displacement_kg",
+        "year_start",
+        "year_end",
+        "rig",
+        "standing_rigging_type"
       ],
       "estimated_or_unverified_fields": [
         "beam_m",
@@ -28748,18 +29220,38 @@
         "rm_proxy_kNm"
       ],
       "sources": [
-        "https://sailboatdata.com/sailboat/x-332/"
+        "https://sailboatdata.com/sailboat/x-332/",
+        "https://www.x-yachts.com/en/yachts/previous-models/"
       ],
       "source_quality": null,
       "source_note": null,
       "derived_data_status": "existing_estimates_not_independently_verified",
-      "notes": null
-    }
+      "notes": null,
+      "r16_research": [
+        {
+          "source": "https://www.x-yachts.com/en/yachts/previous-models/",
+          "note": "Builder archive: production years and rig type",
+          "verified_fields": [
+            "year_start",
+            "year_end",
+            "rig"
+          ]
+        },
+        {
+          "source": "https://www.x-yachts.com/en/yachts/previous-models/",
+          "note": "Builder describes standard discontinuous rod rigging.",
+          "verified_fields": [
+            "standing_rigging_type"
+          ]
+        }
+      ]
+    },
+    "standing_rigging_type": "Discontinuous stainless steel rod"
   },
   {
     "manufacturer": "X-Yachts",
     "model": "X-362",
-    "short_description": "This guide gives X-Yachts X-362 owners a structured way to plan standing-rigging replacement alongside the other mast and deck equipment that may be involved. The standing-rigging section can be used for initial budgeting, while the running-rigging and equipment tables help identify additional work that may sensibly be completed at the same time. The existing yacht should therefore take priority over any generic model assumption, especially where a mast, furler or set of rigging screws has been replaced before. To turn the model guide into a manufacturing specification, measure the existing stays and confirm terminal forms, pin sizes, turnbuckle threads and the exact way the forestay connects to the furler.",
+    "short_description": "The X-362 was offered with a masthead Classic rig and a fractional Sport rig. Confirm which original configuration and standing rigging material are fitted before using the indicative equipment guidance. This guide gives X-Yachts X-362 owners a structured way to plan standing-rigging replacement alongside the other mast and deck equipment that may be involved. The standing-rigging section can be used for initial budgeting, while the running-rigging and equipment tables help identify additional work that may sensibly be completed at the same time. The existing yacht should therefore take priority over any generic model assumption, especially where a mast, furler or set of rigging screws has been replaced before. To turn the model guide into a manufacturing specification, measure the existing stays and confirm terminal forms, pin sizes, turnbuckle threads and the exact way the forestay connects to the furler.",
     "country": "DK",
     "year_start": 1993,
     "year_end": 2003,
@@ -28922,7 +29414,14 @@
       ],
       "source_quality": "official_builder_plus_reference_sources",
       "source_note": "X-Yachts factory brochure verifies X-362 Classic LOA 11.00 m, beam 3.48 m and displacement 5.6 tonnes. X-Yachts model history gives production 1993-2003 and identifies the original X-362 as masthead-rigged; the later X-362 Sport is a separate fractional-rig variant. Period X-362 Classic specifications describe a double-spreader rod rig, and published reference data identifies the mast as keel stepped. Legacy forestay length, mast height, mast/boom section and exact Furlex recommendations were withdrawn.",
-      "derived_data_status": "legacy_high_risk_derived_fields_withdrawn"
+      "derived_data_status": "legacy_high_risk_derived_fields_withdrawn",
+      "r16_research": [
+        {
+          "source": "https://www.x-yachts.com/en/yachts/previous-models/",
+          "note": "Confirmed distinct factory rigs; do not expand guide catalogue until variant material, dimensions and equipment guidance are checked.",
+          "verified_fields": []
+        }
+      ]
     },
     "furler_recommendation": {
       "manufacturer": "Seldén",
@@ -28933,12 +29432,257 @@
       "selection_type": "specialist rod-compatible replacement recommendation",
       "selection_basis": "The standard X-362 is a masthead design of approximately 5.6 tonnes and examples are documented with rod standing rigging. Seldén lists Rod -12 with the Furlex 204S 8 mm load class, rated to approximately 7.5 tonnes for a masthead rig. A rod-compatible luff assembly is required.",
       "confirmation_required": "Do not order from model data alone. Confirm the actual rod size, finished forestay length, rod terminal system, deck arrangement and whether the existing furler is above-deck or through-deck."
-    }
+    },
+    "factory_rig_options_research": {
+      "status": "confirmed_factory_options_pending_individual_specification",
+      "options": [
+        {
+          "label": "Classic",
+          "rig": "Masthead sloop",
+          "year_start": 1993,
+          "year_end": 2003
+        },
+        {
+          "label": "Sport",
+          "rig": "Fractional sloop",
+          "year_start": 1998,
+          "year_end": 2004
+        }
+      ],
+      "source": "https://www.x-yachts.com/en/yachts/previous-models/"
+    },
+    "rig_variants": [
+      {
+        "id": "classic",
+        "label": "Classic rig",
+        "model_suffix": "Classic",
+        "guide_slug": "x-yachts-x-362",
+        "spreader_sets": 2,
+        "material": "Discontinuous stainless steel rod",
+        "standing_rigging": [],
+        "source_url": "https://www.x-yachts.com/wp-content/uploads/2016/07/X-362-brochure-januar-2001.pdf",
+        "source_page": 11,
+        "measurement_status": "reference_only_not_measured",
+        "price_status": "quote_required",
+        "cost_text": "Request Quote",
+        "furler_guidance": "Indicative candidate: Furlex 204S, specialist Rod -12 compatible configuration / 15.35 m class – confirm suitability. Specialist rod luff assembly required; confirm material, terminal and finished forestay length with our rigging team.",
+        "confirmation": "Rod rigging is documented for this version. Confirm the fitted stay material, rod sizes, finished lengths and terminal arrangements. Individual stay diameters and lengths are not verified. This yacht has two original rig configurations. Existing running rigging package lengths are a starting point only, not verified for this rig. Measure each line on your yacht, including running backstays and checkstays where fitted, before ordering.",
+        "description": "X-Yachts X-362 Classic: masthead sloop, keel-stepped mast and two sets of spreaders shown in the original sail plan. Brochure mainsail area 30.65 m²; 150% genoa area 42.10 m². Rod rigging is documented on this version. The running rigging lengths, winch, Rodkicker and reefing suggestions are existing model-level estimates, not measurements verified for this rig variant. Confirm all lengths, fittings and equipment suitability on the yacht before ordering. The previously suggested Furlex 204S is a candidate for specialist rod-compatible supply only; confirm the actual forestay and rig variant with our rigging team.",
+        "guide_overrides": {
+          "rig": "Masthead sloop",
+          "year_start": 1993,
+          "year_end": 2003,
+          "displacement_kg": 5600,
+          "displacement_t": 5.6,
+          "loa_m": 11,
+          "beam_m": 3.48,
+          "I_m": null,
+          "J_m": null,
+          "P_m": null,
+          "E_m": null,
+          "estimated_P_m": null,
+          "estimated_E_m": null,
+          "mainsail_area_est_m2": null,
+          "mainsail_area_brochure_m2": 30.65,
+          "mast_height_m": null,
+          "mast": {
+            "height": null,
+            "deck_or_keel_stepped": "Keel stepped",
+            "no_of_spreaders": 2
+          },
+          "deck_or_keel_stepped": "Keel stepped",
+          "no_of_spreaders": 2,
+          "boom": {
+            "reefing_type": "Slab reefing",
+            "no_of_reef_lines": 2,
+            "Foot Length": 4.05
+          },
+          "forestay_diameter_mm": null,
+          "forestay_length_m": null,
+          "forestay_type": "rod",
+          "standing_rigging_type": "Discontinuous stainless steel rod",
+          "standing_rigging": [],
+          "standing_stay_counts": null,
+          "mast_section_suggested": null,
+          "boom_section_suggested": null,
+          "mast_section_adjusted": null,
+          "boom_section_adjusted": null,
+          "furler_recommendation": {
+            "manufacturer": "Seldén",
+            "model": "Furlex 204S",
+            "recommended_rod_size": "-12",
+            "rod_diameter_mm_approx": 7.1,
+            "reference_length_class_mm": 15350,
+            "selection_type": "specialist rod-compatible replacement recommendation",
+            "selection_basis": "The standard X-362 is a masthead design of approximately 5.6 tonnes and examples are documented with rod standing rigging. Seldén lists Rod -12 with the Furlex 204S 8 mm load class, rated to approximately 7.5 tonnes for a masthead rig. A rod-compatible luff assembly is required.",
+            "confirmation_required": "Do not order from model data alone. Confirm the actual rod size, finished forestay length, rod terminal system, deck arrangement and whether the existing furler is above-deck or through-deck. This model-level candidate was based on the masthead version; suitability for the Sport version has not been established."
+          },
+          "furler_compatibility": "Recommended replacement class: Seldén Furlex 204S in a rod-compatible configuration using Rod -12 where confirmed. The standard complete 204S product is supplied around a wire forestay, so a rod installation requires the appropriate Seldén rod luff assembly/specialist configuration. Confirm the existing rod and installation before ordering. This earlier model-level recommendation was based on the masthead rig and is not independently verified for both variants.",
+          "furlers": {
+            "furler_label": "Indicative candidate: Furlex 204S, specialist Rod -12 compatible configuration / 15.35 m class – confirm suitability",
+            "furler_link": "https://martinleaning.co.uk/104s-204s-304s-404s-furlex/1145-selden-furlex-204s.html",
+            "electric_furler_label": "",
+            "electric_furler_url": "",
+            "manual_electric_upgrade_label": "",
+            "manual_electric_upgrade_url": ""
+          },
+          "running_rigging_measurement_note": "Indicative existing model-level lengths and rope sizes are shown below. They have not been verified for this rig variant; measure the fitted lines, including running backstays and checkstays where fitted, before ordering.",
+          "rig_dimensions_reference_m": {},
+          "rig_dimensions_source": null,
+          "data_quality": {
+            "status": "partially_verified",
+            "source_quality": "builder_brochure_and_reference_sources",
+            "verified_fields": [
+              "rig",
+              "displacement_kg",
+              "year_start",
+              "year_end",
+              "loa_m",
+              "beam_m"
+            ],
+            "estimated_or_unverified_fields": [
+              "standing_rigging",
+              "running_rigging",
+              "mast_height_m",
+              "furler_recommendation",
+              "rig_dimensions_reference_m"
+            ],
+            "sources": [
+              "https://www.x-yachts.com/wp-content/uploads/2016/07/X-362-brochure-januar-2001.pdf",
+              "https://www.x-yachts.com/en/yachts/previous-models/"
+            ],
+            "notes": "Brochure geometry and published reference dimensions are not as-built measurements. The running rigging lengths, winch, Rodkicker and reefing suggestions are existing model-level estimates, not measurements verified for this rig variant. Confirm all lengths, fittings and equipment suitability on the yacht before ordering."
+          }
+        },
+        "research_sources": [
+          "https://www.x-yachts.com/wp-content/uploads/2016/07/X-362-brochure-januar-2001.pdf",
+          "https://www.x-yachts.com/en/yachts/previous-models/",
+          "https://www.boat-specs.com/sailing/sailboats/x-yachts/x-362-classic",
+          "https://www.devalk.nl/en/yachtbrokerage/21718/X-362.html"
+        ]
+      },
+      {
+        "id": "sport",
+        "label": "Sport rig",
+        "model_suffix": "Sport",
+        "guide_slug": "x-yachts-x-362-rig-variant-sport",
+        "spreader_sets": 2,
+        "material": "Stainless steel rod",
+        "standing_rigging": [],
+        "source_url": "https://www.x-yachts.com/wp-content/uploads/2016/07/X-362-brochure-januar-2001.pdf",
+        "source_page": 10,
+        "measurement_status": "reference_only_not_measured",
+        "price_status": "quote_required",
+        "cost_text": "Request Quote",
+        "furler_guidance": "Indicative candidate: Furlex 204S, specialist Rod -12 compatible configuration / 15.35 m class – confirm suitability. Specialist rod luff assembly required; confirm material, terminal and finished forestay length with our rigging team.",
+        "confirmation": "Rod rigging is documented for this version. Confirm the fitted stay material, rod sizes, finished lengths and terminal arrangements. Individual stay diameters and lengths are not verified. This yacht has two original rig configurations. Existing running rigging package lengths are a starting point only, not verified for this rig. Measure each line on your yacht, including running backstays and checkstays where fitted, before ordering.",
+        "description": "X-Yachts X-362 Sport: fractional sloop, keel-stepped mast and two sets of spreaders shown in the original sail plan. Brochure mainsail area 37.43 m²; 150% genoa area 40.61 m². Published reference sail dimensions: I 14.20 m, J 3.81 m, P 13.84 m, E 4.69 m. These are not finished stay or rope lengths. Rod rigging is documented on this version. The running rigging lengths, winch, Rodkicker and reefing suggestions are existing model-level estimates, not measurements verified for this rig variant. Confirm all lengths, fittings and equipment suitability on the yacht before ordering. The previously suggested Furlex 204S is a candidate for specialist rod-compatible supply only; confirm the actual forestay and rig variant with our rigging team.",
+        "guide_overrides": {
+          "rig": "Fractional sloop",
+          "year_start": 1998,
+          "year_end": 2004,
+          "displacement_kg": 4900,
+          "displacement_t": 4.9,
+          "loa_m": 11,
+          "beam_m": 3.48,
+          "I_m": 14.2,
+          "J_m": 3.81,
+          "P_m": 13.84,
+          "E_m": 4.69,
+          "estimated_P_m": null,
+          "estimated_E_m": null,
+          "mainsail_area_est_m2": null,
+          "mainsail_area_brochure_m2": 37.43,
+          "mast_height_m": null,
+          "mast": {
+            "height": null,
+            "deck_or_keel_stepped": "Keel stepped",
+            "no_of_spreaders": 2
+          },
+          "deck_or_keel_stepped": "Keel stepped",
+          "no_of_spreaders": 2,
+          "boom": {
+            "reefing_type": "Slab reefing",
+            "no_of_reef_lines": 2,
+            "Foot Length": 4.69
+          },
+          "forestay_diameter_mm": null,
+          "forestay_length_m": null,
+          "forestay_type": "rod",
+          "standing_rigging_type": "Stainless steel rod",
+          "standing_rigging": [],
+          "standing_stay_counts": null,
+          "mast_section_suggested": null,
+          "boom_section_suggested": null,
+          "mast_section_adjusted": null,
+          "boom_section_adjusted": null,
+          "furler_recommendation": {
+            "manufacturer": "Seldén",
+            "model": "Furlex 204S",
+            "recommended_rod_size": "-12",
+            "rod_diameter_mm_approx": 7.1,
+            "reference_length_class_mm": 15350,
+            "selection_type": "specialist rod-compatible replacement recommendation",
+            "selection_basis": "The standard X-362 is a masthead design of approximately 5.6 tonnes and examples are documented with rod standing rigging. Seldén lists Rod -12 with the Furlex 204S 8 mm load class, rated to approximately 7.5 tonnes for a masthead rig. A rod-compatible luff assembly is required.",
+            "confirmation_required": "Do not order from model data alone. Confirm the actual rod size, finished forestay length, rod terminal system, deck arrangement and whether the existing furler is above-deck or through-deck. This model-level candidate was based on the masthead version; suitability for the Sport version has not been established."
+          },
+          "furler_compatibility": "Recommended replacement class: Seldén Furlex 204S in a rod-compatible configuration using Rod -12 where confirmed. The standard complete 204S product is supplied around a wire forestay, so a rod installation requires the appropriate Seldén rod luff assembly/specialist configuration. Confirm the existing rod and installation before ordering. This earlier model-level recommendation was based on the masthead rig and is not independently verified for both variants.",
+          "furlers": {
+            "furler_label": "Indicative candidate: Furlex 204S, specialist Rod -12 compatible configuration / 15.35 m class – confirm suitability",
+            "furler_link": "https://martinleaning.co.uk/104s-204s-304s-404s-furlex/1145-selden-furlex-204s.html",
+            "electric_furler_label": "",
+            "electric_furler_url": "",
+            "manual_electric_upgrade_label": "",
+            "manual_electric_upgrade_url": ""
+          },
+          "running_rigging_measurement_note": "Indicative existing model-level lengths and rope sizes are shown below. They have not been verified for this rig variant; measure the fitted lines, including running backstays and checkstays where fitted, before ordering.",
+          "rig_dimensions_reference_m": {
+            "I": 14.2,
+            "J": 3.81,
+            "P": 13.84,
+            "E": 4.69
+          },
+          "rig_dimensions_source": "https://sailboatdata.com/sailboat/x-362-sport/",
+          "data_quality": {
+            "status": "partially_verified",
+            "source_quality": "builder_brochure_and_reference_sources",
+            "verified_fields": [
+              "rig",
+              "displacement_kg",
+              "year_start",
+              "year_end",
+              "loa_m",
+              "beam_m"
+            ],
+            "estimated_or_unverified_fields": [
+              "standing_rigging",
+              "running_rigging",
+              "mast_height_m",
+              "furler_recommendation",
+              "rig_dimensions_reference_m"
+            ],
+            "sources": [
+              "https://www.x-yachts.com/wp-content/uploads/2016/07/X-362-brochure-januar-2001.pdf",
+              "https://www.x-yachts.com/en/yachts/previous-models/",
+              "https://sailboatdata.com/sailboat/x-362-sport/"
+            ],
+            "notes": "Brochure geometry and published reference dimensions are not as-built measurements. The running rigging lengths, winch, Rodkicker and reefing suggestions are existing model-level estimates, not measurements verified for this rig variant. Confirm all lengths, fittings and equipment suitability on the yacht before ordering."
+          }
+        },
+        "research_sources": [
+          "https://www.x-yachts.com/wp-content/uploads/2016/07/X-362-brochure-januar-2001.pdf",
+          "https://www.x-yachts.com/en/yachts/previous-models/",
+          "https://www.boat-specs.com/sailing/sailboats/x-yachts/x-362-sport",
+          "https://www.x-yachts.com/en/brokerage/x-362-sport-4309/"
+        ]
+      }
+    ],
+    "running_package_variant_warning": "This yacht has two original rig configurations. Existing running rigging package lengths are a starting point only, not verified for this rig. Measure each line on your yacht, including running backstays and checkstays where fitted, before ordering."
   },
   {
     "manufacturer": "X-Yachts",
     "model": "X-372",
-    "short_description": "For the X-Yachts X-372, the information below is intended as a model-level planning tool rather than a substitute for checking the rig actually fitted to the yacht. The running-rigging table gives a separate starting point for halyards and sheets, so rope replacement can be planned without confusing it with the standing-rigging specification. A previous owner may have changed the furler, turnbuckles or mast hardware without altering the overall rig plan, so those details should be recorded before a new set is ordered. The final check should identify each stay individually and capture wire size, finished length, terminal geometry, pin diameters, rigging screws and any furler components that determine the forestay length.",
+    "short_description": "The X-372 was offered with a masthead Prestige rig and a fractional Sport rig. Confirm which original configuration and standing rigging material are fitted before using the indicative equipment guidance. For the X-Yachts X-372, the information below is intended as a model-level planning tool rather than a substitute for checking the rig actually fitted to the yacht. The running-rigging table gives a separate starting point for halyards and sheets, so rope replacement can be planned without confusing it with the standing-rigging specification. A previous owner may have changed the furler, turnbuckles or mast hardware without altering the overall rig plan, so those details should be recorded before a new set is ordered. The final check should identify each stay individually and capture wire size, finished length, terminal geometry, pin diameters, rigging screws and any furler components that determine the forestay length.",
     "country": "DK",
     "year_start": 1987,
     "year_end": 1992,
@@ -29114,20 +29858,424 @@
       "source_quality": "manufacturer",
       "source_note": null,
       "derived_data_status": "existing_estimates_not_independently_verified",
-      "notes": "Running-rigging lengths and other equipment suggestions remain planning estimates. Confirm whether the yacht is the Sport fractional-rig or Prestige masthead-rig version before specifying rig-dependent equipment."
-    }
+      "notes": "Running-rigging lengths and other equipment suggestions remain planning estimates. Confirm whether the yacht is the Sport fractional-rig or Prestige masthead-rig version before specifying rig-dependent equipment.",
+      "r16_research": [
+        {
+          "source": "https://www.x-yachts.com/en/yachts/previous-models/",
+          "note": "Confirmed distinct factory rigs; do not expand guide catalogue until variant material, dimensions and equipment guidance are checked.",
+          "verified_fields": []
+        }
+      ]
+    },
+    "factory_rig_options_research": {
+      "status": "confirmed_factory_options_pending_individual_specification",
+      "options": [
+        {
+          "label": "Prestige",
+          "rig": "Masthead sloop",
+          "year_start": 1987,
+          "year_end": 1992
+        },
+        {
+          "label": "Sport",
+          "rig": "Fractional sloop",
+          "year_start": 1987,
+          "year_end": 1992
+        }
+      ],
+      "source": "https://www.x-yachts.com/en/yachts/previous-models/"
+    },
+    "rig_variants": [
+      {
+        "id": "prestige",
+        "label": "Prestige rig",
+        "model_suffix": "Prestige",
+        "guide_slug": "x-yachts-x-372",
+        "spreader_sets": 2,
+        "material": "Standing rigging material to be confirmed",
+        "standing_rigging": [],
+        "source_url": "https://www.x-yachts.com/wp-content/uploads/2016/07/X-372-brochure.pdf",
+        "source_page": 8,
+        "measurement_status": "reference_only_not_measured",
+        "price_status": "indicative_range",
+        "cost_text": "If wire fitted: £3,600 – £4,900 inc VAT (rod: Request Quote)",
+        "furler_guidance": "Confirm fitted forestay material, diameter, terminals and length before selecting a furler.",
+        "confirmation": "Both rod and wire-equipped X-372 examples exist; original material for this version is not independently confirmed. Rod requires a quotation; the displayed range is conditional on wire being fitted, with standard wire to Dyform allowance. Individual stay diameters and lengths are not verified. This yacht has two original rig configurations. Existing running rigging package lengths are a starting point only, not verified for this rig. Measure each line on your yacht, including running backstays and checkstays where fitted, before ordering. Indicative supply-only budget, including workshop manufacture; excluding delivery, fitting, mast handling and furler replacement. Stay lengths, sizes and terminals must be checked before manufacture.",
+        "description": "X-Yachts X-372 Prestige: masthead sloop, keel-stepped mast and two sets of spreaders shown in the original sail plan. Brochure mainsail area 28.20 m²; 150% genoa area 47.80 m². Published reference sail dimensions: I 14.23 m, J 4.30 m, P 12.25 m, E 3.99 m. These are not finished stay or rope lengths. Confirm whether the fitted standing rigging is rod or wire. The running rigging lengths, winch, Rodkicker and reefing suggestions are existing model-level estimates, not measurements verified for this rig variant. Confirm all lengths, fittings and equipment suitability on the yacht before ordering.",
+        "guide_overrides": {
+          "rig": "Masthead sloop",
+          "year_start": 1987,
+          "year_end": 1992,
+          "displacement_kg": 5100,
+          "displacement_t": 5.1,
+          "loa_m": 11.48,
+          "beam_m": 3.57,
+          "I_m": 14.23,
+          "J_m": 4.3,
+          "P_m": 12.25,
+          "E_m": 3.99,
+          "estimated_P_m": null,
+          "estimated_E_m": null,
+          "mainsail_area_est_m2": null,
+          "mainsail_area_brochure_m2": 28.2,
+          "mast_height_m": null,
+          "mast": {
+            "height": null,
+            "deck_or_keel_stepped": "Keel stepped",
+            "no_of_spreaders": 2
+          },
+          "deck_or_keel_stepped": "Keel stepped",
+          "no_of_spreaders": 2,
+          "boom": {
+            "reefing_type": "Slab reefing",
+            "no_of_reef_lines": 2,
+            "Foot Length": 3.99
+          },
+          "forestay_diameter_mm": null,
+          "forestay_length_m": null,
+          "forestay_type": null,
+          "standing_rigging_type": null,
+          "standing_rigging": [],
+          "standing_stay_counts": null,
+          "mast_section_suggested": null,
+          "boom_section_suggested": null,
+          "mast_section_adjusted": null,
+          "boom_section_adjusted": null,
+          "furler_recommendation": null,
+          "furler_compatibility": "X-372 was supplied in Sport fractional-rig and Prestige masthead-rig versions. Confirm the actual rig, forestay diameter and finished forestay length before selecting a furler.",
+          "furlers": {
+            "furler_label": "Confirm fitted forestay and furler",
+            "furler_link": "",
+            "electric_furler_label": "",
+            "electric_furler_url": "",
+            "manual_electric_upgrade_label": "",
+            "manual_electric_upgrade_url": ""
+          },
+          "running_rigging_measurement_note": "Indicative existing model-level lengths and rope sizes are shown below. They have not been verified for this rig variant; measure the fitted lines, including running backstays and checkstays where fitted, before ordering.",
+          "rig_dimensions_reference_m": {
+            "I": 14.23,
+            "J": 4.3,
+            "P": 12.25,
+            "E": 3.99
+          },
+          "rig_dimensions_source": "https://sailboatdata.com/sailboat/x-372/",
+          "data_quality": {
+            "status": "partially_verified",
+            "source_quality": "builder_brochure_and_reference_sources",
+            "verified_fields": [
+              "rig",
+              "displacement_kg",
+              "year_start",
+              "year_end",
+              "loa_m",
+              "beam_m"
+            ],
+            "estimated_or_unverified_fields": [
+              "standing_rigging",
+              "running_rigging",
+              "mast_height_m",
+              "furler_recommendation",
+              "rig_dimensions_reference_m"
+            ],
+            "sources": [
+              "https://www.x-yachts.com/wp-content/uploads/2016/07/X-372-brochure.pdf",
+              "https://www.x-yachts.com/en/yachts/previous-models/",
+              "https://sailboatdata.com/sailboat/x-372/"
+            ],
+            "notes": "Brochure geometry and published reference dimensions are not as-built measurements. The running rigging lengths, winch, Rodkicker and reefing suggestions are existing model-level estimates, not measurements verified for this rig variant. Confirm all lengths, fittings and equipment suitability on the yacht before ordering."
+          }
+        },
+        "research_sources": [
+          "https://www.x-yachts.com/wp-content/uploads/2016/07/X-372-brochure.pdf",
+          "https://www.x-yachts.com/en/yachts/previous-models/",
+          "https://www.boat-specs.com/sailing/sailboats/x-yachts/x-372-mast-head-rigging",
+          "https://www.devalk.nl/en/yachtbrokerage/450346/X-372-PRESTIGE.html",
+          "https://www.yachtworld.com/yacht/1987-x--yachts-x-372-10251507/"
+        ],
+        "indicative_cost_inc_vat_gbp": {
+          "name": "X-372 Prestige",
+          "min_inc_vat_gbp": 3600,
+          "max_inc_vat_gbp": 4900,
+          "cost_text": "If wire fitted: £3,600 – £4,900 inc VAT (rod: Request Quote)",
+          "rows": [
+            {
+              "stay": "V1",
+              "qty": 2,
+              "diameter_mm": 8,
+              "estimated_length_m": 7.68,
+              "material": "DYFORM_WIRE"
+            },
+            {
+              "stay": "D1",
+              "qty": 2,
+              "diameter_mm": 7,
+              "estimated_length_m": 7.68,
+              "material": "DYFORM_WIRE"
+            },
+            {
+              "stay": "V2",
+              "qty": 2,
+              "diameter_mm": 7,
+              "estimated_length_m": 7.12,
+              "material": "DYFORM_WIRE"
+            },
+            {
+              "stay": "D2",
+              "qty": 2,
+              "diameter_mm": 6,
+              "estimated_length_m": 4.13,
+              "material": "DYFORM_WIRE"
+            },
+            {
+              "stay": "Forestay",
+              "qty": 1,
+              "diameter_mm": 8,
+              "estimated_length_m": 14.87,
+              "material": "DYFORM_WIRE"
+            },
+            {
+              "stay": "Backstay",
+              "qty": 1,
+              "diameter_mm": 8,
+              "estimated_length_m": 15.62,
+              "material": "DYFORM_WIRE"
+            }
+          ],
+          "labour_hours": [
+            4,
+            6
+          ],
+          "low_material_override": "WIRE",
+          "high_material_override": "DYFORM_WIRE",
+          "unrounded_totals": [
+            3681.47,
+            4837.0
+          ],
+          "line_totals_ex_vat": [
+            [
+              614.96,
+              495.5,
+              487.24,
+              354.2,
+              374.5,
+              381.49
+            ],
+            [
+              807.0,
+              602.21,
+              586.69,
+              403.34,
+              538.74,
+              552.85
+            ]
+          ],
+          "pricing_sha256": "99cc6f2b4320b15d9b571c225538b0b8462adcece642b953634675ec705b029c",
+          "assumptions": "Conditional ten-assembly wire budget based on published sail plan, estimated segment lengths and 6–8 mm diameters. Not a factory material confirmation.",
+          "scope": "Indicative supply and workshop manufacture only; excludes fitting, delivery, mast handling and furler replacement. Estimated quantities and lengths, hardware allowances not fitting specifications."
+        }
+      },
+      {
+        "id": "sport",
+        "label": "Sport rig",
+        "model_suffix": "Sport",
+        "guide_slug": "x-yachts-x-372-rig-variant-sport",
+        "spreader_sets": 2,
+        "material": "Standing rigging material to be confirmed",
+        "standing_rigging": [],
+        "source_url": "https://www.x-yachts.com/wp-content/uploads/2016/07/X-372-brochure.pdf",
+        "source_page": 8,
+        "measurement_status": "reference_only_not_measured",
+        "price_status": "indicative_range",
+        "cost_text": "If wire fitted: £3,600 – £4,800 inc VAT (rod: Request Quote)",
+        "furler_guidance": "Confirm fitted forestay material, diameter, terminals and length before selecting a furler.",
+        "confirmation": "Both rod and wire-equipped X-372 examples exist; original material for this version is not independently confirmed. Rod requires a quotation; the displayed range is conditional on wire being fitted, with standard wire to Dyform allowance. Individual stay diameters and lengths are not verified. This yacht has two original rig configurations. Existing running rigging package lengths are a starting point only, not verified for this rig. Measure each line on your yacht, including running backstays and checkstays where fitted, before ordering. Indicative supply-only budget, including workshop manufacture; excluding delivery, fitting, mast handling and furler replacement. Stay lengths, sizes and terminals must be checked before manufacture.",
+        "description": "X-Yachts X-372 Sport: fractional sloop, keel-stepped mast and two sets of spreaders shown in the original sail plan. Brochure mainsail area 41.30 m²; 150% genoa area 40.90 m². Published reference sail dimensions: I 13.14 m, J 3.96 m, P 14.11 m, E 5.09 m. These are not finished stay or rope lengths. Confirm whether the fitted standing rigging is rod or wire. The running rigging lengths, winch, Rodkicker and reefing suggestions are existing model-level estimates, not measurements verified for this rig variant. Confirm all lengths, fittings and equipment suitability on the yacht before ordering.",
+        "guide_overrides": {
+          "rig": "Fractional sloop",
+          "year_start": 1987,
+          "year_end": 1992,
+          "displacement_kg": 5100,
+          "displacement_t": 5.1,
+          "loa_m": 11.48,
+          "beam_m": 3.57,
+          "I_m": 13.14,
+          "J_m": 3.96,
+          "P_m": 14.11,
+          "E_m": 5.09,
+          "estimated_P_m": null,
+          "estimated_E_m": null,
+          "mainsail_area_est_m2": null,
+          "mainsail_area_brochure_m2": 41.3,
+          "mast_height_m": null,
+          "mast": {
+            "height": null,
+            "deck_or_keel_stepped": "Keel stepped",
+            "no_of_spreaders": 2
+          },
+          "deck_or_keel_stepped": "Keel stepped",
+          "no_of_spreaders": 2,
+          "boom": {
+            "reefing_type": "Slab reefing",
+            "no_of_reef_lines": 2,
+            "Foot Length": 5.09
+          },
+          "forestay_diameter_mm": null,
+          "forestay_length_m": null,
+          "forestay_type": null,
+          "standing_rigging_type": null,
+          "standing_rigging": [],
+          "standing_stay_counts": null,
+          "mast_section_suggested": null,
+          "boom_section_suggested": null,
+          "mast_section_adjusted": null,
+          "boom_section_adjusted": null,
+          "furler_recommendation": null,
+          "furler_compatibility": "X-372 was supplied in Sport fractional-rig and Prestige masthead-rig versions. Confirm the actual rig, forestay diameter and finished forestay length before selecting a furler.",
+          "furlers": {
+            "furler_label": "Confirm fitted forestay and furler",
+            "furler_link": "",
+            "electric_furler_label": "",
+            "electric_furler_url": "",
+            "manual_electric_upgrade_label": "",
+            "manual_electric_upgrade_url": ""
+          },
+          "running_rigging_measurement_note": "Indicative existing model-level lengths and rope sizes are shown below. They have not been verified for this rig variant; measure the fitted lines, including running backstays and checkstays where fitted, before ordering.",
+          "rig_dimensions_reference_m": {
+            "I": 13.14,
+            "J": 3.96,
+            "P": 14.11,
+            "E": 5.09
+          },
+          "rig_dimensions_source": "https://sailboatdata.com/sailboat/x-372-sport/",
+          "data_quality": {
+            "status": "partially_verified",
+            "source_quality": "builder_brochure_and_reference_sources",
+            "verified_fields": [
+              "rig",
+              "displacement_kg",
+              "year_start",
+              "year_end",
+              "loa_m",
+              "beam_m"
+            ],
+            "estimated_or_unverified_fields": [
+              "standing_rigging",
+              "running_rigging",
+              "mast_height_m",
+              "furler_recommendation",
+              "rig_dimensions_reference_m"
+            ],
+            "sources": [
+              "https://www.x-yachts.com/wp-content/uploads/2016/07/X-372-brochure.pdf",
+              "https://www.x-yachts.com/en/yachts/previous-models/",
+              "https://sailboatdata.com/sailboat/x-372-sport/"
+            ],
+            "notes": "Brochure geometry and published reference dimensions are not as-built measurements. The running rigging lengths, winch, Rodkicker and reefing suggestions are existing model-level estimates, not measurements verified for this rig variant. Confirm all lengths, fittings and equipment suitability on the yacht before ordering."
+          }
+        },
+        "research_sources": [
+          "https://www.x-yachts.com/wp-content/uploads/2016/07/X-372-brochure.pdf",
+          "https://www.x-yachts.com/en/yachts/previous-models/",
+          "https://www.boat-specs.com/sailing/sailboats/x-yachts/x-372-fractional-rigging",
+          "https://www.devalk.nl/en/yachtbrokerage/450346/X-372-PRESTIGE.html",
+          "https://www.yachtworld.com/yacht/1987-x--yachts-x-372-10251507/"
+        ],
+        "indicative_cost_inc_vat_gbp": {
+          "name": "X-372 Sport",
+          "min_inc_vat_gbp": 3600,
+          "max_inc_vat_gbp": 4800,
+          "cost_text": "If wire fitted: £3,600 – £4,800 inc VAT (rod: Request Quote)",
+          "rows": [
+            {
+              "stay": "V1",
+              "qty": 2,
+              "diameter_mm": 8,
+              "estimated_length_m": 7.1,
+              "material": "DYFORM_WIRE"
+            },
+            {
+              "stay": "D1",
+              "qty": 2,
+              "diameter_mm": 7,
+              "estimated_length_m": 7.1,
+              "material": "DYFORM_WIRE"
+            },
+            {
+              "stay": "V2",
+              "qty": 2,
+              "diameter_mm": 7,
+              "estimated_length_m": 6.57,
+              "material": "DYFORM_WIRE"
+            },
+            {
+              "stay": "D2",
+              "qty": 2,
+              "diameter_mm": 6,
+              "estimated_length_m": 3.81,
+              "material": "DYFORM_WIRE"
+            },
+            {
+              "stay": "Forestay",
+              "qty": 1,
+              "diameter_mm": 8,
+              "estimated_length_m": 13.72,
+              "material": "DYFORM_WIRE"
+            },
+            {
+              "stay": "Backstay",
+              "qty": 1,
+              "diameter_mm": 8,
+              "estimated_length_m": 14.42,
+              "material": "DYFORM_WIRE"
+            }
+          ],
+          "labour_hours": [
+            4,
+            6
+          ],
+          "low_material_override": "WIRE",
+          "high_material_override": "DYFORM_WIRE",
+          "unrounded_totals": [
+            3618.03,
+            4711.58
+          ],
+          "line_totals_ex_vat": [
+            [
+              604.14,
+              486.94,
+              479.12,
+              350.73,
+              363.78,
+              370.3
+            ],
+            [
+              785.18,
+              586.13,
+              571.44,
+              396.17,
+              517.11,
+              530.28
+            ]
+          ],
+          "pricing_sha256": "99cc6f2b4320b15d9b571c225538b0b8462adcece642b953634675ec705b029c",
+          "assumptions": "Conditional ten-assembly wire budget based on published sail plan, estimated segment lengths and 6–8 mm diameters. Not a factory material confirmation.",
+          "scope": "Indicative supply and workshop manufacture only; excludes fitting, delivery, mast handling and furler replacement. Estimated quantities and lengths, hardware allowances not fitting specifications."
+        }
+      }
+    ],
+    "running_package_variant_warning": "This yacht has two original rig configurations. Existing running rigging package lengths are a starting point only, not verified for this rig. Measure each line on your yacht, including running backstays and checkstays where fitted, before ordering."
   },
   {
     "manufacturer": "X-Yachts",
     "model": "X-382",
     "short_description": "The X-Yachts X-382 is covered in our rigging database so owners can begin a replacement project with a consistent set of cost and equipment references. The standing-rigging section can be used for initial budgeting, while the running-rigging and equipment tables help identify additional work that may sensibly be completed at the same time. Previous rigging work can alter terminals, rigging screws, mast fittings or the forestay arrangement even when the basic yacht model has not changed. A reliable production schedule should record stay count, wire or rod size, finished dimensions, mast terminals, chainplate pins, turnbuckle threads and the forestay connection through the fitted furler.",
     "country": "DK",
-    "year_start": 2008,
-    "year_end": 2018,
+    "year_start": 1995,
+    "year_end": 2003,
     "loa_m": 11.64,
     "beam_m": 3.84,
     "displacement_kg": 6501,
-    "rig": "Fractional sloop",
+    "rig": "Masthead sloop",
     "furler": "Furlex/Other",
     "terminal_mix": "Heavier set (more T-term and screws)",
     "swage_ends": 6,
@@ -29286,7 +30434,10 @@
     "data_quality": {
       "status": "partially_verified",
       "verified_fields": [
-        "displacement_kg"
+        "displacement_kg",
+        "year_start",
+        "year_end",
+        "rig"
       ],
       "estimated_or_unverified_fields": [
         "beam_m",
@@ -29298,12 +30449,24 @@
         "rm_proxy_kNm"
       ],
       "sources": [
-        "https://sailboatdata.com/sailboat/x-382/"
+        "https://sailboatdata.com/sailboat/x-382/",
+        "https://www.x-yachts.com/en/yachts/previous-models/"
       ],
       "source_quality": null,
       "source_note": null,
       "derived_data_status": "existing_estimates_not_independently_verified",
-      "notes": null
+      "notes": null,
+      "r16_research": [
+        {
+          "source": "https://www.x-yachts.com/en/yachts/previous-models/",
+          "note": "Builder archive: production years and rig type",
+          "verified_fields": [
+            "year_start",
+            "year_end",
+            "rig"
+          ]
+        }
+      ]
     }
   },
   {
@@ -29311,8 +30474,8 @@
     "model": "X-412",
     "short_description": "The X-Yachts X-412 rigging guide is designed to help owners scope a replacement project before any parts are manufactured. The furler section is useful for checking whether the existing forestay system should be retained, replaced or considered alongside a wider furling upgrade. Previous rigging work can alter terminals, rigging screws, mast fittings or the forestay arrangement even when the basic yacht model has not changed. To turn the model guide into a manufacturing specification, measure the existing stays and confirm terminal forms, pin sizes, turnbuckle threads and the exact way the forestay connects to the furler.",
     "country": "DK",
-    "year_start": 2011,
-    "year_end": 2021,
+    "year_start": 1990,
+    "year_end": 2003,
     "loa_m": 12.56,
     "beam_m": 4.14,
     "displacement_kg": 7384,
@@ -29474,7 +30637,9 @@
     "data_quality": {
       "status": "partially_verified",
       "verified_fields": [
-        "displacement_kg"
+        "displacement_kg",
+        "year_start",
+        "year_end"
       ],
       "estimated_or_unverified_fields": [
         "beam_m",
@@ -29486,12 +30651,23 @@
         "rm_proxy_kNm"
       ],
       "sources": [
-        "https://sailboatdata.com/sailboat/x-412/"
+        "https://sailboatdata.com/sailboat/x-412/",
+        "https://www.x-yachts.com/en/yachts/previous-models/"
       ],
       "source_quality": null,
       "source_note": null,
       "derived_data_status": "existing_estimates_not_independently_verified",
-      "notes": null
+      "notes": null,
+      "r16_research": [
+        {
+          "source": "https://www.x-yachts.com/en/yachts/previous-models/",
+          "note": "Builder archive: production years",
+          "verified_fields": [
+            "year_start",
+            "year_end"
+          ]
+        }
+      ]
     }
   },
   {
@@ -30411,7 +31587,7 @@
   {
     "manufacturer": "Oyster",
     "model": "545",
-    "short_description": "Oyster 545 is a substantial British sailing yacht, with our model data recording a masthead sloop rig, 16.43 m LOA and introduced in 2015. At this size, standing-rigging replacement is best approached as a complete system rather than by assuming individual stays from a generic model schedule. The yacht should be checked for stay count, material and diameter, upper and lower terminal types, chainplate pins, rigging-screw threads and any hydraulic or furling interfaces. Mast and forestay equipment can vary between examples after refits, so final dimensions and connection details should be confirmed from the existing rig before manufacture.",
+    "short_description": "Oyster 545 is a substantial British sailing yacht, with our model data recording a masthead sloop rig, 16.43 m LOA and introduced in 2015. At this size, standing-rigging replacement is best approached as a complete system rather than by assuming individual stays from a generic model schedule. The yacht should be checked for stay count, material and diameter, upper and lower terminal types, chainplate pins, rigging-screw threads and any hydraulic or furling interfaces. Mast and forestay equipment can vary between examples after refits, so final dimensions and connection details should be confirmed from the existing rig before manufacture. Dyform / compacted strand (confirm build). Indicative supply-only budget, including workshop manufacture; excluding delivery, fitting, mast handling and furler replacement. Stay lengths, sizes and terminals must be checked before manufacture. Conditional budget for the existing database Dyform specification, not independently confirmed for every hull. Assumes twelve assemblies in 10–12 mm sizes, including an additional intermediate pair to match the legacy stay count. Larger sizes or different stay counts require recalculation.",
     "country": "GB",
     "year_start": 2015,
     "year_end": null,
@@ -30578,7 +31754,7 @@
       "inner_forestay_optional": true
     },
     "extra_stays_note": "Many Oyster 54/545 rigs offer optional cutter gear (inner forestay).",
-    "standing_rigging_type": "1x19 Dyform",
+    "standing_rigging_type": "Dyform / compacted strand (confirm build)",
     "data_quality": {
       "status": "verified_core",
       "verified_fields": [
@@ -30604,6 +31780,99 @@
       "notes": null,
       "derived_rules_version": "MLMR-selector-2026-09-04-v1",
       "derived_rules_note": "Derived recommendations regenerated from verified core dimensions using MLMR selector heuristics. They are indicative, not builder-certified specifications; confirm against the individual yacht before supply."
+    },
+    "standing_budget": {
+      "name": "Oyster 545",
+      "min_inc_vat_gbp": 10400,
+      "max_inc_vat_gbp": 12400,
+      "cost_text": "£10,400 – £12,400 inc VAT",
+      "rows": [
+        {
+          "stay": "V1",
+          "qty": 2,
+          "diameter_mm": 12,
+          "estimated_length_m": 11.34,
+          "material": "DYFORM_WIRE"
+        },
+        {
+          "stay": "D1",
+          "qty": 2,
+          "diameter_mm": 10,
+          "estimated_length_m": 11.34,
+          "material": "DYFORM_WIRE"
+        },
+        {
+          "stay": "V2",
+          "qty": 2,
+          "diameter_mm": 10,
+          "estimated_length_m": 10.5,
+          "material": "DYFORM_WIRE"
+        },
+        {
+          "stay": "D2",
+          "qty": 2,
+          "diameter_mm": 10,
+          "estimated_length_m": 6.09,
+          "material": "DYFORM_WIRE"
+        },
+        {
+          "stay": "Additional intermediate pair",
+          "qty": 2,
+          "diameter_mm": 10,
+          "estimated_length_m": 6.1,
+          "material": "DYFORM_WIRE"
+        },
+        {
+          "stay": "Forestay",
+          "qty": 1,
+          "diameter_mm": 12,
+          "estimated_length_m": 21.71,
+          "material": "DYFORM_WIRE"
+        },
+        {
+          "stay": "Backstay",
+          "qty": 1,
+          "diameter_mm": 12,
+          "estimated_length_m": 22.56,
+          "material": "DYFORM_WIRE"
+        }
+      ],
+      "labour_hours": [
+        6,
+        10
+      ],
+      "low_material_override": null,
+      "high_material_override": null,
+      "unrounded_totals": [
+        10484.26,
+        12339.21
+      ],
+      "line_totals_ex_vat": [
+        [
+          1684.31,
+          1166.09,
+          1129.76,
+          939.06,
+          939.49,
+          1156.22,
+          1181.96
+        ],
+        [
+          2027.72,
+          1284.36,
+          1242.3,
+          1021.48,
+          1021.98,
+          1377.52,
+          1407.32
+        ]
+      ],
+      "pricing_sha256": "99cc6f2b4320b15d9b571c225538b0b8462adcece642b953634675ec705b029c",
+      "assumptions": "Conditional budget for the existing database Dyform specification, not independently confirmed for every hull. Assumes twelve assemblies in 10–12 mm sizes, including an additional intermediate pair to match the legacy stay count. Larger sizes or different stay counts require recalculation.",
+      "scope": "Indicative supply and workshop manufacture only; excludes fitting, delivery, mast handling and furler replacement. Estimated quantities and lengths, hardware allowances not fitting specifications.",
+      "material_label": "Dyform / compacted strand (confirm build)",
+      "public_note": "Indicative supply-only budget, including workshop manufacture; excluding delivery, fitting, mast handling and furler replacement. Stay lengths, sizes and terminals must be checked before manufacture. Conditional budget for the existing database Dyform specification, not independently confirmed for every hull. Assumes twelve assemblies in 10–12 mm sizes, including an additional intermediate pair to match the legacy stay count. Larger sizes or different stay counts require recalculation.",
+      "source_url": "https://oysteryachts.com/heritage-yachts/oyster-545/"
     }
   },
   {
@@ -41118,7 +42387,7 @@
   {
     "manufacturer": "Dufour",
     "model": "40E Performance",
-    "short_description": "Dufour 40E Performance — Felci-designed performance cruiser/racer built 2010–2017, LOA 12.35 m, beam 3.89 m and approx. 7,950 kg displacement. Twin-spreader fractional rig; confirm standing-rigging material and dimensions on the individual yacht. For replacement standing rigging, that model information is a useful starting point rather than a manufacturing schedule. We would verify the actual stay count, wire or rod material, diameters, finished lengths, mast terminal styles, chainplate pins, rigging-screw threads and the forestay or furler connection before building a complete set for the yacht.",
+    "short_description": "Dufour 40E Performance — Felci-designed performance cruiser/racer built 2010–2017, LOA 12.35 m, beam 3.89 m and approx. 7,950 kg displacement. Twin-spreader fractional rig; confirm standing-rigging material and dimensions on the individual yacht. For replacement standing rigging, that model information is a useful starting point rather than a manufacturing schedule. We would verify the actual stay count, wire or rod material, diameters, finished lengths, mast terminal styles, chainplate pins, rigging-screw threads and the forestay or furler connection before building a complete set for the yacht. Stainless wire / Dyform mix. Indicative supply-only budget, including workshop manufacture; excluding delivery, fitting, mast handling and furler replacement. Stay lengths, sizes and terminals must be checked before manufacture. Manufacturer specifies both stainless cable types, but not allocation; lower bound uses standard strand and upper bound Dyform for the estimated ten assemblies.",
     "country": "FR",
     "year_start": 2010,
     "year_end": 2017,
@@ -41313,7 +42582,92 @@
       "notes": "Selector still prices non-rod boats as 1x19; page copy therefore explicitly warns that reference data reports Dyform on this model.",
       "derived_rules_version": "MLMR-selector-2026-09-07-stage2",
       "derived_rules_note": "Derived equipment and running-rigging recommendations regenerated from corrected core and published rig dimensions; confirm against the individual yacht before supply."
-    }
+    },
+    "standing_budget": {
+      "name": "Dufour 40E Performance",
+      "min_inc_vat_gbp": 3700,
+      "max_inc_vat_gbp": 5000,
+      "cost_text": "£3,700 – £5,000 inc VAT",
+      "rows": [
+        {
+          "stay": "V1",
+          "qty": 2,
+          "diameter_mm": 8,
+          "estimated_length_m": 8.1,
+          "material": "DYFORM_WIRE"
+        },
+        {
+          "stay": "D1",
+          "qty": 2,
+          "diameter_mm": 7,
+          "estimated_length_m": 8.1,
+          "material": "DYFORM_WIRE"
+        },
+        {
+          "stay": "V2",
+          "qty": 2,
+          "diameter_mm": 7,
+          "estimated_length_m": 7.5,
+          "material": "DYFORM_WIRE"
+        },
+        {
+          "stay": "D2",
+          "qty": 2,
+          "diameter_mm": 6,
+          "estimated_length_m": 4.35,
+          "material": "DYFORM_WIRE"
+        },
+        {
+          "stay": "Forestay",
+          "qty": 1,
+          "diameter_mm": 8,
+          "estimated_length_m": 15.6,
+          "material": "DYFORM_WIRE"
+        },
+        {
+          "stay": "Backstay",
+          "qty": 1,
+          "diameter_mm": 8,
+          "estimated_length_m": 16.33,
+          "material": "DYFORM_WIRE"
+        }
+      ],
+      "labour_hours": [
+        4,
+        6
+      ],
+      "low_material_override": "WIRE",
+      "high_material_override": "DYFORM_WIRE",
+      "unrounded_totals": [
+        3724.01,
+        4920.98
+      ],
+      "line_totals_ex_vat": [
+        [
+          622.79,
+          501.7,
+          492.85,
+          356.6,
+          381.3,
+          388.11
+        ],
+        [
+          822.8,
+          613.85,
+          597.22,
+          408.26,
+          552.48,
+          566.21
+        ]
+      ],
+      "pricing_sha256": "99cc6f2b4320b15d9b571c225538b0b8462adcece642b953634675ec705b029c",
+      "assumptions": "Manufacturer specifies both stainless cable types, but not allocation; lower bound uses standard strand and upper bound Dyform for the estimated ten assemblies.",
+      "scope": "Indicative supply and workshop manufacture only; excludes fitting, delivery, mast handling and furler replacement. Estimated quantities and lengths, hardware allowances not fitting specifications.",
+      "material_label": "Stainless wire / Dyform mix",
+      "public_note": "Indicative supply-only budget, including workshop manufacture; excluding delivery, fitting, mast handling and furler replacement. Stay lengths, sizes and terminals must be checked before manufacture. Manufacturer specifies both stainless cable types, but not allocation; lower bound uses standard strand and upper bound Dyform for the estimated ten assemblies.",
+      "source_url": "https://dufour-zeiljachten.nl/wp-content/uploads/2016/08/40E_Tech_Specs.pdf"
+    },
+    "standing_rigging_type": "Stainless wire / Dyform mix"
   },
   {
     "manufacturer": "Dufour",
@@ -49466,8 +50820,8 @@
     "model": "J/70",
     "short_description": "The J/70 guide helps owners decide what may need replacing, what can be priced indicatively and what still needs measuring. The furler section is useful for checking whether the existing forestay system should be retained, replaced or considered alongside a wider furling upgrade. Two boats of the same model can nevertheless differ after years of owner upgrades, previous re-rigging or changes to the mast and headsail-furling system. If the old rigging is available, copying the original stay set after checking its condition and dimensions is usually more dependable than manufacturing solely from a model-based schedule.",
     "country": "US",
-    "year_start": 1977,
-    "year_end": 1987,
+    "year_start": 2012,
+    "year_end": null,
     "loa_m": 6.99,
     "beam_m": 2.25,
     "displacement_kg": 794,
@@ -49616,28 +50970,43 @@
     "standing_stay_counts_note": "Heuristic defaults (forestay/backstay=1; upper=2*spreaders; lowers=2 or 4) — adjust per boat if known.",
     "data_quality": {
       "status": "estimated_unverified",
-      "verified_fields": [],
+      "verified_fields": [
+        "year_start"
+      ],
       "estimated_or_unverified_fields": [
         "boom_section_suggested",
         "estimated_E_m",
         "estimated_P_m",
         "mast_section_suggested",
-        "rm_proxy_kNm"
+        "rm_proxy_kNm",
+        "year_end"
       ],
-      "sources": [],
+      "sources": [
+        "https://www.jboats.com/j70-one-design-sailboat"
+      ],
       "source_quality": null,
       "source_note": null,
       "derived_data_status": "existing_estimates_not_independently_verified",
-      "notes": null
-    }
+      "notes": null,
+      "r16_research": [
+        {
+          "source": "https://www.jboats.com/j70-one-design-sailboat",
+          "note": "Start based on first build, launch or dated original specification; unverified end removed.",
+          "verified_fields": [
+            "year_start"
+          ]
+        }
+      ]
+    },
+    "production_end_unverified": true
   },
   {
     "manufacturer": "J/Boats",
     "model": "J/80",
     "short_description": "This guide gives J/80 owners a structured way to plan standing-rigging replacement alongside the other mast and deck equipment that may be involved. The page separates standing rigging from running rigging and deck equipment, making it easier to decide which items belong in the immediate refit and which can remain optional. The existing yacht should therefore take priority over any generic model assumption, especially where a mast, furler or set of rigging screws has been replaced before. Where measurements are being supplied remotely, clear photographs of every upper and lower termination should accompany the finished lengths, wire sizes, pin diameters and rigging-screw details.",
     "country": "US",
-    "year_start": 1978,
-    "year_end": 1988,
+    "year_start": 1992,
+    "year_end": null,
     "loa_m": 8,
     "beam_m": 2.59,
     "displacement_kg": 1315,
@@ -49786,26 +51155,41 @@
     "standing_stay_counts_note": "Heuristic defaults (forestay/backstay=1; upper=2*spreaders; lowers=2 or 4) — adjust per boat if known.",
     "data_quality": {
       "status": "estimated_unverified",
-      "verified_fields": [],
+      "verified_fields": [
+        "year_start"
+      ],
       "estimated_or_unverified_fields": [
         "estimated_E_m",
         "estimated_P_m",
-        "rm_proxy_kNm"
+        "rm_proxy_kNm",
+        "year_end"
       ],
-      "sources": [],
+      "sources": [
+        "https://sailboatdata.com/sailboat/j80/"
+      ],
       "source_quality": null,
       "source_note": null,
       "derived_data_status": "existing_estimates_not_independently_verified",
-      "notes": null
-    }
+      "notes": null,
+      "r16_research": [
+        {
+          "source": "https://sailboatdata.com/sailboat/j80/",
+          "note": "Start based on first build, launch or dated original specification; unverified end removed.",
+          "verified_fields": [
+            "year_start"
+          ]
+        }
+      ]
+    },
+    "production_end_unverified": true
   },
   {
     "manufacturer": "J/Boats",
     "model": "J/92",
     "short_description": "For the J/92, the information below is intended as a model-level planning tool rather than a substitute for checking the rig actually fitted to the yacht. The furler section is useful for checking whether the existing forestay system should be retained, replaced or considered alongside a wider furling upgrade. A previous owner may have changed the furler, turnbuckles or mast hardware without altering the overall rig plan, so those details should be recorded before a new set is ordered. The lowest-risk approach is to verify the complete existing set: stay count, material, diameter, finished length, terminals, pins, rigging screws and all forestay/furling interfaces.",
     "country": "US",
-    "year_start": 1979,
-    "year_end": 1989,
+    "year_start": 1992,
+    "year_end": 2003,
     "loa_m": 9.14,
     "beam_m": 2.97,
     "displacement_kg": 2495,
@@ -49954,18 +51338,33 @@
     "standing_stay_counts_note": "Heuristic defaults (forestay/backstay=1; upper=2*spreaders; lowers=2 or 4) — adjust per boat if known.",
     "data_quality": {
       "status": "estimated_unverified",
-      "verified_fields": [],
+      "verified_fields": [
+        "year_start",
+        "year_end"
+      ],
       "estimated_or_unverified_fields": [
         "beam_m",
         "estimated_E_m",
         "estimated_P_m",
         "rm_proxy_kNm"
       ],
-      "sources": [],
+      "sources": [
+        "https://sailboatdata.com/sailboat/j92/"
+      ],
       "source_quality": null,
       "source_note": null,
       "derived_data_status": "existing_estimates_not_independently_verified",
-      "notes": null
+      "notes": null,
+      "r16_research": [
+        {
+          "source": "https://sailboatdata.com/sailboat/j92/",
+          "note": "Reference database production dates.",
+          "verified_fields": [
+            "year_start",
+            "year_end"
+          ]
+        }
+      ]
     }
   },
   {
@@ -49973,8 +51372,8 @@
     "model": "J/92S",
     "short_description": "The J/92S is covered in our rigging database so owners can begin a replacement project with a consistent set of cost and equipment references. The page separates standing rigging from running rigging and deck equipment, making it easier to decide which items belong in the immediate refit and which can remain optional. Previous rigging work can alter terminals, rigging screws, mast fittings or the forestay arrangement even when the basic yacht model has not changed. To turn the model guide into a manufacturing specification, measure the existing stays and confirm terminal forms, pin sizes, turnbuckle threads and the exact way the forestay connects to the furler.",
     "country": "US",
-    "year_start": 1979,
-    "year_end": 1989,
+    "year_start": 2005,
+    "year_end": null,
     "loa_m": 9.14,
     "beam_m": 2.97,
     "displacement_kg": 2545,
@@ -50109,7 +51508,7 @@
     "boom_section_adjusted": 1,
     "boom_section_adjust_reason": "PE-verified SA/t decrease (round3)",
     "pe_second_pass_delta_pct": -63.9,
-    "forestay_type": null,
+    "forestay_type": "rod",
     "furler_compatibility": null,
     "loa_derived": null,
     "beam_derived": null,
@@ -50123,27 +51522,54 @@
     "standing_stay_counts_note": "Heuristic defaults (forestay/backstay=1; upper=2*spreaders; lowers=2 or 4) — adjust per boat if known.",
     "data_quality": {
       "status": "estimated_unverified",
-      "verified_fields": [],
+      "verified_fields": [
+        "year_start",
+        "standing_rigging_type",
+        "forestay_type"
+      ],
       "estimated_or_unverified_fields": [
         "beam_m",
         "estimated_E_m",
         "estimated_P_m",
-        "rm_proxy_kNm"
+        "rm_proxy_kNm",
+        "year_end"
       ],
-      "sources": [],
+      "sources": [
+        "https://sailboatdata.com/sailboat/j92s/",
+        "https://www.manualslib.com/manual/2164189/J-Boats-J-92-S.html?page=19"
+      ],
       "source_quality": null,
       "source_note": null,
       "derived_data_status": "existing_estimates_not_independently_verified",
-      "notes": null
-    }
+      "notes": null,
+      "r16_research": [
+        {
+          "source": "https://sailboatdata.com/sailboat/j92s/",
+          "note": "Start based on first build, launch or dated original specification; unverified end removed.",
+          "verified_fields": [
+            "year_start"
+          ]
+        },
+        {
+          "source": "https://www.manualslib.com/manual/2164189/J-Boats-J-92-S.html?page=19",
+          "note": "Original owner manual identifies continuous Dyform with rod forestay.",
+          "verified_fields": [
+            "standing_rigging_type",
+            "forestay_type"
+          ]
+        }
+      ]
+    },
+    "standing_rigging_type": "Dyform shrouds / rod forestay",
+    "production_end_unverified": true
   },
   {
     "manufacturer": "J/Boats",
     "model": "J/97",
     "short_description": "The J/97 rigging guide is designed to help owners scope a replacement project before any parts are manufactured. The kicker recommendation is presented as a separate equipment option, allowing it to be considered during the refit without treating it as part of the standing-rigging set. Previous rigging work can alter terminals, rigging screws, mast fittings or the forestay arrangement even when the basic yacht model has not changed. Where measurements are being supplied remotely, clear photographs of every upper and lower termination should accompany the finished lengths, wire sizes, pin diameters and rigging-screw details.",
     "country": "US",
-    "year_start": 1979,
-    "year_end": 1989,
+    "year_start": 2009,
+    "year_end": null,
     "loa_m": 9.61,
     "beam_m": 3.23,
     "displacement_kg": 3901,
@@ -50296,28 +51722,43 @@
     "standing_stay_counts_note": "Heuristic defaults (forestay/backstay=1; upper=2*spreaders; lowers=2 or 4) — adjust per boat if known.",
     "data_quality": {
       "status": "estimated_unverified",
-      "verified_fields": [],
+      "verified_fields": [
+        "year_start"
+      ],
       "estimated_or_unverified_fields": [
         "boom_section_suggested",
         "estimated_E_m",
         "estimated_P_m",
         "mast_section_suggested",
-        "rm_proxy_kNm"
+        "rm_proxy_kNm",
+        "year_end"
       ],
-      "sources": [],
+      "sources": [
+        "https://jboats.com/?catid=168&id=1108%3Ajnewsletter-may-3rd-2009&view=article"
+      ],
       "source_quality": null,
       "source_note": null,
       "derived_data_status": "existing_estimates_not_independently_verified",
-      "notes": null
-    }
+      "notes": null,
+      "r16_research": [
+        {
+          "source": "https://jboats.com/?catid=168&id=1108%3Ajnewsletter-may-3rd-2009&view=article",
+          "note": "Start based on first build, launch or dated original specification; unverified end removed.",
+          "verified_fields": [
+            "year_start"
+          ]
+        }
+      ]
+    },
+    "production_end_unverified": true
   },
   {
     "manufacturer": "J/Boats",
     "model": "J/97E",
     "short_description": "For a J/97E, this page provides a practical starting point for planning replacement standing rigging and related equipment work. Alongside the standing-rigging estimate, the selector includes running-rigging and equipment recommendations so the wider mast-and-deck project can be scoped in one place. Even apparently standard production boats can acquire different fittings over time, so photographs and measurements from the current rig are more useful than relying on the model name alone. The lowest-risk approach is to verify the complete existing set: stay count, material, diameter, finished length, terminals, pins, rigging screws and all forestay/furling interfaces.",
     "country": "US",
-    "year_start": 1979,
-    "year_end": 1989,
+    "year_start": 2014,
+    "year_end": null,
     "loa_m": 9.61,
     "beam_m": 3.35,
     "displacement_kg": 3900,
@@ -50466,23 +51907,38 @@
     "standing_stay_counts_note": "Heuristic defaults (forestay/backstay=1; upper=2*spreaders; lowers=2 or 4) — adjust per boat if known.",
     "data_quality": {
       "status": "estimated_unverified",
-      "verified_fields": [],
+      "verified_fields": [
+        "year_start"
+      ],
       "estimated_or_unverified_fields": [
         "estimated_E_m",
         "estimated_P_m",
-        "rm_proxy_kNm"
+        "rm_proxy_kNm",
+        "year_end"
       ],
-      "sources": [],
+      "sources": [
+        "https://jboats.com/blog-2014"
+      ],
       "source_quality": null,
       "source_note": null,
       "derived_data_status": "existing_estimates_not_independently_verified",
-      "notes": null
-    }
+      "notes": null,
+      "r16_research": [
+        {
+          "source": "https://jboats.com/blog-2014",
+          "note": "Start based on first build, launch or dated original specification; unverified end removed.",
+          "verified_fields": [
+            "year_start"
+          ]
+        }
+      ]
+    },
+    "production_end_unverified": true
   },
   {
     "manufacturer": "J/Boats",
     "model": "J/99",
-    "short_description": "This J/99 page brings the main rigging-planning information together so an owner can move from an early estimate to a checked specification. Winch guidance is kept as an optional deck-equipment item, which helps distinguish a core re-rig from upgrades that may be desirable but are not essential to the stay set. Model data is most valuable when it is compared with the boat in front of you, because small hardware changes can affect the finished length and termination required for a replacement stay. To turn the model guide into a manufacturing specification, measure the existing stays and confirm terminal forms, pin sizes, turnbuckle threads and the exact way the forestay connects to the furler.",
+    "short_description": "This J/99 page brings the main rigging-planning information together so an owner can move from an early estimate to a checked specification. Winch guidance is kept as an optional deck-equipment item, which helps distinguish a core re-rig from upgrades that may be desirable but are not essential to the stay set. Model data is most valuable when it is compared with the boat in front of you, because small hardware changes can affect the finished length and termination required for a replacement stay. To turn the model guide into a manufacturing specification, measure the existing stays and confirm terminal forms, pin sizes, turnbuckle threads and the exact way the forestay connects to the furler. Dyform shrouds and forestay; soft backstay. Indicative supply-only budget, including workshop manufacture; excluding delivery, fitting, mast handling and furler replacement. Stay lengths, sizes and terminals must be checked before manufacture. Dyform wire schedule assumes 6–8 mm main shrouds/forestay and 5 mm intermediate; separate £150–£450 ex VAT planning allowance for the soft backstay and terminations, not a supplier price. Existing tensioning hardware retained.",
     "country": "US",
     "year_start": 2019,
     "year_end": null,
@@ -50626,7 +52082,92 @@
         "rope_type": "Marlow Ocean Braid",
         "url": "https://martinleaning.co.uk/running-rigging/1876-marlow-ocean-double-braid-halyards.html"
       }
-    }
+    },
+    "standing_budget": {
+      "name": "J/Boats J/99",
+      "min_inc_vat_gbp": 3400,
+      "max_inc_vat_gbp": 4300,
+      "cost_text": "£3,400 – £4,300 inc VAT",
+      "rows": [
+        {
+          "stay": "V1",
+          "qty": 2,
+          "diameter_mm": 8,
+          "estimated_length_m": 7.14,
+          "material": "DYFORM_WIRE"
+        },
+        {
+          "stay": "D1",
+          "qty": 2,
+          "diameter_mm": 6,
+          "estimated_length_m": 7.14,
+          "material": "DYFORM_WIRE"
+        },
+        {
+          "stay": "V2",
+          "qty": 2,
+          "diameter_mm": 6,
+          "estimated_length_m": 6.61,
+          "material": "DYFORM_WIRE"
+        },
+        {
+          "stay": "D2",
+          "qty": 2,
+          "diameter_mm": 5,
+          "estimated_length_m": 3.83,
+          "material": "DYFORM_WIRE"
+        },
+        {
+          "stay": "Forestay",
+          "qty": 1,
+          "diameter_mm": 8,
+          "estimated_length_m": 13.76,
+          "material": "DYFORM_WIRE"
+        },
+        {
+          "stay": "Backstay",
+          "qty": 1,
+          "diameter_mm": 6,
+          "estimated_length_m": 14.41,
+          "material": "SOFT"
+        }
+      ],
+      "labour_hours": [
+        4,
+        6
+      ],
+      "low_material_override": null,
+      "high_material_override": null,
+      "unrounded_totals": [
+        3431.94,
+        4256.42
+      ],
+      "line_totals_ex_vat": [
+        [
+          703.76,
+          447.42,
+          437.17,
+          302.18,
+          459.42,
+          150
+        ],
+        [
+          786.69,
+          470.75,
+          458.88,
+          322.84,
+          517.87,
+          450
+        ]
+      ],
+      "pricing_sha256": "99cc6f2b4320b15d9b571c225538b0b8462adcece642b953634675ec705b029c",
+      "assumptions": "Dyform wire schedule assumes 6–8 mm main shrouds/forestay and 5 mm intermediate; separate £150–£450 ex VAT planning allowance for the soft backstay and terminations, not a supplier price. Existing tensioning hardware retained.",
+      "scope": "Indicative supply and workshop manufacture only; excludes fitting, delivery, mast handling and furler replacement. Estimated quantities and lengths, hardware allowances not fitting specifications.",
+      "material_label": "Dyform shrouds and forestay; soft backstay",
+      "public_note": "Indicative supply-only budget, including workshop manufacture; excluding delivery, fitting, mast handling and furler replacement. Stay lengths, sizes and terminals must be checked before manufacture. Dyform wire schedule assumes 6–8 mm main shrouds/forestay and 5 mm intermediate; separate £150–£450 ex VAT planning allowance for the soft backstay and terminations, not a supplier price. Existing tensioning hardware retained.",
+      "source_url": "https://jboats.biz/j99-tech-spec"
+    },
+    "standing_rigging_type": "Dyform shrouds and forestay; soft backstay"
   },
   {
     "manufacturer": "J/Boats",
@@ -51358,7 +52899,8 @@
         "displacement_kg",
         "year_start",
         "year_end",
-        "rig"
+        "rig",
+        "standing_rigging_type"
       ],
       "estimated_or_unverified_fields": [
         "boom_section_suggested",
@@ -51369,13 +52911,24 @@
         "mast_height_m"
       ],
       "sources": [
-        "https://sailboatdata.com/sailboat/j112e/"
+        "https://sailboatdata.com/sailboat/j112e/",
+        "https://jboats.com/j112e-tech-specs"
       ],
       "source_quality": null,
       "source_note": null,
       "derived_data_status": "existing_estimates_not_independently_verified",
-      "notes": "2026-09-08 anomaly correction: Existing 4.78 m value is physically impossible; verified mast height not established in this pass. Known-bad value removed pending verification."
-    }
+      "notes": "2026-09-08 anomaly correction: Existing 4.78 m value is physically impossible; verified mast height not established in this pass. Known-bad value removed pending verification.",
+      "r16_research": [
+        {
+          "source": "https://jboats.com/j112e-tech-specs",
+          "note": "Builder sample equipment list specifies discontinuous rod.",
+          "verified_fields": [
+            "standing_rigging_type"
+          ]
+        }
+      ]
+    },
+    "standing_rigging_type": "Discontinuous stainless steel rod"
   },
   {
     "manufacturer": "J/Boats",
@@ -51609,8 +53162,8 @@
     "model": "J/122",
     "short_description": "This J/122 page brings the main rigging-planning information together so an owner can move from an early estimate to a checked specification. The running-rigging table gives a separate starting point for halyards and sheets, so rope replacement can be planned without confusing it with the standing-rigging specification. Factory options and later refits can produce meaningful differences between sisterships, particularly around the forestay, furler, mast terminals and lower attachment points. Before manufacture, confirm every stay’s material and diameter, finished length, upper and lower terminal type, pin size, rigging-screw thread and the complete forestay or furler interface.",
     "country": "US",
-    "year_start": 1982,
-    "year_end": 1992,
+    "year_start": 2006,
+    "year_end": null,
     "loa_m": 9.14,
     "beam_m": 2.97,
     "displacement_kg": 6760,
@@ -51761,21 +53314,46 @@
     "standing_stay_counts_note": "Heuristic defaults (forestay/backstay=1; upper=2*spreaders; lowers=2 or 4) — adjust per boat if known.",
     "data_quality": {
       "status": "estimated_unverified",
-      "verified_fields": [],
+      "verified_fields": [
+        "year_start",
+        "standing_rigging_type"
+      ],
       "estimated_or_unverified_fields": [
         "beam_m",
         "boom_section_suggested",
         "estimated_E_m",
         "estimated_P_m",
         "mast_section_suggested",
-        "rm_proxy_kNm"
+        "rm_proxy_kNm",
+        "year_end"
       ],
-      "sources": [],
+      "sources": [
+        "https://www.yumpu.com/en/document/view/39643896/j122-specs-octoberpdf-j-owners",
+        "https://www.yumpu.com/en/document/view/42319001/manuel-j122-gb-2007-v01-j-owners/28"
+      ],
       "source_quality": null,
       "source_note": null,
       "derived_data_status": "existing_estimates_not_independently_verified",
-      "notes": null
-    }
+      "notes": null,
+      "r16_research": [
+        {
+          "source": "https://www.yumpu.com/en/document/view/39643896/j122-specs-octoberpdf-j-owners",
+          "note": "Start based on first build, launch or dated original specification; unverified end removed.",
+          "verified_fields": [
+            "year_start"
+          ]
+        },
+        {
+          "source": "https://www.yumpu.com/en/document/view/42319001/manuel-j122-gb-2007-v01-j-owners/28",
+          "note": "Original 2007 J/122 owner manual specifies discontinuous rod.",
+          "verified_fields": [
+            "standing_rigging_type"
+          ]
+        }
+      ]
+    },
+    "standing_rigging_type": "Discontinuous stainless steel rod",
+    "production_end_unverified": true
   },
   {
     "manufacturer": "J/Boats",
@@ -51939,7 +53517,8 @@
         "beam_m",
         "year_start",
         "rig",
-        "displacement_kg"
+        "displacement_kg",
+        "standing_rigging_type"
       ],
       "estimated_or_unverified_fields": [
         "estimated_E_m",
@@ -51949,13 +53528,24 @@
         "year_end"
       ],
       "sources": [
-        "https://www.jboats.com/j133-tech-specs"
+        "https://www.jboats.com/j133-tech-specs",
+        "https://jboats.com/why-j133?id=20&view=category"
       ],
       "source_quality": null,
       "source_note": null,
       "derived_data_status": "existing_estimates_not_independently_verified",
-      "notes": "2026-09-08 anomaly correction: Existing 16.46 m appears to be a sail-plan P dimension rather than mast height. Known-bad value removed pending verification. 2026-09-08 anomaly correction: year_end deliberately left unknown after anomaly review."
-    }
+      "notes": "2026-09-08 anomaly correction: Existing 16.46 m appears to be a sail-plan P dimension rather than mast height. Known-bad value removed pending verification. 2026-09-08 anomaly correction: year_end deliberately left unknown after anomaly review.",
+      "r16_research": [
+        {
+          "source": "https://jboats.com/why-j133?id=20&view=category",
+          "note": "Builder equipment specification lists discontinuous Nitronic 50 rod.",
+          "verified_fields": [
+            "standing_rigging_type"
+          ]
+        }
+      ]
+    },
+    "standing_rigging_type": "Discontinuous stainless steel rod"
   },
   {
     "manufacturer": "J/Boats",
@@ -63123,7 +64713,7 @@
     "rig": "Masthead sloop",
     "year_start": 1975,
     "year_end": 1979,
-    "short_description": "The Westerly Conway 36 is covered in our rigging database so owners can begin a replacement project with a consistent set of cost and equipment references. Owners can use the individual sections to compare the core re-rig with optional furler, kicker, winch, rope and mast-or-boom work before requesting a detailed estimate. Even apparently standard production boats can acquire different fittings over time, so photographs and measurements from the current rig are more useful than relying on the model name alone. To turn the model guide into a manufacturing specification, measure the existing stays and confirm terminal forms, pin sizes, turnbuckle threads and the exact way the forestay connects to the furler.",
+    "short_description": "Westerly Conway 36 was available with different original rig configurations. Select the correct rig and confirm the fitted equipment before ordering. The Westerly Conway 36 is covered in our rigging database so owners can begin a replacement project with a consistent set of cost and equipment references. Owners can use the individual sections to compare the core re-rig with optional furler, kicker, winch, rope and mast-or-boom work before requesting a detailed estimate. Even apparently standard production boats can acquire different fittings over time, so photographs and measurements from the current rig are more useful than relying on the model name alone. To turn the model guide into a manufacturing specification, measure the existing stays and confirm terminal forms, pin sizes, turnbuckle threads and the exact way the forestay connects to the furler.",
     "standing_rigging": {
       "forestay_diameter_mm": 8,
       "forestay_length_mm": 9876
@@ -63252,7 +64842,341 @@
       "source_note": null,
       "derived_data_status": "existing_estimates_not_independently_verified",
       "notes": null
-    }
+    },
+    "rig_variants": [
+      {
+        "id": "sloop",
+        "label": "Sloop",
+        "model_suffix": "Sloop",
+        "guide_slug": "Westerly-Conway-36",
+        "spreader_sets": 1,
+        "material": "Stainless steel wire (assumed for budget)",
+        "standing_rigging": [
+          {
+            "stay": "Forestay",
+            "qty": 1,
+            "size_label": "8 mm (estimated)"
+          },
+          {
+            "stay": "Backstay",
+            "qty": 1,
+            "size_label": "8 mm (estimated)"
+          },
+          {
+            "stay": "Cap shrouds",
+            "qty": 2,
+            "size_label": "8 mm (estimated)"
+          },
+          {
+            "stay": "Lower shrouds",
+            "qty": 4,
+            "size_label": "7 mm (estimated)"
+          }
+        ],
+        "source_url": "https://wiki.westerly-owners.co.uk/images/c/cd/Fldr_Conway_2.pdf",
+        "source_page": 6,
+        "measurement_status": "reference_only_not_measured",
+        "price_status": "indicative_range",
+        "cost_text": "£3,300 – £3,900 inc VAT",
+        "furler_guidance": "Furlex 204S family – confirm actual forestay",
+        "description": "Westerly Conway factory sloop: brochure lists a 13.7 m mast and 26.2 m² mainsail.",
+        "confirmation": "Indicative supply-only budget, including workshop manufacture; excluding delivery, fitting, mast handling and furler replacement. Stay lengths, sizes and terminals must be checked before manufacture. Stay count and sizes are budget assumptions. The displayed sizes and stay quantities are budgeting assumptions, not measured specifications.",
+        "guide_overrides": {
+          "mast_height_m": 13.7,
+          "mast": {
+            "height": 13.7,
+            "deck_or_keel_stepped": "Deck stepped",
+            "no_of_spreaders": 1
+          },
+          "rig": "Masthead sloop",
+          "furlers": {
+            "furler_label": "Furlex 204S family – confirm actual forestay",
+            "furler_link": "https://martinleaning.co.uk/104s-204s-304s-404s-furlex/1145-1016-selden-furlex-204s.html",
+            "electric_furler_label": "Furlex 204E family – confirm actual forestay",
+            "electric_furler_url": "https://martinleaning.co.uk/furlex-electric/1143-1586-selden-furlex-204E-electric-furler.html",
+            "manual_electric_upgrade_label": "Furlex 204S to 204E – confirm existing unit",
+            "manual_electric_upgrade_url": "https://martinleaning.co.uk/upgrade-furlers-to-electric-from-selden/1165-1134-upgrading-furlex-204s-to-204e.html"
+          },
+          "running_rigging_measurement_note": "Existing model-level running rigging estimates are a starting point only. Confirm all lengths and deck layout for this rig before ordering.",
+          "no_of_spreaders": 1
+        },
+        "indicative_cost_inc_vat_gbp": {
+          "name": "Conway Sloop",
+          "min_inc_vat_gbp": 3300,
+          "max_inc_vat_gbp": 3900,
+          "cost_text": "£3,300 – £3,900 inc VAT",
+          "rows": [
+            {
+              "stay": "Forestay",
+              "qty": 1,
+              "diameter_mm": 8,
+              "estimated_length_m": 14.2,
+              "material": "WIRE"
+            },
+            {
+              "stay": "Backstay",
+              "qty": 1,
+              "diameter_mm": 8,
+              "estimated_length_m": 14.77,
+              "material": "WIRE"
+            },
+            {
+              "stay": "Cap shrouds",
+              "qty": 2,
+              "diameter_mm": 8,
+              "estimated_length_m": 13.01,
+              "material": "WIRE"
+            },
+            {
+              "stay": "Lower shrouds",
+              "qty": 4,
+              "diameter_mm": 7,
+              "estimated_length_m": 7.54,
+              "material": "WIRE"
+            }
+          ],
+          "labour_hours": [
+            4,
+            6
+          ],
+          "low_material_override": null,
+          "high_material_override": null,
+          "unrounded_totals": [
+            3363.62,
+            3847.16
+          ],
+          "line_totals_ex_vat": [
+            [
+              368.25,
+              373.57,
+              714.32,
+              986.87
+            ],
+            [
+              412.3,
+              418.46,
+              798.92,
+              1036.28
+            ]
+          ],
+          "pricing_sha256": "99cc6f2b4320b15d9b571c225538b0b8462adcece642b953634675ec705b029c",
+          "assumptions": "Original brochure 13.7 m mast; assumed conventional 8-stay wire set. Dimensions and fittings estimated.",
+          "scope": "Indicative supply and workshop manufacture only; excludes fitting, delivery, mast handling and furler replacement. Estimated quantities and lengths, hardware allowances not fitting specifications."
+        },
+        "show_size_labels": true
+      },
+      {
+        "id": "ketch",
+        "label": "Ketch",
+        "model_suffix": "Ketch",
+        "guide_slug": "Westerly-Conway-36-rig-variant-ketch",
+        "spreader_sets": 1,
+        "material": "Stainless steel wire (assumed for budget)",
+        "standing_rigging": [
+          {
+            "stay": "Main – Forestay",
+            "qty": 1,
+            "size_label": "8 mm (estimated)"
+          },
+          {
+            "stay": "Main – Backstay",
+            "qty": 1,
+            "size_label": "8 mm (estimated)"
+          },
+          {
+            "stay": "Main – Cap shrouds",
+            "qty": 2,
+            "size_label": "8 mm (estimated)"
+          },
+          {
+            "stay": "Main – Lower shrouds",
+            "qty": 4,
+            "size_label": "7 mm (estimated)"
+          },
+          {
+            "stay": "Mizzen – Cap shrouds",
+            "qty": 2,
+            "size_label": "6 mm (estimated)"
+          },
+          {
+            "stay": "Mizzen – Lower shrouds",
+            "qty": 2,
+            "size_label": "5 mm (estimated)"
+          },
+          {
+            "stay": "Mizzen – Fore/aft support or intermast stay allowance",
+            "qty": 2,
+            "size_label": "5 mm (estimated)"
+          }
+        ],
+        "source_url": "https://wiki.westerly-owners.co.uk/images/c/cd/Fldr_Conway_2.pdf",
+        "source_page": 6,
+        "measurement_status": "reference_only_not_measured",
+        "price_status": "indicative_range",
+        "cost_text": "£4,600 – £5,300 inc VAT",
+        "furler_guidance": "Furlex 204S family – confirm actual forestay",
+        "description": "Westerly Conway factory ketch: brochure lists a 12.5 m mainmast and 7.23 m mizzen mast. The estimate covers both masts.",
+        "confirmation": "Indicative supply-only budget, including workshop manufacture; excluding delivery, fitting, mast handling and furler replacement. Stay lengths, sizes and terminals must be checked before manufacture. Assumed main and mizzen stay counts, lengths and fittings. Verify intermast stays and actual layout. Existing furler, mast, boom and kicker recommendations relate to the main rig only. The displayed sizes and stay quantities are budgeting assumptions, not measured specifications.",
+        "guide_overrides": {
+          "mast_height_m": 12.5,
+          "mast": {
+            "height": 12.5,
+            "deck_or_keel_stepped": "Deck stepped",
+            "no_of_spreaders": 1
+          },
+          "rig": "Masthead ketch",
+          "running_rigging": {
+            "main_halyard": {
+              "diameter_mm": 10,
+              "length_m": 31.9,
+              "rope_type": "Marlow D2 Club",
+              "url": "https://martinleaning.co.uk/running-rigging/2021-marlow-D2-club-halyards.html"
+            },
+            "genoa_halyard": {
+              "diameter_mm": 10,
+              "length_m": 33.4,
+              "rope_type": "Marlow D2 Club",
+              "url": "https://martinleaning.co.uk/running-rigging/2021-marlow-D2-club-halyards.html"
+            },
+            "spinnaker_halyard": {
+              "diameter_mm": 10,
+              "length_m": 35.9,
+              "rope_type": "Marlow D2 Club",
+              "url": "https://martinleaning.co.uk/running-rigging/2021-marlow-D2-club-halyards.html"
+            },
+            "genoa_sheets": {
+              "diameter_mm": 12,
+              "length_per_sheet_m": 17.1,
+              "number_of_sheets": 2,
+              "rope_type": "Marlow Ocean Braid",
+              "url": "https://martinleaning.co.uk/running-rigging/1876-marlow-ocean-double-braid-halyards.html"
+            },
+            "main_sheet": {
+              "diameter_mm": 12,
+              "length_m": 22.5,
+              "rope_type": "Marlow Ocean Braid",
+              "url": "https://martinleaning.co.uk/running-rigging/1876-marlow-ocean-double-braid-halyards.html"
+            },
+            "mizzen_halyard": {
+              "label": "Mizzen halyard (indicative)",
+              "diameter_mm": 8,
+              "length_m": 18,
+              "rope_type": "Marlow Ocean Braid",
+              "url": "https://martinleaning.co.uk/running-rigging/1876-marlow-ocean-double-braid-halyards.html"
+            },
+            "mizzen_sheet": {
+              "label": "Mizzen sheet (indicative)",
+              "diameter_mm": 8,
+              "length_m": 15,
+              "rope_type": "Marlow Ocean Braid",
+              "url": "https://martinleaning.co.uk/running-rigging/1876-marlow-ocean-double-braid-halyards.html"
+            }
+          },
+          "running_rigging_measurement_note": "Main rig rope lengths retained as indicative model-level estimates; mizzen rope lengths are additional estimated starting points, not measured. Existing shared running rigging package does not include the mizzen; request additional lines.",
+          "furlers": {
+            "furler_label": "Furlex 204S family – confirm actual forestay",
+            "furler_link": "https://martinleaning.co.uk/104s-204s-304s-404s-furlex/1145-1016-selden-furlex-204s.html",
+            "electric_furler_label": "Furlex 204E family – confirm actual forestay",
+            "electric_furler_url": "https://martinleaning.co.uk/furlex-electric/1143-1586-selden-furlex-204E-electric-furler.html",
+            "manual_electric_upgrade_label": "Furlex 204S to 204E – confirm existing unit",
+            "manual_electric_upgrade_url": "https://martinleaning.co.uk/upgrade-furlers-to-electric-from-selden/1165-1134-upgrading-furlex-204s-to-204e.html"
+          },
+          "no_of_spreaders": 1
+        },
+        "indicative_cost_inc_vat_gbp": {
+          "name": "Conway Ketch",
+          "min_inc_vat_gbp": 4600,
+          "max_inc_vat_gbp": 5300,
+          "cost_text": "£4,600 – £5,300 inc VAT",
+          "rows": [
+            {
+              "stay": "Main – Forestay",
+              "qty": 1,
+              "diameter_mm": 8,
+              "estimated_length_m": 13.2,
+              "material": "WIRE"
+            },
+            {
+              "stay": "Main – Backstay",
+              "qty": 1,
+              "diameter_mm": 8,
+              "estimated_length_m": 13.73,
+              "material": "WIRE"
+            },
+            {
+              "stay": "Main – Cap shrouds",
+              "qty": 2,
+              "diameter_mm": 8,
+              "estimated_length_m": 11.88,
+              "material": "WIRE"
+            },
+            {
+              "stay": "Main – Lower shrouds",
+              "qty": 4,
+              "diameter_mm": 7,
+              "estimated_length_m": 6.88,
+              "material": "WIRE"
+            },
+            {
+              "stay": "Mizzen – Cap shrouds",
+              "qty": 2,
+              "diameter_mm": 6,
+              "estimated_length_m": 7,
+              "material": "WIRE"
+            },
+            {
+              "stay": "Mizzen – Lower shrouds",
+              "qty": 2,
+              "diameter_mm": 5,
+              "estimated_length_m": 4,
+              "material": "WIRE"
+            },
+            {
+              "stay": "Mizzen – Fore/aft support or intermast stay allowance",
+              "qty": 2,
+              "diameter_mm": 5,
+              "estimated_length_m": 7.5,
+              "material": "WIRE"
+            }
+          ],
+          "labour_hours": [
+            6,
+            9
+          ],
+          "low_material_override": null,
+          "high_material_override": null,
+          "unrounded_totals": [
+            4637.02,
+            5273.79
+          ],
+          "line_totals_ex_vat": [
+            [
+              358.93,
+              363.87,
+              693.26,
+              967.39,
+              385.4,
+              264.35,
+              290.98
+            ],
+            [
+              401.51,
+              407.23,
+              774.53,
+              1013.73,
+              398.93,
+              279.04,
+              309.87
+            ]
+          ],
+          "pricing_sha256": "99cc6f2b4320b15d9b571c225538b0b8462adcece642b953634675ec705b029c",
+          "assumptions": "Original brochure main 12.5 m, mizzen 7.23 m; assumed main 8 and mizzen 6 assemblies. Mizzen stay routing and diameters are planning assumptions; confirm triatic/intermast and backstay layout.",
+          "scope": "Indicative supply and workshop manufacture only; excludes fitting, delivery, mast handling and furler replacement. Estimated quantities and lengths, hardware allowances not fitting specifications."
+        },
+        "show_size_labels": true
+      }
+    ],
+    "running_package_variant_warning": "Existing running rigging package lengths are a starting point only. Confirm all lengths, fittings and deck layout for your actual rig configuration before ordering. Ketch: this shared main-rig package does not include mizzen lines; request these separately."
   },
   {
     "manufacturer": "Westerly",
@@ -63264,7 +65188,7 @@
     "rig": "Masthead sloop",
     "year_start": 1983,
     "year_end": 1986,
-    "short_description": "The Westerly Corsair 36 rigging guide is designed to help owners scope a replacement project before any parts are manufactured. The furler section is useful for checking whether the existing forestay system should be retained, replaced or considered alongside a wider furling upgrade. Even apparently standard production boats can acquire different fittings over time, so photographs and measurements from the current rig are more useful than relying on the model name alone. Where measurements are being supplied remotely, clear photographs of every upper and lower termination should accompany the finished lengths, wire sizes, pin diameters and rigging-screw details.",
+    "short_description": "The Westerly Corsair 36 rigging guide is designed to help owners scope a replacement project before any parts are manufactured. The furler section is useful for checking whether the existing forestay system should be retained, replaced or considered alongside a wider furling upgrade. Even apparently standard production boats can acquire different fittings over time, so photographs and measurements from the current rig are more useful than relying on the model name alone. Where measurements are being supplied remotely, clear photographs of every upper and lower termination should accompany the finished lengths, wire sizes, pin diameters and rigging-screw details. Westerly also offered a rare ketch with a lower mainmast. The displayed standing and running rigging costs/specification apply to the sloop only; ask for an additional mizzen allowance if your yacht is a ketch.",
     "standing_rigging": {
       "forestay_diameter_mm": 8,
       "forestay_length_mm": 9876
@@ -67410,7 +69334,7 @@
     "beam_m": 4.15,
     "displacement_kg": 9800,
     "rig": "Fractional sloop",
-    "short_description": "The Arcona 435 is covered in our rigging database so owners can begin a replacement project with a consistent set of cost and equipment references. The page separates standing rigging from running rigging and deck equipment, making it easier to decide which items belong in the immediate refit and which can remain optional. Model data is most valuable when it is compared with the boat in front of you, because small hardware changes can affect the finished length and termination required for a replacement stay. Before ordering, compare the model page with the actual rig and resolve any difference in stay layout, wire size, end fittings, pin dimensions, rigging screws or furler connections.",
+    "short_description": "The Arcona 435 is covered in our rigging database so owners can begin a replacement project with a consistent set of cost and equipment references. The page separates standing rigging from running rigging and deck equipment, making it easier to decide which items belong in the immediate refit and which can remain optional. Model data is most valuable when it is compared with the boat in front of you, because small hardware changes can affect the finished length and termination required for a replacement stay. Before ordering, compare the model page with the actual rig and resolve any difference in stay layout, wire size, end fittings, pin dimensions, rigging screws or furler connections. Discontinuous Dyform. Indicative supply-only budget, including workshop manufacture; excluding delivery, fitting, mast handling and furler replacement. Stay lengths, sizes and terminals must be checked before manufacture. Estimated geometry uses legacy 17.5 m forestay / 18.3 m mast references; assumed 7–10 mm wire sizes and ten assemblies. Confirm actual sizes and furler.",
     "mast": {
       "deck_or_keel_stepped": "Keel stepped",
       "no_of_spreaders": 2,
@@ -67524,7 +69448,92 @@
       "source_note": null,
       "derived_data_status": "existing_estimates_not_independently_verified",
       "notes": null
-    }
+    },
+    "standing_budget": {
+      "name": "Arcona 435",
+      "min_inc_vat_gbp": 5800,
+      "max_inc_vat_gbp": 6700,
+      "cost_text": "£5,800 – £6,700 inc VAT",
+      "rows": [
+        {
+          "stay": "V1",
+          "qty": 2,
+          "diameter_mm": 10,
+          "estimated_length_m": 9.18,
+          "material": "DYFORM_WIRE"
+        },
+        {
+          "stay": "D1",
+          "qty": 2,
+          "diameter_mm": 8,
+          "estimated_length_m": 9.18,
+          "material": "DYFORM_WIRE"
+        },
+        {
+          "stay": "V2",
+          "qty": 2,
+          "diameter_mm": 8,
+          "estimated_length_m": 8.5,
+          "material": "DYFORM_WIRE"
+        },
+        {
+          "stay": "D2",
+          "qty": 2,
+          "diameter_mm": 7,
+          "estimated_length_m": 4.93,
+          "material": "DYFORM_WIRE"
+        },
+        {
+          "stay": "Forestay",
+          "qty": 1,
+          "diameter_mm": 10,
+          "estimated_length_m": 17.59,
+          "material": "DYFORM_WIRE"
+        },
+        {
+          "stay": "Backstay",
+          "qty": 1,
+          "diameter_mm": 10,
+          "estimated_length_m": 18.29,
+          "material": "DYFORM_WIRE"
+        }
+      ],
+      "labour_hours": [
+        4,
+        6
+      ],
+      "low_material_override": null,
+      "high_material_override": null,
+      "unrounded_totals": [
+        5882.84,
+        6669.95
+      ],
+      "line_totals_ex_vat": [
+        [
+          1072.68,
+          770.04,
+          747.95,
+          500.2,
+          718.18,
+          733.32
+        ],
+        [
+          1176.2,
+          863.43,
+          837.85,
+          525.98,
+          798.65,
+          816.18
+        ]
+      ],
+      "pricing_sha256": "99cc6f2b4320b15d9b571c225538b0b8462adcece642b953634675ec705b029c",
+      "assumptions": "Estimated geometry uses legacy 17.5 m forestay / 18.3 m mast references; assumed 7–10 mm wire sizes and ten assemblies. Confirm actual sizes and furler.",
+      "scope": "Indicative supply and workshop manufacture only; excludes fitting, delivery, mast handling and furler replacement. Estimated quantities and lengths, hardware allowances not fitting specifications.",
+      "material_label": "Discontinuous Dyform",
+      "public_note": "Indicative supply-only budget, including workshop manufacture; excluding delivery, fitting, mast handling and furler replacement. Stay lengths, sizes and terminals must be checked before manufacture. Estimated geometry uses legacy 17.5 m forestay / 18.3 m mast references; assumed 7–10 mm wire sizes and ten assemblies. Confirm actual sizes and furler.",
+      "source_url": "https://arconayachts.se/wp-content/uploads/2017/12/brochure-arcona-435-web-2.pdf"
+    },
+    "standing_rigging_type": "Discontinuous Dyform"
   },
   {
     "manufacturer": "Arcona",
@@ -67794,7 +69803,7 @@
     "beam_m": 4.07,
     "displacement_kg": 7800,
     "rig": "Fractional sloop",
-    "short_description": "This guide gives Grand Soleil 40 owners a structured way to plan standing-rigging replacement alongside the other mast and deck equipment that may be involved. Owners can use the individual sections to compare the core re-rig with optional furler, kicker, winch, rope and mast-or-boom work before requesting a detailed estimate. Even apparently standard production boats can acquire different fittings over time, so photographs and measurements from the current rig are more useful than relying on the model name alone. A reliable production schedule should record stay count, wire or rod size, finished dimensions, mast terminals, chainplate pins, turnbuckle threads and the forestay connection through the fitted furler.",
+    "short_description": "Grand Soleil 40 was available with different original rig configurations. Select the correct rig and confirm the fitted equipment before ordering. This guide gives Grand Soleil 40 owners a structured way to plan standing-rigging replacement alongside the other mast and deck equipment that may be involved. Owners can use the individual sections to compare the core re-rig with optional furler, kicker, winch, rope and mast-or-boom work before requesting a detailed estimate. Even apparently standard production boats can acquire different fittings over time, so photographs and measurements from the current rig are more useful than relying on the model name alone. A reliable production schedule should record stay count, wire or rod size, finished dimensions, mast terminals, chainplate pins, turnbuckle threads and the forestay connection through the fitted furler.",
     "mast": {
       "deck_or_keel_stepped": "Keel stepped",
       "no_of_spreaders": 2,
@@ -67908,7 +69917,160 @@
       "source_note": null,
       "derived_data_status": "existing_estimates_not_independently_verified",
       "notes": null
-    }
+    },
+    "rig_variants": [
+      {
+        "id": "performance",
+        "label": "Performance",
+        "model_suffix": "Performance",
+        "guide_slug": "grand-soleil-40",
+        "spreader_sets": 2,
+        "material": "Confirm fitted material (wire budget conditional)",
+        "standing_rigging": [],
+        "source_url": "https://www.grandsoleil.net/products/gs-40",
+        "source_page": "",
+        "measurement_status": "reference_only_not_measured",
+        "price_status": "indicative_range",
+        "cost_text": "If wire fitted: £3,700 – £5,100 inc VAT (rod: Request Quote)",
+        "furler_guidance": "Furlex 304S — 16.50 m",
+        "description": "2022-generation Grand Soleil 40 Performance. Standard and Race versions have different sail-handling arrangements. Confirm fitted material, mast and deck layout.",
+        "confirmation": "Indicative supply-only budget, including workshop manufacture; excluding delivery, fitting, mast handling and furler replacement. Stay lengths, sizes and terminals must be checked before manufacture. Wire-only budget; rod requires quotation. Existing rope lengths and equipment recommendations are model-level estimates.",
+        "guide_overrides": {
+          "furlers": {
+            "furler_label": "Furlex 304S — 16.50 m",
+            "furler_link": "https://martinleaning.co.uk/104s-204s-304s-404s-furlex/1146-1048-selden-furlex-304s.html#/316-forestay_termination-sta_lok_terminal_rigging_screw/333-forestay_diameter-8_mm/343-max_forestay_length-17850_mm",
+            "electric_furler_label": "Furlex 304E — 16.50 m",
+            "electric_furler_url": "https://martinleaning.co.uk/furlex-electric/1173-1781-selden-furlex-304e-electric-furler.html#/316-forestay_termination-sta_lok_terminal_rigging_screw/333-forestay_diameter-8_mm/356-control_pack-not_required/375-max_forestay_length-17900_mm",
+            "manual_electric_upgrade_label": "Upgrading Furlex 304S to 304E",
+            "manual_electric_upgrade_url": "https://martinleaning.co.uk/upgrade-furlers-to-electric-from-selden/1168-1176-upgrading-furlex-304s-to-304e.html#/333-forestay_diameter-8_mm/356-control_pack-not_required"
+          },
+          "running_rigging_measurement_note": "Existing model-level running rigging estimates are a starting point only. Confirm all lengths and deck layout for this rig before ordering.",
+          "mast": {
+            "deck_or_keel_stepped": "Keel stepped",
+            "no_of_spreaders": 2,
+            "height": 17.3
+          },
+          "no_of_spreaders": 2
+        },
+        "indicative_cost_inc_vat_gbp": {
+          "name": "Grand Soleil 40 Performance",
+          "min_inc_vat_gbp": 3700,
+          "max_inc_vat_gbp": 5100,
+          "cost_text": "If wire fitted: £3,700 – £5,100 inc VAT (rod: Request Quote)",
+          "rows": [
+            {
+              "stay": "V1",
+              "qty": 2,
+              "diameter_mm": 8,
+              "estimated_length_m": 8.53,
+              "material": "DYFORM_WIRE"
+            },
+            {
+              "stay": "D1",
+              "qty": 2,
+              "diameter_mm": 7,
+              "estimated_length_m": 8.53,
+              "material": "DYFORM_WIRE"
+            },
+            {
+              "stay": "V2",
+              "qty": 2,
+              "diameter_mm": 7,
+              "estimated_length_m": 7.9,
+              "material": "DYFORM_WIRE"
+            },
+            {
+              "stay": "D2",
+              "qty": 2,
+              "diameter_mm": 6,
+              "estimated_length_m": 4.58,
+              "material": "DYFORM_WIRE"
+            },
+            {
+              "stay": "Forestay",
+              "qty": 1,
+              "diameter_mm": 8,
+              "estimated_length_m": 16.43,
+              "material": "DYFORM_WIRE"
+            },
+            {
+              "stay": "Backstay",
+              "qty": 1,
+              "diameter_mm": 8,
+              "estimated_length_m": 17.18,
+              "material": "DYFORM_WIRE"
+            }
+          ],
+          "labour_hours": [
+            4,
+            6
+          ],
+          "low_material_override": "WIRE",
+          "high_material_override": "DYFORM_WIRE",
+          "unrounded_totals": [
+            3770.11,
+            5012.11
+          ],
+          "line_totals_ex_vat": [
+            [
+              630.8,
+              508.04,
+              498.75,
+              359.1,
+              389.04,
+              396.03
+            ],
+            [
+              838.98,
+              625.77,
+              608.31,
+              413.41,
+              568.09,
+              582.2
+            ]
+          ],
+          "pricing_sha256": "99cc6f2b4320b15d9b571c225538b0b8462adcece642b953634675ec705b029c",
+          "assumptions": "Conditional wire-only scenario using legacy mast and forestay estimates; performance material not confirmed.",
+          "scope": "Indicative supply and workshop manufacture only; excludes fitting, delivery, mast handling and furler replacement. Estimated quantities and lengths, hardware allowances not fitting specifications."
+        }
+      },
+      {
+        "id": "race",
+        "label": "Race",
+        "model_suffix": "Race",
+        "guide_slug": "grand-soleil-40-rig-variant-race",
+        "spreader_sets": 2,
+        "material": "Stainless steel rod",
+        "standing_rigging": [],
+        "source_url": "https://www.yachtingworld.com/reviews/boat-tests/grand-soleil-40-review",
+        "source_page": "",
+        "measurement_status": "reference_only_not_measured",
+        "price_status": "quote_required",
+        "cost_text": "Request Quote",
+        "furler_guidance": "Furlex 304 family – specialist rod-compatible installation only",
+        "description": "2022-generation Grand Soleil 40 Race package is documented with rod standing rigging, taller mast, hydraulic backstay and a different deck layout. Confirm the installed rig.",
+        "confirmation": "Indicative supply-only budget, including workshop manufacture; excluding delivery, fitting, mast handling and furler replacement. Stay lengths, sizes and terminals must be checked before manufacture. Request Quote for rod. Existing rope lengths and equipment recommendations are indicative, not Race-specific. Confirm hydraulic backstay and deck layout. Inherited mast height, rope lengths and spar recommendations are indicative only; the taller Race rig requires measurement.",
+        "guide_overrides": {
+          "furlers": {
+            "furler_label": "Furlex 304 family – specialist rod-compatible installation only",
+            "furler_link": "https://martinleaning.co.uk/104s-204s-304s-404s-furlex/1146-1048-selden-furlex-304s.html",
+            "electric_furler_label": "Furlex electric – confirm rod-compatible installation",
+            "electric_furler_url": "https://martinleaning.co.uk/furlex-electric/1173-1781-selden-furlex-304e-electric-furler.html",
+            "manual_electric_upgrade_label": "Electric upgrade – confirm fitted rod-compatible unit",
+            "manual_electric_upgrade_url": "https://martinleaning.co.uk/upgrade-furlers-to-electric-from-selden/1168-1176-upgrading-furlex-304s-to-304e.html"
+          },
+          "running_rigging_measurement_note": "Existing model-level running rigging estimates are a starting point only. Confirm all lengths and deck layout for this rig before ordering.",
+          "mast": {
+            "deck_or_keel_stepped": "Keel stepped",
+            "no_of_spreaders": 2,
+            "height": 17.3
+          },
+          "no_of_spreaders": 2,
+          "forestay_diameter_mm": null
+        }
+      }
+    ],
+    "running_package_variant_warning": "Existing running rigging package lengths are a starting point only. Confirm all lengths, fittings and deck layout for your actual rig configuration before ordering."
   },
   {
     "manufacturer": "Grand Soleil",
@@ -67920,7 +70082,7 @@
     "beam_m": 4.25,
     "displacement_kg": 9500,
     "rig": "Fractional sloop",
-    "short_description": "The Grand Soleil 44 is covered in our rigging database so owners can begin a replacement project with a consistent set of cost and equipment references. Owners can use the individual sections to compare the core re-rig with optional furler, kicker, winch, rope and mast-or-boom work before requesting a detailed estimate. Factory options and later refits can produce meaningful differences between sisterships, particularly around the forestay, furler, mast terminals and lower attachment points. Before ordering, compare the model page with the actual rig and resolve any difference in stay layout, wire size, end fittings, pin dimensions, rigging screws or furler connections.",
+    "short_description": "The Grand Soleil 44 is covered in our rigging database so owners can begin a replacement project with a consistent set of cost and equipment references. Owners can use the individual sections to compare the core re-rig with optional furler, kicker, winch, rope and mast-or-boom work before requesting a detailed estimate. Factory options and later refits can produce meaningful differences between sisterships, particularly around the forestay, furler, mast terminals and lower attachment points. Before ordering, compare the model page with the actual rig and resolve any difference in stay layout, wire size, end fittings, pin dimensions, rigging screws or furler connections. The 2020-generation yacht was offered in Performance and Race configurations with different spar and deck layouts. Confirm fitted rigging material; any rod requires Request Quote. Existing estimate is for a non-rod wire configuration only. Confirm fitted material; conditional wire budget. Indicative supply-only budget, including workshop manufacture; excluding delivery, fitting, mast handling and furler replacement. Stay lengths, sizes and terminals must be checked before manufacture. Conditional wire-only budget based on existing model geometry. Performance/Race materials and individual sizes not confirmed. Rod requires Request Quote.",
     "mast": {
       "deck_or_keel_stepped": "Keel stepped",
       "no_of_spreaders": 2,
@@ -68037,6 +70199,90 @@
       "source_note": null,
       "derived_data_status": "existing_estimates_not_independently_verified",
       "notes": null
+    },
+    "standing_budget": {
+      "name": "Grand Soleil 44",
+      "min_inc_vat_gbp": 4800,
+      "max_inc_vat_gbp": 6600,
+      "cost_text": "If wire fitted: £4,800 – £6,600 inc VAT (rod: Request Quote)",
+      "rows": [
+        {
+          "stay": "V1",
+          "qty": 2,
+          "diameter_mm": 10,
+          "estimated_length_m": 8.75,
+          "material": "DYFORM_WIRE"
+        },
+        {
+          "stay": "D1",
+          "qty": 2,
+          "diameter_mm": 8,
+          "estimated_length_m": 8.75,
+          "material": "DYFORM_WIRE"
+        },
+        {
+          "stay": "V2",
+          "qty": 2,
+          "diameter_mm": 8,
+          "estimated_length_m": 8.1,
+          "material": "DYFORM_WIRE"
+        },
+        {
+          "stay": "D2",
+          "qty": 2,
+          "diameter_mm": 7,
+          "estimated_length_m": 4.7,
+          "material": "DYFORM_WIRE"
+        },
+        {
+          "stay": "Forestay",
+          "qty": 1,
+          "diameter_mm": 10,
+          "estimated_length_m": 16.9,
+          "material": "DYFORM_WIRE"
+        },
+        {
+          "stay": "Backstay",
+          "qty": 1,
+          "diameter_mm": 10,
+          "estimated_length_m": 17.73,
+          "material": "DYFORM_WIRE"
+        }
+      ],
+      "labour_hours": [
+        4,
+        6
+      ],
+      "low_material_override": "WIRE",
+      "high_material_override": "DYFORM_WIRE",
+      "unrounded_totals": [
+        4890.39,
+        6561.44
+      ],
+      "line_totals_ex_vat": [
+        [
+          895.48,
+          634.9,
+          622.79,
+          451.53,
+          550.1,
+          560.52
+        ],
+        [
+          1154.67,
+          847.25,
+          822.8,
+          519.6,
+          781.38,
+          802.16
+        ]
+      ],
+      "pricing_sha256": "99cc6f2b4320b15d9b571c225538b0b8462adcece642b953634675ec705b029c",
+      "assumptions": "Conditional wire-only budget based on existing model geometry. Performance/Race materials and individual sizes not confirmed. Rod requires Request Quote.",
+      "scope": "Indicative supply and workshop manufacture only; excludes fitting, delivery, mast handling and furler replacement. Estimated quantities and lengths, hardware allowances not fitting specifications.",
+      "material_label": "Confirm fitted material; conditional wire budget",
+      "public_note": "Indicative supply-only budget, including workshop manufacture; excluding delivery, fitting, mast handling and furler replacement. Stay lengths, sizes and terminals must be checked before manufacture. Conditional wire-only budget based on existing model geometry. Performance/Race materials and individual sizes not confirmed. Rod requires Request Quote.",
+      "source_url": "https://www.grandsoleil.net/products/gs-44"
     }
   },
   {

@@ -274,7 +274,7 @@ var RS_TEXT = {
 
 /* Legacy pricing loaders v3/v2 removed in v1.6.4; v4 above is authoritative. */
 
-  var BOATS_URL = '/modules/riggingselector/views/data/boats.json';
+  var BOATS_URL = '/modules/riggingselector/views/data/boats.json?v=20261210-r16combined';
 
 
   // === Standing-rigging benchmark override ===
@@ -529,6 +529,8 @@ var RS_TEXT = {
       .rs-table thead th{font-weight:700;text-align:left;border-bottom:1px solid #eee;padding:.55rem .45rem}
       .rs-table tbody td{padding:.6rem .45rem;border-bottom:1px solid #f3f3f3}
       .rs-table a{text-decoration:none}
+      /* Measurement guidance following standing-rigging tables. */
+      .rs-standing-rigging .rs-card-body > .rs-table + .rs-sub{margin-top:10px}
 
       /* Link colours (module scope), excluding primary buttons */
       .riggingselector-scope a:not(.rs-request-btn):link,
@@ -669,6 +671,8 @@ function detectFlatConfig(){
   var cls = holder.getAttribute('class') || '';
   var q = cls.indexOf('?');
   if (q < 0) return null;
+  var embedded = window.__RS_EMBEDDED_BOAT__;
+  if (embedded && embedded.selected_rig_variant) return {manufacturer: embedded.manufacturer, model: embedded.model, slug: embedded.guide_slug};
   var token = cls.slice(q+1).trim();
   var fromPage = (token === 'page_name' || token === 'page-name');
   var slug = null;
@@ -745,7 +749,7 @@ function updateProductionLine(b){
       } else {
         yeText = hasYe ? yeRaw : '—';
       }
-      parts.push(ys + ' – ' + yeText);
+      parts.push(ys + ' – ' + (b.production_end_unverified ? 'End unverified' : yeText));
     }
 
     el.textContent = parts.length ? ('Production: ' + parts.join(', ')) : '';
@@ -1009,7 +1013,8 @@ function ensureUI(){
       try { field1.style.display='none'; field2.style.display='none'; actions.style.marginLeft='auto'; actions.style.justifyContent='flex-end'; } catch(_e){}
     }
     
-    wrap.appendChild(row);
+    // Flat guides already have hidden selects; an empty flex row only adds vertical space.
+    if (!flatCfg) wrap.appendChild(row);
 
     // Data Loaded note row (always present, content set after boats load)
     if (!flatCfg) {
@@ -1033,6 +1038,31 @@ function ensureUI(){
 
     if (holder && holder.parentNode) holder.parentNode.replaceChild(wrap, holder);
     else (qs('#content')||document.body).appendChild(wrap);
+  }
+
+  // Expand only the selector catalogue; the master JSON and package catalogue remain one yacht.
+  function expandGuideRigVariants(boats){
+    var result = [];
+    boats.forEach(function(b){
+      var variants = b && Array.isArray(b.rig_variants) ? b.rig_variants.filter(function(v){ return v.guide_slug && v.model_suffix; }) : [];
+      if (!variants.length || b.selected_rig_variant){ result.push(b); return; }
+      variants.forEach(function(v){
+        var row = Object.assign({}, b, {
+          base_model: b.model, model: b.model + ' – ' + v.model_suffix,
+          display_name: b.manufacturer + ' ' + b.model + ' – ' + v.model_suffix,
+          selected_rig_variant: v.id, guide_slug: v.guide_slug,
+          rig_variants: [v], rig_variant_cost_text: v.cost_text,
+          rig_variant_confirmation: v.confirmation, short_description: v.description,
+          no_of_spreaders: v.spreader_sets, mast: Object.assign({}, b.mast, {no_of_spreaders: v.spreader_sets}),
+          forestay_type: v.material, furler: v.furler_guidance,
+          furlers: Object.assign({}, b.furlers, {furler_label: v.furler_guidance})
+        });
+        (v.standing_rigging || []).forEach(function(stay){ if(stay.stay === 'Forestay' && stay.diameter_mm != null) row.forestay_diameter_mm = stay.diameter_mm; });
+        ["rig", "year_start", "year_end", "displacement_kg", "displacement_t", "loa_m", "beam_m", "I_m", "J_m", "P_m", "E_m", "estimated_P_m", "estimated_E_m", "mainsail_area_est_m2", "mainsail_area_brochure_m2", "mast_height_m", "mast", "deck_or_keel_stepped", "no_of_spreaders", "boom", "reefing_type", "no_of_reef_lines", "forestay_diameter_mm", "forestay_length_m", "forestay_type", "standing_rigging_type", "standing_rigging", "standing_stay_counts", "mast_section_suggested", "boom_section_suggested", "mast_section_adjusted", "boom_section_adjusted", "furler_recommendation", "furler_compatibility", "furlers", "rod_kicker_model", "rod_kicker_url", "rod_kicker_gas_url", "winches", "running_rigging", "running_rigging_measurement_note", "rig_dimensions_reference_m", "rig_dimensions_source", "data_quality"].forEach(function(k){ if(v.guide_overrides && Object.prototype.hasOwnProperty.call(v.guide_overrides,k)) row[k]=v.guide_overrides[k]; });
+        result.push(row);
+      });
+    });
+    return result;
   }
 
   function fetchBoats(cb){
@@ -1071,7 +1101,7 @@ function ensureUI(){
         try {
         } catch(_e) {}
         if (x.status>=200 && x.status<300){
-          try{ var j=JSON.parse(x.responseText); cb(Array.isArray(j)?j:[]); return; }catch(e){}
+          try{ var j=JSON.parse(x.responseText); cb(expandGuideRigVariants(Array.isArray(j)?j:[])); return; }catch(e){}
         }
         cb([]);
       }
@@ -1191,7 +1221,7 @@ function updateTopIntro(b){
     var _ye = (b && (b.year_end!=null)) ? b.year_end : '—';
     var _isFlat = (typeof window !== 'undefined' && window.__RS_IS_FLAT);
     var _yeText = (!_isFlat && (b && b.year_end==null) && (b && b.year_start!=null)) ? 'Current' : _ye;
-    var _prodLine = 'Production: ' + _dc + ', ' + _ys + ' \u2013 ' + _yeText;
+    var _prodLine = 'Production: ' + _dc + ', ' + _ys + ' \u2013 ' + (b && b.production_end_unverified ? 'End unverified' : _yeText);
     var _hasSel = !!(b && ((b.display_name && String(b.display_name).trim()!=='') || (b.manufacturer && b.model)));
     var subtitle = (typeof flatCfg !== 'undefined' && flatCfg)
       ? _prodLine                             // flat/page mode: always show
@@ -1242,7 +1272,89 @@ function updateTopIntro(b){
     scope.appendChild(card.section);
   }
 
+  // R16.2A: identical scope to server policy; never match Rodkicker or arbitrary notes.
+  function boatHasRodStandingRigging(b){
+    b=b||{};
+    function rod(v){return typeof v==='string' && /\brod\b/i.test(v);}
+    function stayRod(s){return !!(s && typeof s==='object' && (rod(s.material)||rod(s.type)||s.rod_size));}
+    if(Array.isArray(b.rig_variants)&&b.rig_variants.length){
+      if(!b.selected_rig_variant) return false;
+      var v=b.rig_variants.find(function(x){return x.id===b.selected_rig_variant;});
+      if(v) return rod(v.material)||(v.standing_rigging||[]).some(stayRod);
+    }
+    if(['standing_rigging_type','standing_rigging_material','forestay_type'].some(function(k){return rod(b[k]);})) return true;
+    if(b.rod_rigging_reference && typeof b.rod_rigging_reference==='object' && Object.keys(b.rod_rigging_reference).length) return true;
+    return ['standing_rigging','standing_rigging_reference'].some(function(k){
+      var s=b[k]; if(!s||typeof s!=='object')return false;
+      return ['material','type','forestay_and_shrouds','forestay','backstay','shrouds'].some(function(f){return rod(s[f]);})||Object.keys(s).some(function(f){return stayRod(s[f]);});
+    });
+  }
+
   function renderStanding(scope, b){
+  // A factory-variant record has no single safe wire estimate.
+  if (isSelected(b) && Array.isArray(b.rig_variants) && b.rig_variants.length){
+    var variantCard = makeCard('Standing Rigging', b.selected_rig_variant ? 'Original rig specification – confirm the rig fitted to your yacht' : 'Original rig configurations – confirm the rig fitted to your yacht');
+    variantCard.section.classList.add('rs-standing-rigging');
+    var cost = el('p','rs-sub rs-cost-line rs-cost-line--inc');
+    cost.textContent = boatHasRodStandingRigging(b) ? 'Request Quote' : (b.rig_variant_cost_text || 'Quote required – confirm rig configuration');
+    variantCard.body.appendChild(cost);
+    b.rig_variants.forEach(function(v){
+      if (!(v.standing_rigging || []).length) {
+        // Use the existing shared table layout even when dimensions are not verified.
+        var details = makeTable('Rig configuration','Rigging Type','Stay diameters');
+        var row = el('tr');
+        [v.label + ' – ' + v.spreader_sets + ' spreader sets', v.material, 'Confirm on yacht'].forEach(function(value){
+          var td = el('td'); td.textContent = value; row.appendChild(td);
+        });
+        details.tbody.appendChild(row);
+        variantCard.body.appendChild(details.table);
+        var unknown = el('p','rs-sub'); unknown.textContent = 'Individual stay diameters and finished lengths require measurement.'; variantCard.body.appendChild(unknown); return;
+      }
+      var heading = el('p','rs-sub');
+      heading.textContent = v.label + ' – ' + v.spreader_sets + ' spreader sets – ' + v.material;
+      variantCard.body.appendChild(heading);
+      var table = makeTable('Stay','Qty',(v.standing_rigging||[]).some(function(stay){return !!stay.size_label;})?'Size':'Diameter');
+      (v.standing_rigging || []).forEach(function(stay){
+        var tr = el('tr');
+        [stay.stay, stay.qty, stay.size_label || (stay.diameter_mm != null ? stay.diameter_mm + ' mm' : 'Confirm on yacht')].forEach(function(value){
+          var td = el('td'); td.textContent = value; tr.appendChild(td);
+        });
+        table.tbody.appendChild(tr);
+      });
+      variantCard.body.appendChild(table.table);
+    });
+    var note = el('p','rs-sub');
+    note.textContent = b.rig_variant_confirmation || 'Confirm your rig configuration before requesting a quotation.';
+    variantCard.body.appendChild(note);
+    scope.appendChild(variantCard.section);
+    return;
+  }
+  if (isSelected(b) && boatHasRodStandingRigging(b)) {
+    var rodCard=makeCard('Standing Rigging','Confirm fitted stay material and terminal specification before manufacture');
+    rodCard.section.classList.add('rs-standing-rigging');
+    var rodCost=el('p','rs-sub rs-cost-line rs-cost-line--inc');
+    rodCost.textContent='Request Quote'; rodCard.body.appendChild(rodCost);
+    var details = makeTable('Item','Diameter','Rigging Type');
+    var row = el('tr');
+    ['Standing rigging', 'Confirm on yacht', b.standing_rigging_type || 'Rod rigging (all or part of stay set)'].forEach(function(value){
+      var td = el('td'); td.textContent = value; row.appendChild(td);
+    });
+    details.tbody.appendChild(row);
+    rodCard.body.appendChild(details.table);
+    var rodNote=el('p','rs-sub'); rodNote.textContent='Use Request Estimate to confirm the fitted rig, rod sizes, finished lengths and terminal arrangements.'; rodCard.body.appendChild(rodNote);
+    scope.appendChild(rodCard.section); return;
+  }
+  if (isSelected(b) && b.standing_budget && b.standing_budget.cost_text) {
+    var budget = b.standing_budget;
+    var bc = makeCard('Standing Rigging','Indicative Costs (exc. Delivery and Fitting), with some example diameters');
+    bc.section.classList.add('rs-standing-rigging');
+    var p = el('p','rs-sub rs-cost-line rs-cost-line--inc'); p.textContent=budget.cost_text; bc.body.appendChild(p);
+    var bt=makeTable('Item','Diameter (estimated)','Rigging Type');
+    (budget.rows||[]).forEach(function(r){
+      var tr=el('tr'); [r.stay+(r.qty>1?' (x '+r.qty+')':''),r.material==='SOFT'?'Confirm on yacht':r.diameter_mm+' mm',r.material==='SOFT'?'Soft backstay':budget.material_label].forEach(function(value){var td=el('td');td.textContent=value;tr.appendChild(td);});bt.tbody.appendChild(tr);
+    });
+    bc.body.appendChild(bt.table); var n=el('p','rs-sub');n.textContent=budget.public_note;bc.body.appendChild(n);scope.appendChild(bc.section);return;
+  }
   var card = makeCard('Standing Rigging','Indicative Costs (exc. Delivery and Fitting), with some example diameters');
   card.section.classList.add('rs-standing-rigging');
 
@@ -1272,7 +1384,6 @@ function updateTopIntro(b){
   var t = makeTable('Item','Diameter','Rigging Type');
 
   var up = null, low = null, L = {forestay:null, backstay:null, upper:null, lower:null};
-  var rigIsRod = false;
 
   if (isSelected(b)){
     var mast = estMast(b);
@@ -1285,28 +1396,8 @@ function updateTopIntro(b){
 
   function dia(n){ return (n===0||n)?(Number(n).toFixed(0)+' mm'):'—'; }
 
-  // Determine rigging type based on forestay_type in the boat JSON.
-  var rigText = '\u2014';
-  if (isSelected(b)){
-    var rawType = null;
-    try{
-      if (typeof pickCI === 'function'){
-        rawType = pickCI(b || {}, ['forestay_type']);
-      }else if (b && b.forestay_type != null){
-        rawType = b.forestay_type;
-      }
-    }catch(_e){}
-    var s = (rawType == null ? '' : String(rawType)).toLowerCase();
-    var isRod = (s.indexOf('rod') !== -1);
-    rigIsRod = isRod;
-
-    var key = isRod ? 'rod_text' : '1x19_text';
-    if (typeof RS_TEXT !== 'undefined' && RS_TEXT && RS_TEXT[key]){
-      rigText = RS_TEXT[key];
-    }else{
-      rigText = isRod ? 'Rod rigging' : '1x19 stainless wire standing rigging';
-    }
-  }
+  // Rod rigs have already returned; preserve existing wire wording for the legacy estimate.
+  var rigText = isSelected(b) ? ((typeof RS_TEXT !== 'undefined' && RS_TEXT && RS_TEXT['1x19_text']) || '1x19 stainless wire standing rigging') : '\u2014';
 
   // Build three rows: Forestay, Backstay and Shrouds (x2) with diameters,
   // and show Rigging Type text in the right-hand column (top-aligned).
@@ -1384,11 +1475,7 @@ function updateTopIntro(b){
     var incMax  = exMax * (1 + VAT);
 
     // Set cost text and reveal the line now that we have numbers
-    if (rigIsRod){
-      inc.textContent = '£ TBC inc VAT';
-    }else{
-      inc.textContent = CURRENCY.format(incMin)+' – '+CURRENCY.format(incMax)+' inc VAT';
-    }
+    inc.textContent = CURRENCY.format(incMin)+' – '+CURRENCY.format(incMax)+' inc VAT';
     inc.style.display = '';
   }
 
@@ -1407,6 +1494,10 @@ function updateTopIntro(b){
     var card=makeCard((yachtName ? yachtName + ' ' : '') + 'Running Rigging','Line diameters, lengths & rope suggestions');
     var t=makeTable('Line','Diameter','Length','Rope');
     addEstToggle(card.headRight, 'Running Rigging');
+    if (b.running_rigging_measurement_note) {
+      var notice = el('p','rs-sub'); notice.textContent=b.running_rigging_measurement_note; card.body.appendChild(notice);
+      // Keep the normal table and package CTA visible below the measurement note.
+    }
 
     function ropeCell(o,lineTitle){
       var label=(o&&(o.rope_type||o.name))||'Open';
@@ -1566,7 +1657,7 @@ function updateTopIntro(b){
       var packageName =
         String(b.manufacturer).trim()
         + ' '
-        + String(b.model).trim();
+        + String(b.base_model || b.model).trim();
 
       var packageSlug = packageName
         .replace(/[øØ]/g, 'o')
@@ -1646,6 +1737,7 @@ function updateTopIntro(b){
     var card=makeCard('Genoa Furler','Selden Furler Recommendations including both Manual and Electric');
     var t=makeTable('Type','Recommendation');
     addEstToggle(card.headRight, 'Genoa Furler');
+    if (b.running_rigging_measurement_note) { var guidance=el('p','rs-sub'); guidance.textContent=b.furler_compatibility || 'Confirm forestay dimensions and compatibility before ordering.'; card.body.appendChild(guidance); }
 
     var man_label=pickCI(b||{},['furler_label']);
     var man_url  =pickCI(b||{},['furler_link']);
@@ -1664,6 +1756,7 @@ function updateTopIntro(b){
   function renderWinches(scope, b){
     var card=makeCard('Winches','Recommended Primary and Halyard Winches (Manual & Electric)');
     addEstToggle(card.headRight, 'Winches');
+    if (b.running_rigging_measurement_note) { var guidance=el('p','rs-sub'); guidance.textContent='Indicative model-level recommendation; confirm suitability for this rig variant and existing equipment before ordering.'; card.body.appendChild(guidance); }
 
     var d = (b && b.winches) || {};
     var harken = d.harken || {};
@@ -1720,12 +1813,13 @@ function updateTopIntro(b){
     var card=makeCard('Rodkicker','Recommended Selden Rod Kicker and Replacement Gas');
     var t=makeTable('Recommendation','Replacement Gas');
     addEstToggle(card.headRight, 'Rodkicker');
+    if (b.running_rigging_measurement_note) { var guidance=el('p','rs-sub'); guidance.textContent='Indicative model-level recommendation; confirm suitability for this rig variant and existing equipment before ordering.'; card.body.appendChild(guidance); }
 
     var model = pickCI(b||{},['rod_kicker_model','rod_kicker_label','rod_kicker','rodkicker_label']);
     var url   = pickCI(b||{},['rod_kicker_url','rod_kicker_link','rodkicker_url']);
     var gasUrl= pickCI(b||{},['rod_kicker_gas_url','rod_kicker_gas_link','rodkicker_gas_url']);
 
-    var gasLabel = 'Normal';
+    var gasLabel = b && b.running_rigging_measurement_note && !model ? '—' : 'Normal';
     var mtxt = (model||'').toLowerCase();
     if (mtxt.indexOf('extra')>=0 && mtxt.indexOf('hard')>=0) gasLabel='Extra Hard';
     else if (mtxt.indexOf('hard')>=0) gasLabel='Hard';
@@ -1823,6 +1917,9 @@ addRow(bt.tbody, ['Recommended Section', boomSection || '—']);
     try {
       var spreaders = pickCI(mastObj, ['no_of_spreaders','spreaders']) 
                    || pickCI((b || {}), ['no_of_spreaders','spreaders','spreader_count','spreaders_count']);
+      if (b && Array.isArray(b.rig_variants) && b.rig_variants.length) {
+        spreaders = Array.from(new Set(b.rig_variants.map(function(v){return v.spreader_sets;}))).join(' or ');
+      }
       addRow(mt.tbody, ['No. of Spreaders', (spreaders !== undefined && spreaders !== null && String(spreaders).trim() !== '') ? spreaders : '—']);
 
       var step = pickCI(mastObj, ['deck_or_keel_stepped','stepped','step']) 
@@ -2121,6 +2218,7 @@ addRow(bt.tbody, ['Recommended Section', boomSection || '—']);
             })();
 
             exactMap[slug] = b;
+            if (b.guide_slug) exactMap[b.guide_slug] = b;
             relaxedMap[relax(slug)] = b;
 
             // ALT: if model starts with a token already present in manufacturer, also index alias without that leading token
@@ -2791,7 +2889,7 @@ renderAll(getSel);
     if (!inc) return;
     var toggle = function(){
       var txt = inc.textContent || '';
-      inc.style.display = hasDigits(txt) ? '' : 'none';
+      inc.style.display = (hasDigits(txt) || /^Request Quote\s*$/i.test(txt.trim())) ? '' : 'none';
     };
     toggle();
     try{

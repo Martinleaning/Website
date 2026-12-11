@@ -193,7 +193,7 @@ class Riggingselector extends Module
       $slug = $token;
     }
 
-    $boat = $this->findBoatForSlug($slug);
+    $boat = $this->findGuideBoatForSlug($slug);
     if (!$boat) {
       $cms['content'] = $content;
       return array('object' => $cms);
@@ -248,7 +248,7 @@ class Riggingselector extends Module
         $packageDisplay =
           $packageModule->getYachtDisplayPackage(
             $view['manufacturer'],
-            $view['model']
+            (!empty($boat['base_model']) ? $boat['base_model'] : $view['model'])
           );
     
         if (
@@ -258,7 +258,7 @@ class Riggingselector extends Module
           $view['package_url'] =
             $packageModule->getYachtPackageUrl(
               $view['manufacturer'],
-              $view['model']
+              (!empty($boat['base_model']) ? $boat['base_model'] : $view['model'])
             );
         }
       }
@@ -348,7 +348,7 @@ class Riggingselector extends Module
         $slug = $token;
       }
 
-      $boat = $this->findBoatForSlug($slug);
+      $boat = $this->findGuideBoatForSlug($slug);
       if (!$boat) {
         return '';
       }
@@ -401,7 +401,7 @@ class Riggingselector extends Module
           $packageDisplay =
             $packageModule->getYachtDisplayPackage(
               $view['manufacturer'],
-              $view['model']
+              (!empty($boat['base_model']) ? $boat['base_model'] : $view['model'])
             );
       
           if (
@@ -411,7 +411,7 @@ class Riggingselector extends Module
             $view['package_url'] =
               $packageModule->getYachtPackageUrl(
                 $view['manufacturer'],
-                $view['model']
+                (!empty($boat['base_model']) ? $boat['base_model'] : $view['model'])
               );
           }
         }
@@ -617,6 +617,54 @@ class Riggingselector extends Module
     }
 
     return array_values(array_unique($aliases));
+  }
+
+  /** Expand a factory rig option for guide/estimate use, without duplicating the master yacht. */
+  public function expandGuideRigVariant($boat, $variant)
+  {
+    $out = $boat;
+    $out['base_model'] = $boat['model'];
+    $out['model'] = $boat['model'].' – '.$variant['model_suffix'];
+    $out['display_name'] = $boat['manufacturer'].' '.$out['model'];
+    $out['selected_rig_variant'] = $variant['id'];
+    $out['guide_slug'] = $variant['guide_slug'];
+    $out['rig_variants'] = array($variant);
+    $out['rig_variant_cost_text'] = $variant['cost_text'];
+    $out['rig_variant_confirmation'] = $variant['confirmation'];
+    $out['short_description'] = $variant['description'];
+    $out['no_of_spreaders'] = (int)$variant['spreader_sets'];
+    $out['mast']['no_of_spreaders'] = (int)$variant['spreader_sets'];
+    $out['forestay_type'] = $variant['material'];
+    foreach ($variant['standing_rigging'] as $stay) {
+      if ($stay['stay'] === 'Forestay' && isset($stay['diameter_mm'])) $out['forestay_diameter_mm'] = $stay['diameter_mm'];
+    }
+    $out['furler'] = $variant['furler_guidance'];
+    $out['furlers']['furler_label'] = $variant['furler_guidance'];
+    // R16.2B: explicit variant overrides, including null, never applied to the master package.
+    foreach (array('rig', 'year_start', 'year_end', 'displacement_kg', 'displacement_t', 'loa_m', 'beam_m', 'I_m', 'J_m', 'P_m', 'E_m', 'estimated_P_m', 'estimated_E_m', 'mainsail_area_est_m2', 'mainsail_area_brochure_m2', 'mast_height_m', 'mast', 'deck_or_keel_stepped', 'no_of_spreaders', 'boom', 'reefing_type', 'no_of_reef_lines', 'forestay_diameter_mm', 'forestay_length_m', 'forestay_type', 'standing_rigging_type', 'standing_rigging', 'standing_stay_counts', 'mast_section_suggested', 'boom_section_suggested', 'mast_section_adjusted', 'boom_section_adjusted', 'furler_recommendation', 'furler_compatibility', 'furlers', 'rod_kicker_model', 'rod_kicker_url', 'rod_kicker_gas_url', 'winches', 'running_rigging', 'running_rigging_measurement_note', 'rig_dimensions_reference_m', 'rig_dimensions_source', 'data_quality') as $field) {
+      if (isset($variant['guide_overrides']) && array_key_exists($field, $variant['guide_overrides'])) $out[$field] = $variant['guide_overrides'][$field];
+    }
+    return $out;
+  }
+
+  /** Exact CMS guide slug mapping; leave the legacy yacht/package resolver intact. */
+  public function findGuideBoatForSlug($slug)
+  {
+    static $map = null;
+    if ($map === null) {
+      $map = array();
+      foreach ($this->loadJsonArray('views/data/boats.json') as $boat) {
+        if (empty($boat['rig_variants'])) continue;
+        foreach ($boat['rig_variants'] as $variant) {
+          if (empty($variant['guide_slug']) || empty($variant['model_suffix'])) continue;
+          $key = $this->normalizeBoatSlug($variant['guide_slug']);
+          if (isset($map[$key])) throw new LogicException('Duplicate rig variant guide slug');
+          $map[$key] = $this->expandGuideRigVariant($boat, $variant);
+        }
+      }
+    }
+    $key = $this->normalizeBoatSlug(preg_replace('/^\d+-/', '', (string)$slug));
+    return isset($map[$key]) ? $map[$key] : $this->findBoatForSlug($slug);
   }
 
   public function findBoatForSlug($slug)
@@ -1194,8 +1242,55 @@ class Riggingselector extends Module
     return null;
   }
 
+  /** R16.2A: rod policy precedes every historical or calculated wire price. */
+  protected function boatHasRodStandingRigging($boat)
+  {
+    $hasRod = function ($value) {
+      return is_string($value) && preg_match('/\brod\b/i', $value) === 1;
+    };
+    if (!empty($boat['rig_variants']) && is_array($boat['rig_variants'])) {
+      if (empty($boat['selected_rig_variant'])) return false;
+      foreach ($boat['rig_variants'] as $variant) {
+        if (($variant['id'] ?? '') !== $boat['selected_rig_variant']) continue;
+        if ($hasRod($variant['material'] ?? null)) return true;
+        foreach (($variant['standing_rigging'] ?? array()) as $stay) {
+          if (is_array($stay) && ($hasRod($stay['material'] ?? null) || $hasRod($stay['type'] ?? null) || !empty($stay['rod_size']))) return true;
+        }
+        return false;
+      }
+    }
+    foreach (array('standing_rigging_type','standing_rigging_material','forestay_type') as $field) {
+      if ($hasRod($boat[$field] ?? null)) return true;
+    }
+    if (!empty($boat['rod_rigging_reference']) && is_array($boat['rod_rigging_reference'])) return true;
+    foreach (array('standing_rigging','standing_rigging_reference') as $field) {
+      if (empty($boat[$field]) || !is_array($boat[$field])) continue;
+      $section = $boat[$field];
+      foreach (array('material','type','forestay_and_shrouds','forestay','backstay','shrouds') as $key) {
+        if ($hasRod($section[$key] ?? null)) return true;
+      }
+      foreach ($section as $stay) {
+        if (is_array($stay) && ($hasRod($stay['material'] ?? null) || $hasRod($stay['type'] ?? null) || !empty($stay['rod_size']))) return true;
+      }
+    }
+    return false;
+  }
+
   protected function calculateStandingRiggingCost($boat)
   {
+    if ($this->boatHasRodStandingRigging($boat)) {
+      return array('text' => 'Request Quote', 'source' => 'rod');
+    }
+    if (($boat['rig_variants'][0]['price_status'] ?? '') === 'material_confirmation_pending' && !empty($boat['selected_rig_variant'])) {
+      return array('text' => 'Confirm fitted rig material before estimating', 'source' => 'material_confirmation_pending');
+    }
+    // Multi-configuration records must not enter the single-wire estimator or benchmark lookup.
+    if (!empty($boat['rig_variants']) && is_array($boat['rig_variants'])) {
+      return array('text' => !empty($boat['rig_variant_cost_text']) ? (string)$boat['rig_variant_cost_text'] : 'Quote required – confirm rig configuration', 'source' => !empty($boat['selected_rig_variant']) && count($boat['rig_variants']) === 1 && isset($boat['rig_variants'][0]['price_status']) && $boat['rig_variants'][0]['price_status'] === 'indicative_range' ? 'variant_indicative_range' : 'variant_quote_required');
+    }
+    if (!empty($boat['standing_budget']['cost_text'])) {
+      return array('text' => (string)$boat['standing_budget']['cost_text'], 'source' => 'material_budget');
+    }
     $pricing = $this->loadJsonArray('views/js/pricing.json');
     $vat = isset($pricing['VAT']) && is_numeric($pricing['VAT']) ? (float)$pricing['VAT'] : 0.20;
     $labour = isset($pricing['LABOUR']) && is_numeric($pricing['LABOUR']) ? (float)$pricing['LABOUR'] : 80.0;
@@ -1206,11 +1301,6 @@ class Riggingselector extends Module
         'text' => '£'.number_format($benchmark * (1 + $vat), 0).' – £'.number_format($benchmark * 1.10 * (1 + $vat), 0).' inc VAT',
         'source' => 'benchmark',
       );
-    }
-
-    $forestayType = strtolower(isset($boat['forestay_type']) ? (string)$boat['forestay_type'] : '');
-    if (strpos($forestayType, 'rod') !== false) {
-      return array('text' => '£ TBC inc VAT', 'source' => 'rod');
     }
 
     $mast = $this->estimateMastLength($boat);
@@ -1307,6 +1397,8 @@ class Riggingselector extends Module
       $range = $yearStart;
       if ($yearEnd !== '') {
         $range .= ($range !== '' ? '–' : '').$yearEnd;
+      } elseif (!empty($boat['production_end_unverified'])) {
+        $range .= ' (production end unverified)';
       }
       if ($range !== '') {
         $production .= ($production !== '' ? ', ' : '').$range;
@@ -1315,8 +1407,13 @@ class Riggingselector extends Module
 
     $wireDiameter = $this->getBoatWireDiameter($boat);
     $riggingType = '1x19 stainless steel wire';
-    if (!empty($boat['forestay_type']) && stripos((string)$boat['forestay_type'], 'rod') !== false) {
-      $riggingType = 'Rod rigging';
+    if (!empty($boat['standing_budget']['material_label'])) {
+      $riggingType = (string)$boat['standing_budget']['material_label'];
+      $wireDiameter = null;
+    }
+    if ($this->boatHasRodStandingRigging($boat)) {
+      $riggingType = !empty($boat['standing_rigging_type']) ? (string)$boat['standing_rigging_type'] : 'Rod rigging (all or part of stay set)';
+      $wireDiameter = null; // Never present guessed wire sizes as rod dimensions.
     }
 
     $mastSection = '';
@@ -1454,6 +1551,17 @@ class Riggingselector extends Module
       }
     }
     $cost = $this->calculateStandingRiggingCost($boat);
+    $variants = !empty($boat['rig_variants']) && is_array($boat['rig_variants']) ? $boat['rig_variants'] : array();
+    $variantSpreaders = '';
+    if ($variants) {
+      $wireDiameter = null;
+      $riggingType = '';
+      $spreadCounts = array();
+      foreach ($variants as $variant) {
+        if (isset($variant['spreader_sets'])) $spreadCounts[] = (int)$variant['spreader_sets'];
+      }
+      $variantSpreaders = implode(' or ', array_unique($spreadCounts));
+    }
 
     return array(
       'manufacturer' => $manufacturer,
@@ -1472,6 +1580,8 @@ class Riggingselector extends Module
       'wire_diameter' => $wireDiameter ? $wireDiameter.' mm' : '',
       'rigging_type' => $riggingType,
       'standing_cost' => $cost ? $cost['text'] : '',
+      'rig_variants' => $variants,
+      'rig_variant_confirmation' => $variants && !empty($boat['rig_variant_confirmation']) ? (string)$boat['rig_variant_confirmation'] : '',
       'furler_label' => $furlerLabel,
       'furler_link' => $furlerLink,
       'rodkicker' => !empty($boat['rod_kicker_model']) ? (string)$boat['rod_kicker_model'] : '',
@@ -1479,7 +1589,7 @@ class Riggingselector extends Module
       'mast_section' => $mastSection,
       'mast_url' => !empty($boat['mast_url']) ? (string)$boat['mast_url'] : '',
       'mast_height' => $mastHeight !== null ? number_format($mastHeight, 2).' m' : '',
-      'spreaders' => $spreaders !== null ? (string)(int)$spreaders : '',
+      'spreaders' => $variants ? $variantSpreaders : ($spreaders !== null ? (string)(int)$spreaders : ''),
       'stepping' => $stepping,
       'boom_section' => $boomSection,
       'boom_url' => !empty($boat['boom_url']) ? (string)$boat['boom_url'] : '',
@@ -1628,7 +1738,7 @@ class Riggingselector extends Module
         continue;
       }
 
-      $boat = $this->findBoatForSlug($slug);
+      $boat = $this->findGuideBoatForSlug($slug);
 
       if (
         !$boat
@@ -1741,6 +1851,16 @@ class Riggingselector extends Module
       }
     }
 
+    // The shared running package still refers to the unsuffixed master model.
+    foreach ($this->loadJsonArray('views/data/boats.json') as $boat) {
+      if (strtolower($boat['manufacturer'].'|'.$boat['model']) !== $wantKey || empty($boat['rig_variants'])) continue;
+      $first = reset($boat['rig_variants']);
+      if (empty($first['model_suffix'])) continue;
+      $variantKey = strtolower($manufacturer.'|'.$model.' – '.$first['model_suffix']);
+      foreach ($choices as $choice) {
+        if (strtolower($choice['manufacturer'].'|'.$choice['model']) === $variantKey) return (string)$choice['url'];
+      }
+    }
     return '';
   }
 

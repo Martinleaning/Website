@@ -1,0 +1,61 @@
+{
+  "base_commit": "b4b7743e23f3bc634b3b5441f93fd17748d31353",
+  "files": [
+    {
+      "after": "aa0c47af7c0cce2cf81063eb65ecc4aff20390c26ccfa75cab8b77f222510970",
+      "before": "ab020139c36c994e1c651342080062f386027ef127b0cb5c1673c2ea1aeb05a8",
+      "path": "modules/mlmraiaccessibility/mcp-server.php"
+    },
+    {
+      "after": "bcaaabd8e1265a777424f4ff67ca137a2ae24e62daec7fa8f4e6018a43a77678",
+      "before": "12a9284895b5bfc1f960234fbf3608645e7ddea1feee0bbfb3953ba292ac699a",
+      "path": "modules/mlmraiaccessibility/mlmraiaccessibility.php"
+    },
+    {
+      "after": "a1515a3b273da53d450dc12b83a56e75838a9b06390c00c08331986b29827b39",
+      "before": "733508611c50b64ae3b5117c7bdd641657fb12116671740a6533ce486c877a4c",
+      "path": "modules/mlmrriggingpackage/controllers/front/yachtpackage.php"
+    },
+    {
+      "after": "5b3a29a8c5c440bcf32c45bb2a2b8daffb97135d20aa8bef796409672ae8fba3",
+      "before": "21e0e0704f90286e601e906e0d2a03f919a0a459a9fe568707e0d6bf101e2d9a",
+      "path": "modules/mlmrriggingpackage/views/templates/front/yacht-package.tpl"
+    },
+    {
+      "after": "14a3b2895bd698865c79c3b635ad1d4105900a514d4ebdf3d5de933c01195f8c",
+      "before": "22d06924b59088f216661f0a5cc8291228d9c3a9d04812ee2e30b87fc875049f",
+      "path": "modules/riggingselector/riggingselector.php"
+    },
+    {
+      "after": "f1422fb8701bd2ff9689b78e0ff840882ed50cc0225436ca890ba053160d2f28",
+      "before": "6e699c009495f74b204eab537915dba8a3d7b049e54f6c555b41764e52b3c46c",
+      "path": "modules/riggingselector/views/data/boats.json"
+    },
+    {
+      "after": "dc0d0be571ab6436dfc91d7472bbc1188c28397821e1e9ba74c38e83edd17a14",
+      "before": "d4811e04ba9b1a49197187b47da11217ab68f0b72a3be27c5d1554ff29c8569d",
+      "path": "modules/riggingselector/views/data/mlmr-home-guide-choices-v1.json"
+    },
+    {
+      "after": "d54dd0f31f354e3e8cacd1f86f351458834c5a079947d63896c594ad9c5cf232",
+      "before": "b90ac1c34dc4a40876ac6df9d8d5de676734941c0060b05ba751a66235d080ca",
+      "path": "modules/riggingselector/views/js/riggingselector.full.info-box-v3.js"
+    },
+    {
+      "after": "d046135f3ba53c438bbe47ce5a06f2f79ff7a5893ec12b468f1f0d71bf128113",
+      "before": "22433bef131954b1ebd999c5328d1df1cfadcd2d38706d83507c8d00f3831931",
+      "path": "modules/riggingselector/views/templates/front/seo_boat_summary.tpl"
+    },
+    {
+      "after": "b4149d3a03f5fad78871bcc3f1ba0c2ccd7144aebf9b96066391c3bcba037313",
+      "before": "058634af87413f119b7acc7909ee3e49eac6cd3b18db73406bb92ea4e6bd1a1d",
+      "path": "modules/riggingselector/views/templates/hook/home-yacht-finders.tpl"
+    },
+    {
+      "after": "73c8a74e9fbf08ff9d0d32f8b7075c75028d6b3f4b1746e2f3d31b2524e104b2",
+      "before": "02254705b3fc6a1f268b6e9551252f4ec42305a1b6f0ab5b514f9449148e404d",
+      "path": "themes/child_SmartStore/templates/cms/category.tpl"
+    }
+  ],
+  "release": "R15-R16-CONSOLIDATED-20261210"
+}

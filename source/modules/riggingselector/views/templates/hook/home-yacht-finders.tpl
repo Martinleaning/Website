@@ -12,7 +12,7 @@
       {if $mlmr_home_guide_enabled}
         <article
           class="mlmr-yacht-finder-card mlmr-yacht-finder-card--guide"
-          data-mlmr-finder-url="/modules/riggingselector/views/data/mlmr-home-guide-choices-v1.json"
+          data-mlmr-finder-url="/modules/riggingselector/views/data/mlmr-home-guide-choices-v1.json?v=20261210-r16combined"
           data-mlmr-manufacturers-url="/modules/riggingselector/views/data/mlmr-home-guide-manufacturers-v1.json"
           data-mlmr-manufacturer-placeholder="{$mlmr_home_copy.guide.manufacturer_placeholder|escape:'html':'UTF-8'}"
           data-mlmr-model-placeholder="{$mlmr_home_copy.guide.model_placeholder|escape:'html':'UTF-8'}"
@@ -78,7 +78,7 @@
       {if $mlmr_home_package_enabled}
         <article
           class="mlmr-yacht-finder-card mlmr-yacht-finder-card--package"
-          data-mlmr-finder-url="/modules/riggingselector/views/data/mlmr-home-package-choices-v1.json"
+          data-mlmr-finder-url="/modules/riggingselector/views/data/mlmr-home-package-choices-v1.json?v=20261210-r153"
           data-mlmr-manufacturers-url="/modules/riggingselector/views/data/mlmr-home-package-manufacturers-v1.json"
           data-mlmr-manufacturer-placeholder="{$mlmr_home_copy.package.manufacturer_placeholder|escape:'html':'UTF-8'}"
           data-mlmr-model-placeholder="{$mlmr_home_copy.package.model_placeholder|escape:'html':'UTF-8'}"

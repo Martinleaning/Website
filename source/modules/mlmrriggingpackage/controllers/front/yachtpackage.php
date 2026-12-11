@@ -305,6 +305,7 @@ class MlmrriggingpackageYachtpackageModuleFrontController
             'mlmr_guide_url' =>
                 $guideUrl,
 
+            'mlmr_running_package_variant_warning' => $boat['running_package_variant_warning'] ?? '',
             'mlmr_source_ready' => true,
             'mlmr_package_lines' =>
                 $display['lines'],

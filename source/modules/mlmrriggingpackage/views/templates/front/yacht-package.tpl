@@ -41,7 +41,9 @@
             before ordering.
         </p>
 
-
+        {if !empty($mlmr_running_package_variant_warning)}
+          <p><strong>{$mlmr_running_package_variant_warning|escape:'htmlall':'UTF-8'}</strong></p>
+        {/if}
     </div>
 
     {include
